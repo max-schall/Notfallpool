@@ -1,0 +1,2784 @@
+{
+ "id": "musik.wissen",
+ "titel": "Musik: Wissen",
+ "fach": "musik",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "mu-001",
+   "typ": "begriff",
+   "begriff": "Trommel",
+   "erklaerung": "Schlaginstrument, auf das man mit Händen oder Schlägeln schlägt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-002",
+   "typ": "begriff",
+   "begriff": "Triangel",
+   "erklaerung": "Dreieckiges Schlaginstrument aus Metall, das hell klingt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-003",
+   "typ": "begriff",
+   "begriff": "Flöte",
+   "erklaerung": "Blasinstrument, bei dem man über eine Kante bläst.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-004",
+   "typ": "begriff",
+   "begriff": "Geige",
+   "erklaerung": "Streichinstrument, das mit einem Bogen gespielt wird.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-005",
+   "typ": "begriff",
+   "begriff": "Gitarre",
+   "erklaerung": "Zupfinstrument mit sechs Saiten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-006",
+   "typ": "begriff",
+   "begriff": "Klavier",
+   "erklaerung": "Tasteninstrument mit schwarzen und weißen Tasten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-007",
+   "typ": "begriff",
+   "begriff": "Trompete",
+   "erklaerung": "Blechblasinstrument mit drei Ventilen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-008",
+   "typ": "begriff",
+   "begriff": "Xylophon",
+   "erklaerung": "Instrument mit Holzplatten, auf die man mit Schlägeln schlägt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-009",
+   "typ": "begriff",
+   "begriff": "Chor",
+   "erklaerung": "Gruppe von Menschen, die zusammen singen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-010",
+   "typ": "begriff",
+   "begriff": "Orchester",
+   "erklaerung": "Große Gruppe von Musikerinnen und Musikern mit vielen Instrumenten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-011",
+   "typ": "begriff",
+   "begriff": "Dirigent",
+   "erklaerung": "Person, die ein Orchester oder einen Chor leitet.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-012",
+   "typ": "begriff",
+   "begriff": "Lied",
+   "erklaerung": "Musikstück zum Singen, oft mit Strophen und Refrain.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-013",
+   "typ": "begriff",
+   "begriff": "Strophe",
+   "erklaerung": "Teil eines Liedes, bei dem sich der Text jedes Mal ändert.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-014",
+   "typ": "begriff",
+   "begriff": "Refrain",
+   "erklaerung": "Teil eines Liedes, der immer wieder gleich gesungen wird.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-015",
+   "typ": "begriff",
+   "begriff": "Rhythmus",
+   "erklaerung": "Folge von langen und kurzen Tönen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-016",
+   "typ": "begriff",
+   "begriff": "Takt",
+   "erklaerung": "Gleichmäßige Einteilung der Musik in Zählzeiten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-017",
+   "typ": "begriff",
+   "begriff": "Melodie",
+   "erklaerung": "Folge von Tönen, die man nachsingen kann.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-018",
+   "typ": "begriff",
+   "begriff": "laut",
+   "erklaerung": "forte, in den Noten mit f abgekürzt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-019",
+   "typ": "begriff",
+   "begriff": "leise",
+   "erklaerung": "piano, in den Noten mit p abgekürzt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-020",
+   "typ": "begriff",
+   "begriff": "Tamburin",
+   "erklaerung": "Kleine Handtrommel mit Schellen am Rand.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-021",
+   "typ": "begriff",
+   "begriff": "Pause",
+   "erklaerung": "Stelle in der Musik, an der man nicht spielt oder singt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-022",
+   "typ": "begriff",
+   "begriff": "Note",
+   "erklaerung": "Zeichen, das einen Ton aufschreibt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-023",
+   "typ": "begriff",
+   "begriff": "Notenlinien",
+   "erklaerung": "Fünf Linien, auf die man Noten schreibt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-024",
+   "typ": "begriff",
+   "begriff": "Kanon",
+   "erklaerung": "Lied, bei dem die Gruppen nacheinander einsetzen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-025",
+   "typ": "begriff",
+   "begriff": "Echo",
+   "erklaerung": "Etwas wird leise nachgemacht, wie ein Widerhall.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-026",
+   "typ": "begriff",
+   "begriff": "Klanggeschichte",
+   "erklaerung": "Geschichte, die mit Geräuschen und Instrumenten begleitet wird.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-027",
+   "typ": "begriff",
+   "begriff": "Stimme",
+   "erklaerung": "Unser eigenes Instrument zum Singen und Sprechen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-028",
+   "typ": "quiz",
+   "frage": "Welches Instrument hat schwarze und weiße Tasten?",
+   "antwort": "Klavier",
+   "falsch": [
+    "Gitarre",
+    "Trommel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-029",
+   "typ": "quiz",
+   "frage": "Welches Instrument spielt man mit einem Bogen?",
+   "antwort": "Geige",
+   "falsch": [
+    "Trompete",
+    "Triangel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-030",
+   "typ": "quiz",
+   "frage": "Wie viele Saiten hat eine normale Gitarre?",
+   "antwort": "sechs",
+   "falsch": [
+    "zwei",
+    "zehn"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-031",
+   "typ": "quiz",
+   "frage": "Welches Instrument ist aus Metall und hat die Form eines Dreiecks?",
+   "antwort": "Triangel",
+   "falsch": [
+    "Xylophon",
+    "Blockflöte"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-032",
+   "typ": "quiz",
+   "frage": "Wie heißt der Teil eines Liedes, der immer wiederkommt?",
+   "antwort": "Refrain",
+   "falsch": [
+    "Strophe",
+    "Pause"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-033",
+   "typ": "quiz",
+   "frage": "Wie viele Linien hat ein Notensystem?",
+   "antwort": "fünf",
+   "falsch": [
+    "drei",
+    "zehn"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-034",
+   "typ": "quiz",
+   "frage": "Was bedeutet „forte“?",
+   "antwort": "laut",
+   "falsch": [
+    "leise",
+    "langsam"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-035",
+   "typ": "quiz",
+   "frage": "Was bedeutet „piano“ in der Musik?",
+   "antwort": "leise",
+   "falsch": [
+    "laut",
+    "schnell"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-036",
+   "typ": "quiz",
+   "frage": "Wer leitet ein Orchester?",
+   "antwort": "die Dirigentin oder der Dirigent",
+   "falsch": [
+    "die Sängerin",
+    "der Zuschauer"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-037",
+   "typ": "quiz",
+   "frage": "Wie nennt man eine Gruppe, die zusammen singt?",
+   "antwort": "Chor",
+   "falsch": [
+    "Orchester",
+    "Band"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-038",
+   "typ": "quiz",
+   "frage": "Was ist ein Kanon?",
+   "antwort": "Die Gruppen beginnen nacheinander mit demselben Lied.",
+   "falsch": [
+    "Alle singen verschiedene Lieder.",
+    "Ein Lied ohne Melodie"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-039",
+   "typ": "quiz",
+   "frage": "Zu welcher Gruppe gehört die Trompete?",
+   "antwort": "Blechblasinstrumente",
+   "falsch": [
+    "Streichinstrumente",
+    "Tasteninstrumente"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-040",
+   "typ": "quiz",
+   "frage": "Zu welcher Gruppe gehört die Trommel?",
+   "antwort": "Schlaginstrumente",
+   "falsch": [
+    "Zupfinstrumente",
+    "Blasinstrumente"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-041",
+   "typ": "quiz",
+   "frage": "Zu welcher Gruppe gehört die Blockflöte?",
+   "antwort": "Holzblasinstrumente",
+   "falsch": [
+    "Schlaginstrumente",
+    "Streichinstrumente"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-042",
+   "typ": "quiz",
+   "frage": "Welches Instrument gehört zu den Zupfinstrumenten?",
+   "antwort": "Harfe",
+   "falsch": [
+    "Tuba",
+    "Pauke"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-043",
+   "typ": "quiz",
+   "frage": "Wie nennt man die Stelle, an der man nicht spielt?",
+   "antwort": "Pause",
+   "falsch": [
+    "Takt",
+    "Refrain"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-044",
+   "typ": "quiz",
+   "frage": "Welches ist das größte Streichinstrument im Orchester?",
+   "antwort": "Kontrabass",
+   "falsch": [
+    "Geige",
+    "Bratsche"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-045",
+   "typ": "quiz",
+   "frage": "Womit erzeugt man bei der Blockflöte den Ton?",
+   "antwort": "mit dem Atem",
+   "falsch": [
+    "mit einem Bogen",
+    "mit einem Schlägel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-046",
+   "typ": "quiz",
+   "frage": "Was macht man bei einem Echo-Spiel?",
+   "antwort": "etwas nachmachen",
+   "falsch": [
+    "ganz schnell rennen",
+    "still sein"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-047",
+   "typ": "quiz",
+   "frage": "Welches Instrument hat Holzplatten?",
+   "antwort": "Xylophon",
+   "falsch": [
+    "Triangel",
+    "Trompete"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-048",
+   "typ": "quiz",
+   "frage": "Wie heißt das Zeichen am Anfang der Notenlinien für hohe Töne?",
+   "antwort": "Violinschlüssel",
+   "falsch": [
+    "Haustürschlüssel",
+    "Notenkopf"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-049",
+   "typ": "quiz",
+   "frage": "Was ist ein Dirigentenstab?",
+   "antwort": "ein Stab, mit dem man das Orchester leitet",
+   "falsch": [
+    "eine Flöte",
+    "eine Trommel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-050",
+   "typ": "quiz",
+   "frage": "Welches Instrument hat Ventile?",
+   "antwort": "Trompete",
+   "falsch": [
+    "Geige",
+    "Klavier"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-051",
+   "typ": "quiz",
+   "frage": "Was braucht man für einen Rhythmus?",
+   "antwort": "lange und kurze Töne",
+   "falsch": [
+    "nur Farben",
+    "nur Wörter"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-052",
+   "typ": "quiz",
+   "frage": "Welches Instrument klingt am tiefsten?",
+   "antwort": "Tuba",
+   "falsch": [
+    "Piccoloflöte",
+    "Triangel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-053",
+   "typ": "rf",
+   "aussage": "Eine Geige spielt man mit einem Bogen.",
+   "wahr": true,
+   "begruendung": "Richtig: Der Bogen streicht über die Saiten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-054",
+   "typ": "rf",
+   "aussage": "Ein Klavier hat nur weiße Tasten.",
+   "wahr": false,
+   "begruendung": "Falsch: Es hat weiße und schwarze Tasten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-055",
+   "typ": "rf",
+   "aussage": "Ein Chor ist eine Gruppe, die zusammen singt.",
+   "wahr": true,
+   "begruendung": "Richtig: Es gibt Kinderchöre, Schulchöre und viele mehr.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-056",
+   "typ": "rf",
+   "aussage": "Forte bedeutet leise.",
+   "wahr": false,
+   "begruendung": "Falsch: Forte bedeutet laut, piano bedeutet leise.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-057",
+   "typ": "rf",
+   "aussage": "Der Refrain wird mehrmals gleich gesungen.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Strophen ändern sich, der Refrain bleibt gleich.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-058",
+   "typ": "rf",
+   "aussage": "Die Trompete ist ein Streichinstrument.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie ist ein Blechblasinstrument.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-059",
+   "typ": "rf",
+   "aussage": "Das Notensystem hat fünf Linien.",
+   "wahr": true,
+   "begruendung": "Richtig: Noten stehen auf den Linien oder dazwischen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-060",
+   "typ": "rf",
+   "aussage": "Eine Trommel hat Saiten.",
+   "wahr": false,
+   "begruendung": "Falsch: Eine Trommel hat ein Fell, auf das man schlägt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-061",
+   "typ": "rf",
+   "aussage": "Bei einem Kanon setzen die Gruppen nacheinander ein.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel „Bruder Jakob“.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-062",
+   "typ": "rf",
+   "aussage": "Pausen gibt es in der Musik nicht.",
+   "wahr": false,
+   "begruendung": "Falsch: Pausen sind wichtig – dort ist es kurz still.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-063",
+   "typ": "rf",
+   "aussage": "Die Gitarre ist ein Zupfinstrument.",
+   "wahr": true,
+   "begruendung": "Richtig: Man zupft oder schlägt die Saiten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-064",
+   "typ": "rf",
+   "aussage": "Ein Orchester besteht nur aus Trommeln.",
+   "wahr": false,
+   "begruendung": "Falsch: Im Orchester gibt es Streich-, Blas- und Schlaginstrumente.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-065",
+   "typ": "rf",
+   "aussage": "Unsere Stimme ist auch ein Instrument.",
+   "wahr": true,
+   "begruendung": "Richtig: Mit ihr können wir singen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-066",
+   "typ": "rf",
+   "aussage": "Die Blockflöte ist ein Schlaginstrument.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Blockflöte ist ein Blasinstrument.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-067",
+   "typ": "rf",
+   "aussage": "Ein Xylophon hat Holzplatten.",
+   "wahr": true,
+   "begruendung": "Richtig: Kurze Platten klingen hoch, lange tief.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-068",
+   "typ": "rf",
+   "aussage": "Große Instrumente klingen meistens höher als kleine.",
+   "wahr": false,
+   "begruendung": "Falsch: Große Instrumente klingen meistens tiefer.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-069",
+   "typ": "rf",
+   "aussage": "Die Tuba ist ein sehr tiefes Blechblasinstrument.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie ist das tiefste Blechblasinstrument im Orchester.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-070",
+   "typ": "rf",
+   "aussage": "Der Dirigent spielt im Orchester die Geige.",
+   "wahr": false,
+   "begruendung": "Falsch: Er oder sie leitet das Orchester und gibt Zeichen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-071",
+   "typ": "rf",
+   "aussage": "Musik kann laut oder leise sein.",
+   "wahr": true,
+   "begruendung": "Richtig: Das nennt man Lautstärke oder Dynamik.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-072",
+   "typ": "rf",
+   "aussage": "Eine Melodie besteht immer nur aus einem einzigen Ton.",
+   "wahr": false,
+   "begruendung": "Falsch: Eine Melodie ist eine Folge von verschiedenen Tönen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-073",
+   "typ": "rf",
+   "aussage": "Beim Klatschen kann man einen Rhythmus machen.",
+   "wahr": true,
+   "begruendung": "Richtig: Auch mit Stampfen oder Schnipsen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-074",
+   "typ": "rf",
+   "aussage": "Mit einem Triangel spielt man tiefe Töne.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Triangel klingt hell und hoch.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-075",
+   "typ": "rf",
+   "aussage": "Kurze Xylophonplatten klingen höher als lange.",
+   "wahr": true,
+   "begruendung": "Richtig: Je kürzer, desto höher.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-076",
+   "typ": "rf",
+   "aussage": "Die Harfe ist ein Blasinstrument.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Harfe ist ein Zupfinstrument.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-077",
+   "typ": "rf",
+   "aussage": "Noten schreiben Töne auf.",
+   "wahr": true,
+   "begruendung": "Richtig: So kann man Musik aufschreiben und nachspielen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-078",
+   "typ": "luecke",
+   "titel": "Instrumente",
+   "text": "Eine [Geige] spielt man mit einem Bogen. Auf einer [Trommel] spielt man mit den Händen oder mit Schlägeln. In eine [Flöte] bläst man hinein. Ein [Klavier] hat schwarze und weiße Tasten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-079",
+   "typ": "luecke",
+   "titel": "Ein Lied",
+   "text": "Ein Lied hat oft mehrere [Strophen]. Dazwischen kommt immer wieder der [Refrain]. Die [Melodie] kann man nachsingen. Den [Rhythmus] kann man klatschen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-080",
+   "typ": "luecke",
+   "titel": "Laut und leise",
+   "text": "Musik kann laut oder [leise] sein. Laut heißt in der Musik [forte]. Leise heißt [piano]. Eine Stelle, an der man nicht spielt, heißt [Pause].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-081",
+   "typ": "luecke",
+   "titel": "Das Orchester",
+   "text": "Im [Orchester] spielen viele Musikerinnen und Musiker zusammen. Sie werden von einer [Dirigentin] oder einem Dirigenten geleitet. Es gibt Streich-, Blas- und [Schlaginstrumente].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-082",
+   "typ": "luecke",
+   "titel": "Noten",
+   "text": "Musik kann man mit [Noten] aufschreiben. Sie stehen auf fünf [Notenlinien]. Am Anfang steht oft der [Violinschlüssel].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-083",
+   "typ": "ordnen",
+   "titel": "Vom kleinsten zum größten Streichinstrument",
+   "schritte": [
+    "Geige",
+    "Bratsche",
+    "Cello",
+    "Kontrabass"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-084",
+   "typ": "ordnen",
+   "titel": "So singen wir ein Lied gemeinsam",
+   "schritte": [
+    "Gut hinstellen und tief einatmen",
+    "Zuhören, wie die Melodie geht",
+    "Die erste Strophe mitsingen",
+    "Den Refrain laut mitsingen",
+    "Am Ende gemeinsam aufhören"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-085",
+   "typ": "ordnen",
+   "titel": "Lautstärke: von leise nach laut",
+   "schritte": [
+    "pianissimo (sehr leise)",
+    "piano (leise)",
+    "mezzoforte (mittellaut)",
+    "forte (laut)",
+    "fortissimo (sehr laut)"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-086",
+   "typ": "ordnen",
+   "titel": "Ein Kanon in drei Gruppen",
+   "schritte": [
+    "Gruppe 1 beginnt zu singen.",
+    "Gruppe 2 setzt ein, wenn Gruppe 1 die erste Zeile fertig hat.",
+    "Gruppe 3 setzt ein, wenn Gruppe 2 die erste Zeile fertig hat.",
+    "Alle singen gleichzeitig verschiedene Zeilen.",
+    "Jede Gruppe hört nacheinander auf."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-087",
+   "typ": "ordnen",
+   "titel": "Vom hohen zum tiefen Blasinstrument",
+   "schritte": [
+    "Piccoloflöte",
+    "Querflöte",
+    "Trompete",
+    "Posaune",
+    "Tuba"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-088",
+   "typ": "sortieren",
+   "titel": "Wie wird das Instrument gespielt?",
+   "gruppen": [
+    {
+     "name": "streichen",
+     "items": [
+      "Geige",
+      "Cello",
+      "Kontrabass"
+     ]
+    },
+    {
+     "name": "zupfen",
+     "items": [
+      "Gitarre",
+      "Harfe",
+      "Ukulele"
+     ]
+    },
+    {
+     "name": "blasen",
+     "items": [
+      "Flöte",
+      "Trompete",
+      "Saxofon"
+     ]
+    },
+    {
+     "name": "schlagen",
+     "items": [
+      "Trommel",
+      "Triangel",
+      "Xylophon"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-089",
+   "typ": "sortieren",
+   "titel": "Laut oder leise?",
+   "gruppen": [
+    {
+     "name": "eher laut",
+     "items": [
+      "Feuerwehrsirene",
+      "Rockkonzert",
+      "Pauke"
+     ]
+    },
+    {
+     "name": "eher leise",
+     "items": [
+      "Flüstern",
+      "Blätterrauschen",
+      "Spieluhr"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-090",
+   "typ": "sortieren",
+   "titel": "Hoch oder tief?",
+   "gruppen": [
+    {
+     "name": "hoch",
+     "items": [
+      "Vogelgezwitscher",
+      "Triangel",
+      "Piccoloflöte"
+     ]
+    },
+    {
+     "name": "tief",
+     "items": [
+      "Brummbär",
+      "Tuba",
+      "Kontrabass"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-091",
+   "typ": "sortieren",
+   "titel": "Holz oder Metall?",
+   "gruppen": [
+    {
+     "name": "meist aus Holz",
+     "items": [
+      "Blockflöte",
+      "Geige",
+      "Xylophon"
+     ]
+    },
+    {
+     "name": "meist aus Metall",
+     "items": [
+      "Trompete",
+      "Triangel",
+      "Becken"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-092",
+   "typ": "sortieren",
+   "titel": "Instrument oder Geräusch?",
+   "gruppen": [
+    {
+     "name": "Instrument",
+     "items": [
+      "Klavier",
+      "Gitarre",
+      "Flöte"
+     ]
+    },
+    {
+     "name": "Geräusch aus dem Alltag",
+     "items": [
+      "Türklingel",
+      "Regen",
+      "Staubsauger"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-093",
+   "typ": "thema",
+   "titel": "Mein Lieblingsinstrument",
+   "stichworte": [
+    "Name",
+    "Aussehen",
+    "Klang",
+    "laut/leise",
+    "wie man es spielt"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-094",
+   "typ": "thema",
+   "titel": "Musik im Alltag",
+   "stichworte": [
+    "Radio",
+    "Feste",
+    "Werbung",
+    "Sport",
+    "Geburtstag"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-095",
+   "typ": "thema",
+   "titel": "Geräusche im Wald",
+   "stichworte": [
+    "Vögel",
+    "Wind",
+    "Bach",
+    "Knacken",
+    "Specht"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-096",
+   "typ": "thema",
+   "titel": "Ein Orchester",
+   "stichworte": [
+    "Streicher",
+    "Bläser",
+    "Schlagzeug",
+    "Dirigent",
+    "Konzert"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-097",
+   "typ": "thema",
+   "titel": "Klanggeschichte: Ein Gewitter",
+   "stichworte": [
+    "Regen",
+    "Donner",
+    "Wind",
+    "leise",
+    "laut"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-098",
+   "typ": "diskussion",
+   "frage": "Welche Musik hörst du gern – und warum?",
+   "impulse": [
+    "Lieblingslied",
+    "laut oder leise",
+    "mit wem"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-099",
+   "typ": "diskussion",
+   "frage": "Soll in der Pause Musik laufen?",
+   "impulse": [
+    "gute Laune",
+    "Ruhe",
+    "wer sucht aus"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-100",
+   "typ": "diskussion",
+   "frage": "Kann man ohne Instrument Musik machen?",
+   "impulse": [
+    "Stimme",
+    "Klatschen",
+    "Alltagsgegenstände"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-101",
+   "typ": "diskussion",
+   "frage": "Welches Instrument würdest du gern lernen?",
+   "impulse": [
+    "Klang",
+    "Größe",
+    "Üben"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-102",
+   "typ": "diskussion",
+   "frage": "Warum singen Menschen auf Festen?",
+   "impulse": [
+    "Gemeinschaft",
+    "Freude",
+    "Tradition"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "mu-103",
+   "typ": "begriff",
+   "begriff": "Notenwert",
+   "erklaerung": "Gibt an, wie lange ein Ton dauert, zum Beispiel Viertelnote.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-104",
+   "typ": "begriff",
+   "begriff": "Ganze Note",
+   "erklaerung": "Note mit vier Schlägen im 4/4-Takt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-105",
+   "typ": "begriff",
+   "begriff": "Halbe Note",
+   "erklaerung": "Note mit zwei Schlägen im 4/4-Takt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-106",
+   "typ": "begriff",
+   "begriff": "Viertelnote",
+   "erklaerung": "Note mit einem Schlag im 4/4-Takt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-107",
+   "typ": "begriff",
+   "begriff": "Achtelnote",
+   "erklaerung": "Note mit einem halben Schlag im 4/4-Takt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-108",
+   "typ": "begriff",
+   "begriff": "Taktart",
+   "erklaerung": "Gibt an, wie viele Schläge ein Takt hat, zum Beispiel 3/4.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-109",
+   "typ": "begriff",
+   "begriff": "Auftakt",
+   "erklaerung": "Unvollständiger Takt am Anfang eines Stücks.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-110",
+   "typ": "begriff",
+   "begriff": "Tonleiter",
+   "erklaerung": "Folge von Tönen in festgelegten Abständen, zum Beispiel C-Dur.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-111",
+   "typ": "begriff",
+   "begriff": "Dur",
+   "erklaerung": "Tongeschlecht, das oft hell und fröhlich klingt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-112",
+   "typ": "begriff",
+   "begriff": "Moll",
+   "erklaerung": "Tongeschlecht, das oft dunkel oder traurig klingt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-113",
+   "typ": "begriff",
+   "begriff": "Intervall",
+   "erklaerung": "Abstand zwischen zwei Tönen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-114",
+   "typ": "begriff",
+   "begriff": "Oktave",
+   "erklaerung": "Intervall von acht Tonstufen, zum Beispiel c bis c'.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-115",
+   "typ": "begriff",
+   "begriff": "Akkord",
+   "erklaerung": "Zusammenklang von mindestens drei Tönen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-116",
+   "typ": "begriff",
+   "begriff": "Dreiklang",
+   "erklaerung": "Akkord aus Grundton, Terz und Quinte.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-117",
+   "typ": "begriff",
+   "begriff": "Vorzeichen",
+   "erklaerung": "Zeichen wie Kreuz oder b, die einen Ton erhöhen oder erniedrigen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-118",
+   "typ": "begriff",
+   "begriff": "Kreuz",
+   "erklaerung": "Vorzeichen, das einen Ton um einen Halbton erhöht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-119",
+   "typ": "begriff",
+   "begriff": "Dynamik",
+   "erklaerung": "Lautstärkegestaltung in der Musik.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-120",
+   "typ": "begriff",
+   "begriff": "Crescendo",
+   "erklaerung": "Allmählich lauter werden.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-121",
+   "typ": "begriff",
+   "begriff": "Decrescendo",
+   "erklaerung": "Allmählich leiser werden.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-122",
+   "typ": "begriff",
+   "begriff": "Tempo",
+   "erklaerung": "Geschwindigkeit eines Musikstücks.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-123",
+   "typ": "begriff",
+   "begriff": "Allegro",
+   "erklaerung": "Schnelles, munteres Tempo.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-124",
+   "typ": "begriff",
+   "begriff": "Adagio",
+   "erklaerung": "Langsames Tempo.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-125",
+   "typ": "begriff",
+   "begriff": "Sinfonie",
+   "erklaerung": "Großes Orchesterwerk, meist in mehreren Sätzen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-126",
+   "typ": "begriff",
+   "begriff": "Oper",
+   "erklaerung": "Bühnenwerk, in dem die Handlung gesungen wird.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-127",
+   "typ": "begriff",
+   "begriff": "Musical",
+   "erklaerung": "Bühnenstück mit Gesang, Tanz und gesprochenen Szenen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-128",
+   "typ": "begriff",
+   "begriff": "Ostinato",
+   "erklaerung": "Ständig wiederholte kurze musikalische Figur.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-129",
+   "typ": "begriff",
+   "begriff": "Improvisation",
+   "erklaerung": "Musik, die im Moment des Spielens erfunden wird.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-130",
+   "typ": "begriff",
+   "begriff": "Rondo",
+   "erklaerung": "Form, in der ein Hauptteil immer wiederkehrt (A B A C A).",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-131",
+   "typ": "quiz",
+   "frage": "Wie viele Schläge hat eine halbe Note im 4/4-Takt?",
+   "antwort": "zwei",
+   "falsch": [
+    "einer",
+    "vier"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-132",
+   "typ": "quiz",
+   "frage": "Wie viele Achtelnoten ergeben zusammen eine Viertelnote?",
+   "antwort": "zwei",
+   "falsch": [
+    "vier",
+    "acht"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-133",
+   "typ": "quiz",
+   "frage": "Wie viele Viertelnoten passen in einen 3/4-Takt?",
+   "antwort": "drei",
+   "falsch": [
+    "vier",
+    "zwei"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-134",
+   "typ": "quiz",
+   "frage": "Wie heißt der Ton zwischen a und c im deutschen Tonsystem?",
+   "antwort": "h",
+   "falsch": [
+    "b",
+    "d"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-135",
+   "typ": "quiz",
+   "frage": "Was bedeutet ein Kreuz vor einer Note?",
+   "antwort": "Der Ton wird um einen Halbton erhöht.",
+   "falsch": [
+    "Der Ton wird erniedrigt.",
+    "Der Ton entfällt."
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-136",
+   "typ": "quiz",
+   "frage": "Wie nennt man den Abstand von acht Tonstufen?",
+   "antwort": "Oktave",
+   "falsch": [
+    "Quinte",
+    "Terz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-137",
+   "typ": "quiz",
+   "frage": "Aus welchen Tönen besteht der C-Dur-Dreiklang?",
+   "antwort": "c – e – g",
+   "falsch": [
+    "c – d – e",
+    "c – f – a"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-138",
+   "typ": "quiz",
+   "frage": "Wie klingt Moll häufig?",
+   "antwort": "eher dunkel oder traurig",
+   "falsch": [
+    "immer fröhlich",
+    "immer laut"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-139",
+   "typ": "quiz",
+   "frage": "Was bedeutet „crescendo“?",
+   "antwort": "allmählich lauter werden",
+   "falsch": [
+    "allmählich langsamer werden",
+    "plötzlich aufhören"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-140",
+   "typ": "quiz",
+   "frage": "Was bedeutet „Adagio“?",
+   "antwort": "langsam",
+   "falsch": [
+    "sehr schnell",
+    "laut"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-141",
+   "typ": "quiz",
+   "frage": "Wer komponierte die „Zauberflöte“?",
+   "antwort": "Wolfgang Amadeus Mozart",
+   "falsch": [
+    "Ludwig van Beethoven",
+    "Johann Sebastian Bach"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-142",
+   "typ": "quiz",
+   "frage": "Welcher Komponist wurde in Bonn geboren und verlor später sein Gehör?",
+   "antwort": "Ludwig van Beethoven",
+   "falsch": [
+    "Wolfgang Amadeus Mozart",
+    "Franz Schubert"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-143",
+   "typ": "quiz",
+   "frage": "In welcher Stadt wurde Mozart geboren?",
+   "antwort": "Salzburg",
+   "falsch": [
+    "Wien",
+    "Leipzig"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-144",
+   "typ": "quiz",
+   "frage": "Welcher Komponist war Thomaskantor in Leipzig?",
+   "antwort": "Johann Sebastian Bach",
+   "falsch": [
+    "Joseph Haydn",
+    "Richard Wagner"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-145",
+   "typ": "quiz",
+   "frage": "In welcher Epoche lebte Johann Sebastian Bach?",
+   "antwort": "Barock",
+   "falsch": [
+    "Romantik",
+    "Moderne"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-146",
+   "typ": "quiz",
+   "frage": "Wie heißt ein Bühnenwerk, in dem fast alles gesungen wird?",
+   "antwort": "Oper",
+   "falsch": [
+    "Hörspiel",
+    "Ballett"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-147",
+   "typ": "quiz",
+   "frage": "Was ist ein Musical?",
+   "antwort": "ein Bühnenstück mit Gesang, Tanz und Sprechszenen",
+   "falsch": [
+    "ein Instrument",
+    "ein Notenwert"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-148",
+   "typ": "quiz",
+   "frage": "Wo entstand der Jazz?",
+   "antwort": "in den USA (New Orleans)",
+   "falsch": [
+    "in Österreich",
+    "in Japan"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-149",
+   "typ": "quiz",
+   "frage": "Welche Musikrichtung entstand in den 1970er-Jahren in der Bronx in New York?",
+   "antwort": "Hip-Hop",
+   "falsch": [
+    "Barockmusik",
+    "Volksmusik"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-150",
+   "typ": "quiz",
+   "frage": "Welche Taktart hat ein Walzer?",
+   "antwort": "3/4-Takt",
+   "falsch": [
+    "4/4-Takt",
+    "2/4-Takt"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-151",
+   "typ": "quiz",
+   "frage": "Wie viele Linien hat ein Notensystem?",
+   "antwort": "fünf",
+   "falsch": [
+    "vier",
+    "sechs"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-152",
+   "typ": "quiz",
+   "frage": "Was ist ein Ostinato?",
+   "antwort": "eine ständig wiederholte musikalische Figur",
+   "falsch": [
+    "eine Pause",
+    "eine Oper"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-153",
+   "typ": "quiz",
+   "frage": "Welches Instrument gehört zur Familie der Holzblasinstrumente, obwohl es meist aus Metall ist?",
+   "antwort": "Saxofon",
+   "falsch": [
+    "Trompete",
+    "Posaune"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-154",
+   "typ": "quiz",
+   "frage": "Wie viele Tasten hat ein normales Klavier?",
+   "antwort": "88",
+   "falsch": [
+    "52",
+    "100"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-155",
+   "typ": "quiz",
+   "frage": "Was ist ein Akkord?",
+   "antwort": "ein Zusammenklang von mindestens drei Tönen",
+   "falsch": [
+    "ein einzelner Ton",
+    "eine Taktart"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-156",
+   "typ": "quiz",
+   "frage": "Welche Form hat ein Rondo?",
+   "antwort": "A B A C A …",
+   "falsch": [
+    "A A A A",
+    "A B C D"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-157",
+   "typ": "rf",
+   "aussage": "Eine ganze Note dauert im 4/4-Takt vier Schläge.",
+   "wahr": true,
+   "begruendung": "Richtig: Das ist ein ganzer Takt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-158",
+   "typ": "rf",
+   "aussage": "Eine Achtelnote ist länger als eine Viertelnote.",
+   "wahr": false,
+   "begruendung": "Falsch: Eine Achtelnote ist halb so lang wie eine Viertelnote.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-159",
+   "typ": "rf",
+   "aussage": "Im deutschen Tonsystem heißt der Ton nach a der Ton h.",
+   "wahr": true,
+   "begruendung": "Richtig: Im Englischen heißt er B.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-160",
+   "typ": "rf",
+   "aussage": "Ein b vor einer Note erhöht den Ton.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein b erniedrigt den Ton um einen Halbton; ein Kreuz erhöht ihn.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-161",
+   "typ": "rf",
+   "aussage": "Moll klingt oft dunkler als Dur.",
+   "wahr": true,
+   "begruendung": "Richtig: Das ist aber nur eine grobe Faustregel.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-162",
+   "typ": "rf",
+   "aussage": "Ein Walzer steht meist im 4/4-Takt.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Walzer steht im 3/4-Takt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-163",
+   "typ": "rf",
+   "aussage": "Ludwig van Beethoven komponierte auch, als er fast taub war.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel seine 9. Sinfonie.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-164",
+   "typ": "rf",
+   "aussage": "Mozart wurde in Berlin geboren.",
+   "wahr": false,
+   "begruendung": "Falsch: Mozart wurde 1756 in Salzburg geboren.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-165",
+   "typ": "rf",
+   "aussage": "Johann Sebastian Bach war ein Komponist des Barock.",
+   "wahr": true,
+   "begruendung": "Richtig: Er lebte von 1685 bis 1750.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-166",
+   "typ": "rf",
+   "aussage": "In einer Oper wird gar nicht gesungen.",
+   "wahr": false,
+   "begruendung": "Falsch: In der Oper wird die Handlung vor allem gesungen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-167",
+   "typ": "rf",
+   "aussage": "Crescendo bedeutet, allmählich lauter zu werden.",
+   "wahr": true,
+   "begruendung": "Richtig: Das Gegenteil ist decrescendo.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-168",
+   "typ": "rf",
+   "aussage": "Allegro bedeutet langsam.",
+   "wahr": false,
+   "begruendung": "Falsch: Allegro bedeutet schnell und munter.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-169",
+   "typ": "rf",
+   "aussage": "Eine Oktave umfasst acht Tonstufen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel von c' bis c''.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-170",
+   "typ": "rf",
+   "aussage": "Ein Akkord besteht aus genau einem Ton.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Akkord besteht aus mindestens drei Tönen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-171",
+   "typ": "rf",
+   "aussage": "Jazz entstand in den USA.",
+   "wahr": true,
+   "begruendung": "Richtig: Besonders in New Orleans um 1900.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-172",
+   "typ": "rf",
+   "aussage": "Hip-Hop entstand im 18. Jahrhundert in Wien.",
+   "wahr": false,
+   "begruendung": "Falsch: Hip-Hop entstand in den 1970er-Jahren in New York.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-173",
+   "typ": "rf",
+   "aussage": "Ein Auftakt ist ein unvollständiger Takt am Anfang.",
+   "wahr": true,
+   "begruendung": "Richtig: Er wird oft mit dem letzten Takt ergänzt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-174",
+   "typ": "rf",
+   "aussage": "Das Saxofon ist ein Blechblasinstrument.",
+   "wahr": false,
+   "begruendung": "Falsch: Es zählt zu den Holzblasinstrumenten, weil der Ton mit einem Rohrblatt entsteht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-175",
+   "typ": "rf",
+   "aussage": "Ein Klavier hat 88 Tasten.",
+   "wahr": true,
+   "begruendung": "Richtig: 52 weiße und 36 schwarze.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-176",
+   "typ": "rf",
+   "aussage": "Zwischen allen weißen Klaviertasten liegt eine schwarze Taste.",
+   "wahr": false,
+   "begruendung": "Falsch: Zwischen e und f sowie zwischen h und c gibt es keine schwarze Taste.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-177",
+   "typ": "rf",
+   "aussage": "Bei einer Improvisation wird die Musik beim Spielen erfunden.",
+   "wahr": true,
+   "begruendung": "Richtig: Das ist besonders im Jazz wichtig.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-178",
+   "typ": "rf",
+   "aussage": "Dynamik bezeichnet das Tempo eines Stückes.",
+   "wahr": false,
+   "begruendung": "Falsch: Dynamik bezeichnet die Lautstärke; das Tempo ist die Geschwindigkeit.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-179",
+   "typ": "rf",
+   "aussage": "Eine Sinfonie ist ein großes Werk für Orchester.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie hat meist mehrere Sätze.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-180",
+   "typ": "rf",
+   "aussage": "Ein Kanon ist ein Musikinstrument.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Kanon ist ein Lied, bei dem die Stimmen nacheinander einsetzen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-181",
+   "typ": "rf",
+   "aussage": "Der C-Dur-Dreiklang besteht aus c, e und g.",
+   "wahr": true,
+   "begruendung": "Richtig: Grundton, Terz und Quinte.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-182",
+   "typ": "luecke",
+   "titel": "Notenwerte",
+   "text": "Eine [ganze] Note dauert im 4/4-Takt vier Schläge. Eine [halbe] Note dauert zwei Schläge. Eine [Viertelnote] dauert einen Schlag. Zwei [Achtelnoten] dauern zusammen so lang wie eine Viertelnote.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-183",
+   "typ": "luecke",
+   "titel": "Dur und Moll",
+   "text": "Die beiden wichtigsten Tongeschlechter heißen [Dur] und [Moll]. Moll klingt oft [dunkler]. Eine Folge von Tönen in festen Abständen nennt man [Tonleiter]. Einen Zusammenklang aus drei Tönen nennt man [Dreiklang].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-184",
+   "typ": "luecke",
+   "titel": "Wiener Klassik",
+   "text": "Zur Wiener Klassik gehören Joseph [Haydn], Wolfgang Amadeus [Mozart] und Ludwig van [Beethoven]. Mozart wurde in [Salzburg] geboren. Beethoven verlor im Laufe seines Lebens sein [Gehör].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-185",
+   "typ": "luecke",
+   "titel": "Tempo und Dynamik",
+   "text": "Die Geschwindigkeit eines Stücks heißt [Tempo]. Allegro bedeutet [schnell], Adagio bedeutet [langsam]. Die Lautstärke nennt man [Dynamik]. Wird die Musik allmählich lauter, steht in den Noten [crescendo].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-186",
+   "typ": "luecke",
+   "titel": "Bühnenmusik",
+   "text": "In einer [Oper] wird die Handlung gesungen. Ein [Musical] verbindet Gesang, Tanz und Sprechszenen. Ein großes Orchesterwerk mit mehreren Sätzen heißt [Sinfonie].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-187",
+   "typ": "luecke",
+   "titel": "Das Klavier",
+   "text": "Ein Klavier hat [88] Tasten. Die Töne der weißen Tasten heißen c, d, e, f, g, a und [h]. Zwischen e und f gibt es keine [schwarze] Taste. Der Abstand von c bis zum nächsten c heißt [Oktave].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-188",
+   "typ": "ordnen",
+   "titel": "Notenwerte (vom längsten zum kürzesten)",
+   "schritte": [
+    "ganze Note",
+    "halbe Note",
+    "Viertelnote",
+    "Achtelnote",
+    "Sechzehntelnote"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-189",
+   "typ": "ordnen",
+   "titel": "Musikepochen (von früh nach spät)",
+   "schritte": [
+    "Mittelalter",
+    "Renaissance",
+    "Barock",
+    "Klassik",
+    "Romantik",
+    "Moderne"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-190",
+   "typ": "ordnen",
+   "titel": "Komponisten nach Geburtsjahr",
+   "schritte": [
+    "Johann Sebastian Bach (1685)",
+    "Joseph Haydn (1732)",
+    "Wolfgang Amadeus Mozart (1756)",
+    "Ludwig van Beethoven (1770)",
+    "Franz Schubert (1797)"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-191",
+   "typ": "ordnen",
+   "titel": "Die C-Dur-Tonleiter aufwärts",
+   "schritte": [
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "a",
+    "h",
+    "c"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-192",
+   "typ": "ordnen",
+   "titel": "Tempo (von langsam nach schnell)",
+   "schritte": [
+    "Largo",
+    "Adagio",
+    "Andante",
+    "Allegro",
+    "Presto"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-193",
+   "typ": "ordnen",
+   "titel": "Ein Popsong (typischer Aufbau)",
+   "schritte": [
+    "Intro",
+    "Strophe 1",
+    "Refrain",
+    "Strophe 2",
+    "Refrain",
+    "Bridge",
+    "Refrain",
+    "Outro"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-194",
+   "typ": "sortieren",
+   "titel": "Instrumentenfamilien im Orchester",
+   "gruppen": [
+    {
+     "name": "Streicher",
+     "items": [
+      "Violine",
+      "Viola",
+      "Violoncello",
+      "Kontrabass"
+     ]
+    },
+    {
+     "name": "Holzbläser",
+     "items": [
+      "Querflöte",
+      "Oboe",
+      "Klarinette",
+      "Fagott"
+     ]
+    },
+    {
+     "name": "Blechbläser",
+     "items": [
+      "Trompete",
+      "Horn",
+      "Posaune",
+      "Tuba"
+     ]
+    },
+    {
+     "name": "Schlagwerk",
+     "items": [
+      "Pauke",
+      "Becken",
+      "Triangel",
+      "Xylophon"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-195",
+   "typ": "sortieren",
+   "titel": "Tempo oder Dynamik?",
+   "gruppen": [
+    {
+     "name": "Tempo",
+     "items": [
+      "Allegro",
+      "Adagio",
+      "Presto",
+      "Andante"
+     ]
+    },
+    {
+     "name": "Dynamik",
+     "items": [
+      "piano",
+      "forte",
+      "crescendo",
+      "fortissimo"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-196",
+   "typ": "sortieren",
+   "titel": "Welche Epoche?",
+   "gruppen": [
+    {
+     "name": "Barock",
+     "items": [
+      "Bach",
+      "Händel",
+      "Vivaldi"
+     ]
+    },
+    {
+     "name": "Klassik",
+     "items": [
+      "Haydn",
+      "Mozart",
+      "Beethoven (frühe Werke)"
+     ]
+    },
+    {
+     "name": "Romantik",
+     "items": [
+      "Schubert",
+      "Schumann",
+      "Brahms"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-197",
+   "typ": "sortieren",
+   "titel": "Welcher Notenwert?",
+   "gruppen": [
+    {
+     "name": "ein Schlag (4/4)",
+     "items": [
+      "Viertelnote",
+      "Viertelpause"
+     ]
+    },
+    {
+     "name": "zwei Schläge",
+     "items": [
+      "halbe Note",
+      "halbe Pause"
+     ]
+    },
+    {
+     "name": "vier Schläge",
+     "items": [
+      "ganze Note",
+      "ganze Pause"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-198",
+   "typ": "sortieren",
+   "titel": "Dur oder Moll (typischer Ausdruck)?",
+   "gruppen": [
+    {
+     "name": "oft Dur",
+     "items": [
+      "Geburtstagslied",
+      "Marsch",
+      "Fanfare"
+     ]
+    },
+    {
+     "name": "oft Moll",
+     "items": [
+      "Klagelied",
+      "Trauermarsch",
+      "Wiegenlied in Moll"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-199",
+   "typ": "sortieren",
+   "titel": "Bühnenwerk",
+   "gruppen": [
+    {
+     "name": "Oper",
+     "items": [
+      "Die Zauberflöte",
+      "Carmen",
+      "Hänsel und Gretel"
+     ]
+    },
+    {
+     "name": "Ballett",
+     "items": [
+      "Schwanensee",
+      "Der Nussknacker",
+      "Dornröschen"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-200",
+   "typ": "thema",
+   "titel": "Ein Instrument vorstellen",
+   "stichworte": [
+    "Familie",
+    "Bauweise",
+    "Tonerzeugung",
+    "Klang",
+    "bekannte Stücke"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-201",
+   "typ": "thema",
+   "titel": "Wolfgang Amadeus Mozart",
+   "stichworte": [
+    "Salzburg",
+    "Wunderkind",
+    "Reisen",
+    "Zauberflöte",
+    "Wien"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-202",
+   "typ": "thema",
+   "titel": "Musik und Gefühle",
+   "stichworte": [
+    "Dur",
+    "Moll",
+    "Tempo",
+    "Lautstärke",
+    "Filmmusik"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-203",
+   "typ": "thema",
+   "titel": "Musik in den Medien",
+   "stichworte": [
+    "Werbung",
+    "Film",
+    "Streaming",
+    "Charts",
+    "Urheberrecht"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-204",
+   "typ": "thema",
+   "titel": "Jazz",
+   "stichworte": [
+    "New Orleans",
+    "Improvisation",
+    "Swing",
+    "Saxofon",
+    "Blues"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-205",
+   "typ": "thema",
+   "titel": "Hip-Hop",
+   "stichworte": [
+    "New York",
+    "Rap",
+    "DJ",
+    "Breakdance",
+    "Graffiti"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-206",
+   "typ": "diskussion",
+   "frage": "Sollte Musik in der Schule Pflichtfach bleiben?",
+   "impulse": [
+    "Kreativität",
+    "Gemeinschaft",
+    "Begabung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-207",
+   "typ": "diskussion",
+   "frage": "Ist Musik aus dem Computer echte Musik?",
+   "impulse": [
+    "Instrumente",
+    "Kreativität",
+    "Technik"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-208",
+   "typ": "diskussion",
+   "frage": "Darf man Lieder anderer einfach für eigene Videos benutzen?",
+   "impulse": [
+    "Urheberrecht",
+    "Fairness",
+    "Kreativität"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-209",
+   "typ": "diskussion",
+   "frage": "Warum mögen Menschen unterschiedliche Musik?",
+   "impulse": [
+    "Gewohnheit",
+    "Freunde",
+    "Gefühle"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "mu-210",
+   "typ": "diskussion",
+   "frage": "Sollten Konzerte für Jugendliche billiger sein?",
+   "impulse": [
+    "Kultur für alle",
+    "Kosten",
+    "Künstlerinnen und Künstler"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  }
+ ]
+}

@@ -14,6 +14,11 @@ import physik from '../../../content/physik/wissen.json';
 import sachunterricht from '../../../content/sachunterricht/wissen.json';
 import technik from '../../../content/technik/wissen.json';
 import wbs from '../../../content/wbs/wissen.json';
+import musik from '../../../content/musik/wissen.json';
+import religionEthik from '../../../content/religion_ethik/wissen.json';
+import sport from '../../../content/sport/wissen.json';
+import kunstWerken from '../../../content/kunst_werken/wissen.json';
+import bildendeKunst from '../../../content/bildende_kunst/wissen.json';
 import { registriereWissen } from './_wissen';
 
 const FAECHER: [string, string, unknown, [number, number]][] = [
@@ -29,6 +34,11 @@ const FAECHER: [string, string, unknown, [number, number]][] = [
   ['wbs', 'WBS', wbs, [7, 10]],
   ['informatik', 'Informatik', informatik, [7, 10]],
   ['aes', 'AES', aes, [7, 10]],
+  ['musik', 'Musik', musik, [1, 10]],
+  ['religion_ethik', 'Religion/Ethik', religionEthik, [1, 10]],
+  ['sport', 'Sport', sport, [1, 10]],
+  ['kunst_werken', 'Kunst/Werken', kunstWerken, [1, 4]],
+  ['bildende_kunst', 'Bildende Kunst', bildendeKunst, [5, 10]],
 ];
 
 for (const [id, name, bank, stufen] of FAECHER) registriereWissen({ id, name }, bank, stufen);

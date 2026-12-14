@@ -1,0 +1,1429 @@
+{
+ "id": "bildende_kunst.wissen",
+ "titel": "Bildende Kunst: Wissen",
+ "fach": "bildende_kunst",
+ "stufen": [
+  5,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "bk-001",
+   "typ": "begriff",
+   "begriff": "Farbkreis",
+   "erklaerung": "Kreisförmige Anordnung der Farben, zum Beispiel nach Johannes Itten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-002",
+   "typ": "begriff",
+   "begriff": "Primärfarben",
+   "erklaerung": "Grundfarben, aus denen andere Farben gemischt werden.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-003",
+   "typ": "begriff",
+   "begriff": "Sekundärfarben",
+   "erklaerung": "Farben, die aus zwei Primärfarben gemischt werden.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-004",
+   "typ": "begriff",
+   "begriff": "Komplementärfarben",
+   "erklaerung": "Farben, die sich im Farbkreis gegenüberliegen, zum Beispiel Rot und Grün.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-005",
+   "typ": "begriff",
+   "begriff": "Komplementärkontrast",
+   "erklaerung": "Spannung, die entsteht, wenn Komplementärfarben nebeneinanderstehen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-006",
+   "typ": "begriff",
+   "begriff": "Kalt-Warm-Kontrast",
+   "erklaerung": "Gegensatz zwischen warmen und kalten Farben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-007",
+   "typ": "begriff",
+   "begriff": "Hell-Dunkel-Kontrast",
+   "erklaerung": "Gegensatz zwischen hellen und dunklen Tönen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-008",
+   "typ": "begriff",
+   "begriff": "Perspektive",
+   "erklaerung": "Darstellung von Räumlichkeit auf einer Fläche.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-009",
+   "typ": "begriff",
+   "begriff": "Fluchtpunkt",
+   "erklaerung": "Punkt, in dem sich bei der Zentralperspektive alle Tiefenlinien treffen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-010",
+   "typ": "begriff",
+   "begriff": "Horizont",
+   "erklaerung": "Linie in Augenhöhe, auf der der Fluchtpunkt liegt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-011",
+   "typ": "begriff",
+   "begriff": "Vordergrund",
+   "erklaerung": "Bereich eines Bildes, der vorne liegt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-012",
+   "typ": "begriff",
+   "begriff": "Hintergrund",
+   "erklaerung": "Bereich eines Bildes, der hinten liegt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-013",
+   "typ": "begriff",
+   "begriff": "Komposition",
+   "erklaerung": "Aufbau und Anordnung der Elemente in einem Bild.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-014",
+   "typ": "begriff",
+   "begriff": "Goldener Schnitt",
+   "erklaerung": "Teilungsverhältnis, das oft als besonders harmonisch empfunden wird.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-015",
+   "typ": "begriff",
+   "begriff": "Schraffur",
+   "erklaerung": "Fläche aus parallelen Linien zur Darstellung von Licht und Schatten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-016",
+   "typ": "begriff",
+   "begriff": "Kreuzschraffur",
+   "erklaerung": "Sich kreuzende Linien für dunklere Flächen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-017",
+   "typ": "begriff",
+   "begriff": "Plastik",
+   "erklaerung": "Dreidimensionales Kunstwerk, das durch Aufbauen entsteht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-018",
+   "typ": "begriff",
+   "begriff": "Skulptur",
+   "erklaerung": "Dreidimensionales Kunstwerk, das durch Wegnehmen entsteht, zum Beispiel aus Stein.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-019",
+   "typ": "begriff",
+   "begriff": "Relief",
+   "erklaerung": "Erhabene oder vertiefte Darstellung auf einer Fläche.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-020",
+   "typ": "begriff",
+   "begriff": "Druckgrafik",
+   "erklaerung": "Bild, das durch Drucken vervielfältigt wird, zum Beispiel Linolschnitt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-021",
+   "typ": "begriff",
+   "begriff": "Impressionismus",
+   "erklaerung": "Kunstrichtung, die Lichtstimmungen und flüchtige Eindrücke malt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-022",
+   "typ": "begriff",
+   "begriff": "Expressionismus",
+   "erklaerung": "Kunstrichtung, die Gefühle mit kräftigen Farben ausdrückt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-023",
+   "typ": "begriff",
+   "begriff": "Kubismus",
+   "erklaerung": "Kunstrichtung, die Gegenstände in geometrische Formen zerlegt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-024",
+   "typ": "begriff",
+   "begriff": "Surrealismus",
+   "erklaerung": "Kunstrichtung mit traumhaften, unwirklichen Bildern.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-025",
+   "typ": "begriff",
+   "begriff": "Pop-Art",
+   "erklaerung": "Kunstrichtung, die Motive aus Werbung und Alltag aufgreift.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-026",
+   "typ": "begriff",
+   "begriff": "Pointillismus",
+   "erklaerung": "Maltechnik mit vielen kleinen Farbpunkten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-027",
+   "typ": "begriff",
+   "begriff": "Architektur",
+   "erklaerung": "Kunst und Lehre vom Bauen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-028",
+   "typ": "begriff",
+   "begriff": "Installation",
+   "erklaerung": "Kunstwerk, das einen Raum gestaltet.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-029",
+   "typ": "quiz",
+   "frage": "Welche Farbe ist die Komplementärfarbe von Rot?",
+   "antwort": "Grün",
+   "falsch": [
+    "Blau",
+    "Gelb"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-030",
+   "typ": "quiz",
+   "frage": "Welche Farbe ist die Komplementärfarbe von Blau?",
+   "antwort": "Orange",
+   "falsch": [
+    "Grün",
+    "Violett"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-031",
+   "typ": "quiz",
+   "frage": "Welche Farbe ist die Komplementärfarbe von Gelb?",
+   "antwort": "Violett",
+   "falsch": [
+    "Orange",
+    "Rot"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-032",
+   "typ": "quiz",
+   "frage": "Wie heißen die drei Primärfarben im Malkasten-Farbkreis nach Itten?",
+   "antwort": "Gelb, Rot, Blau",
+   "falsch": [
+    "Grün, Orange, Violett",
+    "Schwarz, Weiß, Grau"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-033",
+   "typ": "quiz",
+   "frage": "Wo liegt bei der Zentralperspektive der Fluchtpunkt?",
+   "antwort": "auf dem Horizont",
+   "falsch": [
+    "ganz unten im Bild",
+    "außerhalb des Bildes immer links"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-034",
+   "typ": "quiz",
+   "frage": "Wer malte die „Mona Lisa“?",
+   "antwort": "Leonardo da Vinci",
+   "falsch": [
+    "Michelangelo",
+    "Raffael"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-035",
+   "typ": "quiz",
+   "frage": "Wer malte die Decke der Sixtinischen Kapelle?",
+   "antwort": "Michelangelo",
+   "falsch": [
+    "Leonardo da Vinci",
+    "Rembrandt"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-036",
+   "typ": "quiz",
+   "frage": "Welcher Künstler gilt als Mitbegründer des Kubismus?",
+   "antwort": "Pablo Picasso",
+   "falsch": [
+    "Claude Monet",
+    "Andy Warhol"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-037",
+   "typ": "quiz",
+   "frage": "Welcher Maler gehört zum Impressionismus?",
+   "antwort": "Claude Monet",
+   "falsch": [
+    "Salvador Dalí",
+    "Pablo Picasso"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-038",
+   "typ": "quiz",
+   "frage": "Welcher Künstler ist für Pop-Art mit Suppendosen bekannt?",
+   "antwort": "Andy Warhol",
+   "falsch": [
+    "Albrecht Dürer",
+    "Paul Klee"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-039",
+   "typ": "quiz",
+   "frage": "Welcher Künstler malte „Die Sternennacht“?",
+   "antwort": "Vincent van Gogh",
+   "falsch": [
+    "Claude Monet",
+    "Gustav Klimt"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-040",
+   "typ": "quiz",
+   "frage": "Wer schuf den berühmten Holzschnitt „Rhinocerus“ (Nashorn) von 1515?",
+   "antwort": "Albrecht Dürer",
+   "falsch": [
+    "Leonardo da Vinci",
+    "Pablo Picasso"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-041",
+   "typ": "quiz",
+   "frage": "Welche Kunstrichtung zeigt traumhafte, unwirkliche Bilder?",
+   "antwort": "Surrealismus",
+   "falsch": [
+    "Impressionismus",
+    "Realismus"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-042",
+   "typ": "quiz",
+   "frage": "Welche Maltechnik besteht aus vielen kleinen Punkten?",
+   "antwort": "Pointillismus",
+   "falsch": [
+    "Kubismus",
+    "Aquarell"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-043",
+   "typ": "quiz",
+   "frage": "Wie heißt ein Kunstwerk, das aus Stein herausgearbeitet wird?",
+   "antwort": "Skulptur",
+   "falsch": [
+    "Collage",
+    "Druckgrafik"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-044",
+   "typ": "quiz",
+   "frage": "Was entsteht beim Linolschnitt?",
+   "antwort": "eine Druckgrafik",
+   "falsch": [
+    "eine Skulptur",
+    "ein Fresko"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-045",
+   "typ": "quiz",
+   "frage": "Was ist ein Selbstporträt?",
+   "antwort": "ein Bild, auf dem sich Künstler selbst darstellen",
+   "falsch": [
+    "ein Bild von einer Landschaft",
+    "ein Foto vom Haustier"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-046",
+   "typ": "quiz",
+   "frage": "Welcher Kontrast entsteht durch Rot neben Grün?",
+   "antwort": "Komplementärkontrast",
+   "falsch": [
+    "Hell-Dunkel-Kontrast",
+    "Mengenkontrast"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-047",
+   "typ": "quiz",
+   "frage": "Was beschreibt die Komposition eines Bildes?",
+   "antwort": "den Aufbau und die Anordnung",
+   "falsch": [
+    "den Preis",
+    "das Gewicht"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-048",
+   "typ": "quiz",
+   "frage": "Welche Farben entstehen aus zwei Primärfarben?",
+   "antwort": "Sekundärfarben",
+   "falsch": [
+    "Tertiärfarben",
+    "Grautöne"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-049",
+   "typ": "quiz",
+   "frage": "Wie wirkt ein Gegenstand in der Ferne bei der Luftperspektive?",
+   "antwort": "blasser und bläulicher",
+   "falsch": [
+    "dunkler und schärfer",
+    "größer"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-050",
+   "typ": "quiz",
+   "frage": "In welcher Stadt hängt die „Mona Lisa“?",
+   "antwort": "Paris",
+   "falsch": [
+    "Rom",
+    "Madrid"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-051",
+   "typ": "quiz",
+   "frage": "Wie heißt die Kunst des Bauens?",
+   "antwort": "Architektur",
+   "falsch": [
+    "Grafik",
+    "Fotografie"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-052",
+   "typ": "quiz",
+   "frage": "Welcher Künstler malte das Bild „Der Schrei“?",
+   "antwort": "Edvard Munch",
+   "falsch": [
+    "Paul Klee",
+    "Joan Miró"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-053",
+   "typ": "quiz",
+   "frage": "Welche Kunstrichtung drückt Gefühle mit kräftigen, oft unnatürlichen Farben aus?",
+   "antwort": "Expressionismus",
+   "falsch": [
+    "Klassizismus",
+    "Realismus"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-054",
+   "typ": "rf",
+   "aussage": "Rot und Grün sind Komplementärfarben.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie liegen sich im Farbkreis gegenüber.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-055",
+   "typ": "rf",
+   "aussage": "Blau und Grün sind Komplementärfarben.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Komplementärfarbe von Blau ist Orange.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-056",
+   "typ": "rf",
+   "aussage": "Bei der Zentralperspektive liegt der Fluchtpunkt auf dem Horizont.",
+   "wahr": true,
+   "begruendung": "Richtig: Alle Tiefenlinien laufen dort zusammen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-057",
+   "typ": "rf",
+   "aussage": "Gegenstände im Hintergrund werden größer gezeichnet als im Vordergrund.",
+   "wahr": false,
+   "begruendung": "Falsch: Weiter entfernte Gegenstände werden kleiner dargestellt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-058",
+   "typ": "rf",
+   "aussage": "Leonardo da Vinci malte die „Mona Lisa“.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie hängt im Louvre in Paris.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-059",
+   "typ": "rf",
+   "aussage": "Claude Monet war ein Vertreter der Pop-Art.",
+   "wahr": false,
+   "begruendung": "Falsch: Monet war ein Impressionist; ein bekannter Pop-Art-Künstler ist Andy Warhol.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-060",
+   "typ": "rf",
+   "aussage": "Pablo Picasso gilt als Mitbegründer des Kubismus.",
+   "wahr": true,
+   "begruendung": "Richtig: Gemeinsam mit Georges Braque.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-061",
+   "typ": "rf",
+   "aussage": "Eine Skulptur ist immer flach.",
+   "wahr": false,
+   "begruendung": "Falsch: Eine Skulptur ist dreidimensional.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-062",
+   "typ": "rf",
+   "aussage": "Eine Kreuzschraffur wirkt dunkler als eine einfache Schraffur.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Linien liegen dichter.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-063",
+   "typ": "rf",
+   "aussage": "Michelangelo malte „Die Sternennacht“.",
+   "wahr": false,
+   "begruendung": "Falsch: „Die Sternennacht“ malte Vincent van Gogh.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-064",
+   "typ": "rf",
+   "aussage": "Im Impressionismus spielt das Licht eine große Rolle.",
+   "wahr": true,
+   "begruendung": "Richtig: Maler wie Monet malten oft draußen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-065",
+   "typ": "rf",
+   "aussage": "Der Linolschnitt ist eine Form der Bildhauerei.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Linolschnitt ist eine Drucktechnik.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-066",
+   "typ": "rf",
+   "aussage": "Albrecht Dürer war ein deutscher Künstler der Renaissance.",
+   "wahr": true,
+   "begruendung": "Richtig: Er lebte in Nürnberg.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-067",
+   "typ": "rf",
+   "aussage": "Komplementärkontraste wirken immer langweilig.",
+   "wahr": false,
+   "begruendung": "Falsch: Komplementärkontraste wirken besonders kräftig und spannungsvoll.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-068",
+   "typ": "rf",
+   "aussage": "Die Luftperspektive lässt Dinge in der Ferne blasser erscheinen.",
+   "wahr": true,
+   "begruendung": "Richtig: Farben werden heller und bläulicher.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-069",
+   "typ": "rf",
+   "aussage": "Ein Relief ist ein Bild aus Farbpunkten.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Relief ist eine plastische Darstellung auf einer Fläche.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-070",
+   "typ": "rf",
+   "aussage": "Edvard Munch malte „Der Schrei“.",
+   "wahr": true,
+   "begruendung": "Richtig: Das Bild gilt als Vorläufer des Expressionismus.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-071",
+   "typ": "rf",
+   "aussage": "Die Sekundärfarben sind Rot, Gelb und Blau.",
+   "wahr": false,
+   "begruendung": "Falsch: Das sind die Primärfarben; Sekundärfarben sind Grün, Orange und Violett.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-072",
+   "typ": "rf",
+   "aussage": "Surrealistische Bilder wirken oft wie Träume.",
+   "wahr": true,
+   "begruendung": "Richtig: Ein bekannter Surrealist ist Salvador Dalí.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-073",
+   "typ": "rf",
+   "aussage": "Architektur gehört nicht zur Kunst.",
+   "wahr": false,
+   "begruendung": "Falsch: Architektur ist eine der klassischen Künste.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-074",
+   "typ": "rf",
+   "aussage": "Beim Pointillismus entsteht das Bild aus vielen kleinen Punkten.",
+   "wahr": true,
+   "begruendung": "Richtig: Im Auge mischen sich die Farben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-075",
+   "typ": "rf",
+   "aussage": "Michelangelo malte die „Mona Lisa“.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie stammt von Leonardo da Vinci; Michelangelo schuf u. a. die Deckenfresken der Sixtinischen Kapelle.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-076",
+   "typ": "rf",
+   "aussage": "Fotografie kann eine Kunstform sein.",
+   "wahr": true,
+   "begruendung": "Richtig: Fotos werden auch in Museen ausgestellt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-077",
+   "typ": "rf",
+   "aussage": "In einem Bild darf es nur einen Kontrast geben.",
+   "wahr": false,
+   "begruendung": "Falsch: Bilder können mehrere Kontraste verbinden.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-078",
+   "typ": "rf",
+   "aussage": "Eine Installation kann einen ganzen Raum einnehmen.",
+   "wahr": true,
+   "begruendung": "Richtig: Betrachterinnen und Betrachter können oft hineingehen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-079",
+   "typ": "luecke",
+   "titel": "Der Farbkreis",
+   "text": "Im Farbkreis nach Itten sind Gelb, Rot und Blau die [Primärfarben]. Aus ihnen mischt man die [Sekundärfarben] Orange, Grün und Violett. Farben, die sich gegenüberliegen, heißen [Komplementärfarben]. Stehen sie nebeneinander, entsteht ein [Komplementärkontrast].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-080",
+   "typ": "luecke",
+   "titel": "Zentralperspektive",
+   "text": "Bei der Zentralperspektive liegt der [Fluchtpunkt] auf dem [Horizont]. Alle Tiefenlinien laufen dort [zusammen]. Gegenstände in der Ferne werden [kleiner] gezeichnet.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-081",
+   "typ": "luecke",
+   "titel": "Kunstrichtungen",
+   "text": "Maler des [Impressionismus] wie Monet interessierten sich für Licht. Im [Kubismus] werden Dinge in geometrische Formen zerlegt. Der [Surrealismus] zeigt traumhafte Bilder. Die [Pop-Art] greift Motive aus Werbung auf.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-082",
+   "typ": "luecke",
+   "titel": "Dreidimensionale Kunst",
+   "text": "Eine [Skulptur] entsteht durch Wegnehmen, zum Beispiel aus Stein. Eine [Plastik] entsteht durch Aufbauen, zum Beispiel aus Ton. Ein [Relief] hebt sich von einer Fläche ab.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-083",
+   "typ": "luecke",
+   "titel": "Licht und Schatten",
+   "text": "Mit Bleistift kann man Schatten durch [Schraffur] darstellen. Für dunklere Flächen nutzt man die [Kreuzschraffur]. So entsteht ein [Hell-Dunkel-Kontrast], der Körper [räumlich] wirken lässt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-084",
+   "typ": "luecke",
+   "titel": "Berühmte Werke",
+   "text": "Die „Mona Lisa“ malte [Leonardo da Vinci]. „Die Sternennacht“ stammt von [Vincent van Gogh]. „Der Schrei“ malte [Edvard Munch]. Die Decke der Sixtinischen Kapelle gestaltete [Michelangelo].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-085",
+   "typ": "ordnen",
+   "titel": "Epochen der Kunst (von früh nach spät)",
+   "schritte": [
+    "Antike",
+    "Mittelalter (Romanik, Gotik)",
+    "Renaissance",
+    "Barock",
+    "Impressionismus",
+    "Pop-Art"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-086",
+   "typ": "ordnen",
+   "titel": "Zentralperspektive zeichnen",
+   "schritte": [
+    "Horizontlinie ziehen",
+    "Fluchtpunkt auf den Horizont setzen",
+    "Vordere Fläche des Körpers zeichnen",
+    "Ecken mit dem Fluchtpunkt verbinden",
+    "Hintere Kanten einzeichnen und Hilfslinien radieren"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-087",
+   "typ": "ordnen",
+   "titel": "Wie ein Linoldruck entsteht",
+   "schritte": [
+    "Motiv spiegelverkehrt vorzeichnen",
+    "Nicht druckende Flächen entfernen",
+    "Druckfarbe mit der Walze auftragen",
+    "Papier auflegen und andrücken",
+    "Papier abziehen und trocknen lassen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-088",
+   "typ": "ordnen",
+   "titel": "Eine Bildbeschreibung",
+   "schritte": [
+    "Titel, Künstler, Entstehungsjahr nennen",
+    "Ersten Eindruck beschreiben",
+    "Bildgegenstand und Bildaufbau beschreiben",
+    "Farben und Formen beschreiben",
+    "Wirkung und eigene Deutung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-089",
+   "typ": "ordnen",
+   "titel": "Künstler nach Lebenszeit (frühester zuerst)",
+   "schritte": [
+    "Albrecht Dürer",
+    "Rembrandt",
+    "Claude Monet",
+    "Pablo Picasso",
+    "Andy Warhol"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-090",
+   "typ": "ordnen",
+   "titel": "Vom hellen zum dunklen Ton (Grauskala)",
+   "schritte": [
+    "Weiß",
+    "Hellgrau",
+    "Mittelgrau",
+    "Dunkelgrau",
+    "Schwarz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-091",
+   "typ": "sortieren",
+   "titel": "Primär- oder Sekundärfarbe?",
+   "gruppen": [
+    {
+     "name": "Primärfarbe",
+     "items": [
+      "Gelb",
+      "Rot",
+      "Blau"
+     ]
+    },
+    {
+     "name": "Sekundärfarbe",
+     "items": [
+      "Orange",
+      "Grün",
+      "Violett"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-092",
+   "typ": "sortieren",
+   "titel": "Welche Kunstrichtung?",
+   "gruppen": [
+    {
+     "name": "Impressionismus",
+     "items": [
+      "Monet",
+      "Renoir",
+      "Lichtstimmungen"
+     ]
+    },
+    {
+     "name": "Kubismus",
+     "items": [
+      "Picasso",
+      "Braque",
+      "geometrische Formen"
+     ]
+    },
+    {
+     "name": "Pop-Art",
+     "items": [
+      "Warhol",
+      "Lichtenstein",
+      "Comics und Werbung"
+     ]
+    },
+    {
+     "name": "Surrealismus",
+     "items": [
+      "Dalí",
+      "Magritte",
+      "Traumbilder"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-093",
+   "typ": "sortieren",
+   "titel": "Fläche oder Raum?",
+   "gruppen": [
+    {
+     "name": "zweidimensional",
+     "items": [
+      "Gemälde",
+      "Zeichnung",
+      "Druckgrafik"
+     ]
+    },
+    {
+     "name": "dreidimensional",
+     "items": [
+      "Skulptur",
+      "Plastik",
+      "Installation"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-094",
+   "typ": "sortieren",
+   "titel": "Warme oder kalte Farben?",
+   "gruppen": [
+    {
+     "name": "warm",
+     "items": [
+      "Rot",
+      "Orange",
+      "Gelb",
+      "Ocker"
+     ]
+    },
+    {
+     "name": "kalt",
+     "items": [
+      "Blau",
+      "Türkis",
+      "Blaugrün",
+      "Violettblau"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-095",
+   "typ": "sortieren",
+   "titel": "Welcher Kontrast?",
+   "gruppen": [
+    {
+     "name": "Hell-Dunkel",
+     "items": [
+      "Schwarz neben Weiß",
+      "Gelb neben Dunkelblau"
+     ]
+    },
+    {
+     "name": "Komplementär",
+     "items": [
+      "Rot neben Grün",
+      "Blau neben Orange"
+     ]
+    },
+    {
+     "name": "Kalt-Warm",
+     "items": [
+      "Eisblau neben Feuerrot",
+      "Türkis neben Orange"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-096",
+   "typ": "sortieren",
+   "titel": "Wie entsteht räumliche Wirkung?",
+   "gruppen": [
+    {
+     "name": "wirkt nah",
+     "items": [
+      "groß",
+      "kräftige Farben",
+      "scharfe Details",
+      "unten im Bild"
+     ]
+    },
+    {
+     "name": "wirkt fern",
+     "items": [
+      "klein",
+      "blasse Farben",
+      "unscharf",
+      "nah am Horizont"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-097",
+   "typ": "thema",
+   "titel": "Ein Kunstwerk beschreiben",
+   "stichworte": [
+    "Titel",
+    "Künstlerin oder Künstler",
+    "Bildaufbau",
+    "Farben",
+    "Wirkung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-098",
+   "typ": "thema",
+   "titel": "Farbkontraste",
+   "stichworte": [
+    "Hell-Dunkel",
+    "Kalt-Warm",
+    "Komplementär",
+    "Qualität",
+    "Quantität"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-099",
+   "typ": "thema",
+   "titel": "Perspektive",
+   "stichworte": [
+    "Horizont",
+    "Fluchtpunkt",
+    "Überschneidung",
+    "Größenabnahme",
+    "Luftperspektive"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-100",
+   "typ": "thema",
+   "titel": "Eine Kunstrichtung",
+   "stichworte": [
+    "Zeit",
+    "Merkmale",
+    "Künstler",
+    "Werke",
+    "Wirkung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-101",
+   "typ": "thema",
+   "titel": "Streetart",
+   "stichworte": [
+    "Graffiti",
+    "Wandbilder",
+    "Stencil",
+    "Öffentlichkeit",
+    "Erlaubnis"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-102",
+   "typ": "thema",
+   "titel": "Design im Alltag",
+   "stichworte": [
+    "Logo",
+    "Verpackung",
+    "Schrift",
+    "Farbe",
+    "Zielgruppe"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-103",
+   "typ": "diskussion",
+   "frage": "Ist Graffiti Kunst oder Sachbeschädigung?",
+   "impulse": [
+    "Erlaubnis",
+    "Gestaltung",
+    "öffentlicher Raum"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-104",
+   "typ": "diskussion",
+   "frage": "Kann eine Künstliche Intelligenz Kunst machen?",
+   "impulse": [
+    "Kreativität",
+    "Werkzeug",
+    "Urheberschaft"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-105",
+   "typ": "diskussion",
+   "frage": "Muss Kunst schön sein?",
+   "impulse": [
+    "Gefühle",
+    "Provokation",
+    "Geschmack"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-106",
+   "typ": "diskussion",
+   "frage": "Warum zahlen Menschen Millionen für ein Gemälde?",
+   "impulse": [
+    "Seltenheit",
+    "Geschichte",
+    "Geldanlage"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bk-107",
+   "typ": "diskussion",
+   "frage": "Sollten Museen kostenlos sein?",
+   "impulse": [
+    "Bildung für alle",
+    "Kosten",
+    "Wert der Kunst"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  }
+ ]
+}

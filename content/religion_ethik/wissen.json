@@ -1,0 +1,2807 @@
+{
+ "id": "religion_ethik.wissen",
+ "titel": "Religion/Ethik: Wissen",
+ "fach": "religion_ethik",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "re-001",
+   "typ": "begriff",
+   "begriff": "Freundschaft",
+   "erklaerung": "Zwei oder mehr Menschen mögen sich und helfen einander.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-002",
+   "typ": "begriff",
+   "begriff": "Streit",
+   "erklaerung": "Menschen sind nicht einer Meinung und ärgern sich.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-003",
+   "typ": "begriff",
+   "begriff": "Versöhnung",
+   "erklaerung": "Nach einem Streit wieder Frieden schließen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-004",
+   "typ": "begriff",
+   "begriff": "Entschuldigung",
+   "erklaerung": "Man sagt, dass einem etwas leidtut.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-005",
+   "typ": "begriff",
+   "begriff": "Gefühle",
+   "erklaerung": "Zum Beispiel Freude, Wut, Angst oder Trauer.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-006",
+   "typ": "begriff",
+   "begriff": "Mut",
+   "erklaerung": "Etwas tun, obwohl man Angst hat.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-007",
+   "typ": "begriff",
+   "begriff": "Hilfsbereitschaft",
+   "erklaerung": "Anderen gern helfen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-008",
+   "typ": "begriff",
+   "begriff": "Ehrlichkeit",
+   "erklaerung": "Die Wahrheit sagen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-009",
+   "typ": "begriff",
+   "begriff": "Regel",
+   "erklaerung": "Abmachung, an die sich alle halten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-010",
+   "typ": "begriff",
+   "begriff": "Gerechtigkeit",
+   "erklaerung": "Alle werden fair behandelt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-011",
+   "typ": "begriff",
+   "begriff": "Teilen",
+   "erklaerung": "Anderen etwas von dem abgeben, was man hat.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-012",
+   "typ": "begriff",
+   "begriff": "Familie",
+   "erklaerung": "Menschen, die zusammengehören und füreinander sorgen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-013",
+   "typ": "begriff",
+   "begriff": "Fest",
+   "erklaerung": "Besonderer Tag, an dem man gemeinsam feiert.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-014",
+   "typ": "begriff",
+   "begriff": "Kirche",
+   "erklaerung": "Gotteshaus im Christentum.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-015",
+   "typ": "begriff",
+   "begriff": "Moschee",
+   "erklaerung": "Gotteshaus im Islam.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-016",
+   "typ": "begriff",
+   "begriff": "Synagoge",
+   "erklaerung": "Gotteshaus im Judentum.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-017",
+   "typ": "begriff",
+   "begriff": "Bibel",
+   "erklaerung": "Heilige Schrift im Christentum.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-018",
+   "typ": "begriff",
+   "begriff": "Koran",
+   "erklaerung": "Heilige Schrift im Islam.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-019",
+   "typ": "begriff",
+   "begriff": "Tora",
+   "erklaerung": "Heilige Schrift im Judentum.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-020",
+   "typ": "begriff",
+   "begriff": "Weihnachten",
+   "erklaerung": "Christliches Fest der Geburt Jesu.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-021",
+   "typ": "begriff",
+   "begriff": "Ostern",
+   "erklaerung": "Christliches Fest der Auferstehung Jesu.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-022",
+   "typ": "begriff",
+   "begriff": "Ramadan",
+   "erklaerung": "Fastenmonat im Islam.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-023",
+   "typ": "begriff",
+   "begriff": "Chanukka",
+   "erklaerung": "Jüdisches Lichterfest im Winter.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-024",
+   "typ": "begriff",
+   "begriff": "Gebet",
+   "erklaerung": "Gespräch mit Gott.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-025",
+   "typ": "begriff",
+   "begriff": "Natur",
+   "erklaerung": "Pflanzen, Tiere, Wasser und Luft um uns herum.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-026",
+   "typ": "begriff",
+   "begriff": "Verantwortung",
+   "erklaerung": "Für etwas oder jemanden sorgen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-027",
+   "typ": "begriff",
+   "begriff": "Trauer",
+   "erklaerung": "Gefühl, wenn man etwas oder jemanden verloren hat.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-028",
+   "typ": "quiz",
+   "frage": "Wie heißt das Gotteshaus im Christentum?",
+   "antwort": "Kirche",
+   "falsch": [
+    "Moschee",
+    "Synagoge"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-029",
+   "typ": "quiz",
+   "frage": "Wie heißt das Gotteshaus im Islam?",
+   "antwort": "Moschee",
+   "falsch": [
+    "Kirche",
+    "Tempel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-030",
+   "typ": "quiz",
+   "frage": "Wie heißt das Gotteshaus im Judentum?",
+   "antwort": "Synagoge",
+   "falsch": [
+    "Moschee",
+    "Kirche"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-031",
+   "typ": "quiz",
+   "frage": "Wie heißt die heilige Schrift im Islam?",
+   "antwort": "Koran",
+   "falsch": [
+    "Bibel",
+    "Tora"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-032",
+   "typ": "quiz",
+   "frage": "Wie heißt die heilige Schrift im Christentum?",
+   "antwort": "Bibel",
+   "falsch": [
+    "Koran",
+    "Veden"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-033",
+   "typ": "quiz",
+   "frage": "Was feiern Christinnen und Christen an Weihnachten?",
+   "antwort": "die Geburt Jesu",
+   "falsch": [
+    "den Frühlingsanfang",
+    "das Erntefest"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-034",
+   "typ": "quiz",
+   "frage": "Wie heißt der Fastenmonat im Islam?",
+   "antwort": "Ramadan",
+   "falsch": [
+    "Advent",
+    "Chanukka"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-035",
+   "typ": "quiz",
+   "frage": "Welches Fest feiern Jüdinnen und Juden mit einem Leuchter mit neun Armen?",
+   "antwort": "Chanukka",
+   "falsch": [
+    "Ostern",
+    "Ramadan"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-036",
+   "typ": "quiz",
+   "frage": "Was kann man tun, wenn man jemanden verletzt hat?",
+   "antwort": "sich entschuldigen",
+   "falsch": [
+    "weglaufen",
+    "lachen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-037",
+   "typ": "quiz",
+   "frage": "Was bedeutet Ehrlichkeit?",
+   "antwort": "die Wahrheit sagen",
+   "falsch": [
+    "immer gewinnen",
+    "nie teilen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-038",
+   "typ": "quiz",
+   "frage": "Was ist ein Gefühl?",
+   "antwort": "Freude",
+   "falsch": [
+    "Tisch",
+    "Fahrrad"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-039",
+   "typ": "quiz",
+   "frage": "Was gehört zu einer guten Freundschaft?",
+   "antwort": "einander helfen",
+   "falsch": [
+    "sich auslachen",
+    "Geheimnisse verraten"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-040",
+   "typ": "quiz",
+   "frage": "Was bedeutet Versöhnung?",
+   "antwort": "nach einem Streit wieder Frieden schließen",
+   "falsch": [
+    "einen Streit beginnen",
+    "jemanden ärgern"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-041",
+   "typ": "quiz",
+   "frage": "Was ist eine gute Streitregel?",
+   "antwort": "ausreden lassen",
+   "falsch": [
+    "schreien",
+    "schubsen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-042",
+   "typ": "quiz",
+   "frage": "Wie nennt man die Zeit vor Weihnachten?",
+   "antwort": "Advent",
+   "falsch": [
+    "Fastenzeit",
+    "Ramadan"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-043",
+   "typ": "quiz",
+   "frage": "Wie heißt das Fest am Ende des Ramadan?",
+   "antwort": "Fest des Fastenbrechens (Zuckerfest)",
+   "falsch": [
+    "Ostern",
+    "Laubhüttenfest"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-044",
+   "typ": "quiz",
+   "frage": "Was ist Mut?",
+   "antwort": "etwas tun, obwohl man Angst hat",
+   "falsch": [
+    "nie Angst haben",
+    "anderen Angst machen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-045",
+   "typ": "quiz",
+   "frage": "Was hilft, wenn jemand traurig ist?",
+   "antwort": "trösten und zuhören",
+   "falsch": [
+    "auslachen",
+    "wegschauen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-046",
+   "typ": "quiz",
+   "frage": "Was zeigt Verantwortung für die Natur?",
+   "antwort": "Müll in den Mülleimer werfen",
+   "falsch": [
+    "Blumen ausreißen",
+    "Tiere ärgern"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-047",
+   "typ": "quiz",
+   "frage": "Wie heißt der Tag der Ruhe im Judentum?",
+   "antwort": "Sabbat (Schabbat)",
+   "falsch": [
+    "Sonntag",
+    "Freitag"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-048",
+   "typ": "quiz",
+   "frage": "An welchem Tag ist bei Christinnen und Christen meist der Gottesdienst?",
+   "antwort": "Sonntag",
+   "falsch": [
+    "Mittwoch",
+    "Dienstag"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-049",
+   "typ": "quiz",
+   "frage": "Was ist ein Gebet?",
+   "antwort": "ein Gespräch mit Gott",
+   "falsch": [
+    "ein Lied über Tiere",
+    "ein Spiel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-050",
+   "typ": "quiz",
+   "frage": "Was bedeutet Teilen?",
+   "antwort": "anderen etwas abgeben",
+   "falsch": [
+    "alles behalten",
+    "etwas wegnehmen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-051",
+   "typ": "quiz",
+   "frage": "Was ist gerecht?",
+   "antwort": "Alle bekommen eine faire Chance.",
+   "falsch": [
+    "Nur die Stärksten bekommen etwas.",
+    "Einer bestimmt alles."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-052",
+   "typ": "quiz",
+   "frage": "Welches Fest feiern Christinnen und Christen im Frühling?",
+   "antwort": "Ostern",
+   "falsch": [
+    "Weihnachten",
+    "Erntedank im Winter"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-053",
+   "typ": "rf",
+   "aussage": "In einer Moschee beten Musliminnen und Muslime.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Moschee ist das Gotteshaus im Islam.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-054",
+   "typ": "rf",
+   "aussage": "Die Bibel ist die heilige Schrift des Islam.",
+   "wahr": false,
+   "begruendung": "Falsch: Die heilige Schrift des Islam ist der Koran; die Bibel gehört zum Christentum.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-055",
+   "typ": "rf",
+   "aussage": "An Weihnachten feiern Christinnen und Christen die Geburt Jesu.",
+   "wahr": true,
+   "begruendung": "Richtig: Das Fest ist am 25. Dezember.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-056",
+   "typ": "rf",
+   "aussage": "Chanukka ist ein christliches Fest.",
+   "wahr": false,
+   "begruendung": "Falsch: Chanukka ist ein jüdisches Lichterfest.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-057",
+   "typ": "rf",
+   "aussage": "Im Ramadan fasten viele Musliminnen und Muslime tagsüber.",
+   "wahr": true,
+   "begruendung": "Richtig: Erst nach Sonnenuntergang wird gegessen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-058",
+   "typ": "rf",
+   "aussage": "Gefühle wie Wut sind verboten.",
+   "wahr": false,
+   "begruendung": "Falsch: Alle Gefühle sind erlaubt – wichtig ist, wie man mit ihnen umgeht.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-059",
+   "typ": "rf",
+   "aussage": "Eine Entschuldigung kann helfen, einen Streit zu beenden.",
+   "wahr": true,
+   "begruendung": "Richtig: Danach kann man sich versöhnen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-060",
+   "typ": "rf",
+   "aussage": "Freunde müssen immer derselben Meinung sein.",
+   "wahr": false,
+   "begruendung": "Falsch: Auch Freunde können verschiedene Meinungen haben.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-061",
+   "typ": "rf",
+   "aussage": "Die Synagoge ist das Gotteshaus im Judentum.",
+   "wahr": true,
+   "begruendung": "Richtig: Dort wird auch aus der Tora gelesen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-062",
+   "typ": "rf",
+   "aussage": "Mutig ist nur, wer nie Angst hat.",
+   "wahr": false,
+   "begruendung": "Falsch: Mut heißt, etwas zu tun, obwohl man Angst hat.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-063",
+   "typ": "rf",
+   "aussage": "Regeln helfen, dass das Zusammenleben klappt.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Klassenregeln.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-064",
+   "typ": "rf",
+   "aussage": "Wer stärker ist, hat immer recht.",
+   "wahr": false,
+   "begruendung": "Falsch: Recht hat nicht, wer stärker ist.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-065",
+   "typ": "rf",
+   "aussage": "Ostern ist ein christliches Fest.",
+   "wahr": true,
+   "begruendung": "Richtig: Christinnen und Christen feiern die Auferstehung Jesu.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-066",
+   "typ": "rf",
+   "aussage": "Trösten bedeutet, jemanden auszulachen.",
+   "wahr": false,
+   "begruendung": "Falsch: Trösten bedeutet, jemandem beizustehen, wenn er oder sie traurig ist.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-067",
+   "typ": "rf",
+   "aussage": "In vielen Religionen beten Menschen.",
+   "wahr": true,
+   "begruendung": "Richtig: Beten ist ein Gespräch mit Gott.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-068",
+   "typ": "rf",
+   "aussage": "In einer Familie leben immer genau vier Menschen.",
+   "wahr": false,
+   "begruendung": "Falsch: Familien sind ganz verschieden groß und unterschiedlich.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-069",
+   "typ": "rf",
+   "aussage": "Ehrlich sein heißt, die Wahrheit zu sagen.",
+   "wahr": true,
+   "begruendung": "Richtig: Auch wenn es manchmal schwerfällt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-070",
+   "typ": "rf",
+   "aussage": "Teilen macht immer ärmer.",
+   "wahr": false,
+   "begruendung": "Falsch: Teilen kann Freude machen und verbindet Menschen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-071",
+   "typ": "rf",
+   "aussage": "Der Koran ist die heilige Schrift des Islam.",
+   "wahr": true,
+   "begruendung": "Richtig: Er ist auf Arabisch geschrieben.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-072",
+   "typ": "rf",
+   "aussage": "Tiere haben keine Gefühle und brauchen keinen Schutz.",
+   "wahr": false,
+   "begruendung": "Falsch: Tiere können Schmerz und Angst empfinden und brauchen Schutz.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-073",
+   "typ": "rf",
+   "aussage": "Der Sabbat ist ein Ruhetag im Judentum.",
+   "wahr": true,
+   "begruendung": "Richtig: Er beginnt am Freitagabend.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-074",
+   "typ": "rf",
+   "aussage": "Man darf andere auslachen, wenn sie einen Fehler machen.",
+   "wahr": false,
+   "begruendung": "Falsch: Fehler passieren allen – Auslachen verletzt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-075",
+   "typ": "rf",
+   "aussage": "Jeder Mensch ist wertvoll.",
+   "wahr": true,
+   "begruendung": "Richtig: Ganz egal, wie er aussieht oder woher er kommt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-076",
+   "typ": "rf",
+   "aussage": "Die Kirche ist das Gotteshaus im Judentum.",
+   "wahr": false,
+   "begruendung": "Falsch: Das Gotteshaus im Judentum heißt Synagoge.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-077",
+   "typ": "rf",
+   "aussage": "Man kann lernen, Streit friedlich zu lösen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel mit Streitregeln.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-078",
+   "typ": "luecke",
+   "titel": "Gotteshäuser",
+   "text": "Christinnen und Christen beten in der [Kirche]. Musliminnen und Muslime beten in der [Moschee]. Jüdinnen und Juden beten in der [Synagoge].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-079",
+   "typ": "luecke",
+   "titel": "Heilige Schriften",
+   "text": "Die heilige Schrift des Christentums ist die [Bibel]. Im Islam ist es der [Koran]. Im Judentum ist es die [Tora].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-080",
+   "typ": "luecke",
+   "titel": "Streit lösen",
+   "text": "Wenn wir streiten, hören wir einander [zu]. Wir lassen den anderen [ausreden]. Wer etwas falsch gemacht hat, kann sich [entschuldigen]. Danach können wir uns [versöhnen].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-081",
+   "typ": "luecke",
+   "titel": "Feste im Jahr",
+   "text": "Im Dezember feiern Christinnen und Christen [Weihnachten]. Im Frühling feiern sie [Ostern]. Am Ende des Ramadan feiern Musliminnen und Muslime das [Fest des Fastenbrechens]. Das jüdische Lichterfest heißt [Chanukka].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-082",
+   "typ": "luecke",
+   "titel": "Freundschaft",
+   "text": "Gute Freunde [helfen] einander. Sie können sich [vertrauen]. Wenn sie [streiten], versöhnen sie sich wieder. Freundschaft braucht [Zeit].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-083",
+   "typ": "ordnen",
+   "titel": "Einen Streit fair lösen",
+   "schritte": [
+    "Stopp sagen und durchatmen",
+    "Jede und jeder erzählt, was passiert ist",
+    "Zuhören, ohne zu unterbrechen",
+    "Gemeinsam eine Lösung suchen",
+    "Sich versöhnen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-084",
+   "typ": "ordnen",
+   "titel": "Das Kirchenjahr (beginnend im Advent)",
+   "schritte": [
+    "Advent",
+    "Weihnachten",
+    "Ostern",
+    "Pfingsten"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-085",
+   "typ": "ordnen",
+   "titel": "Wenn jemand traurig ist",
+   "schritte": [
+    "Bemerken, dass es jemandem nicht gut geht",
+    "Hingehen und fragen: „Was ist los?“",
+    "Gut zuhören",
+    "Trösten oder Hilfe anbieten",
+    "Wenn nötig, eine erwachsene Person holen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-086",
+   "typ": "ordnen",
+   "titel": "Ein Fastentag im Ramadan",
+   "schritte": [
+    "Frühes Essen vor Sonnenaufgang",
+    "Tagsüber nichts essen und trinken",
+    "Gebete über den Tag verteilt",
+    "Bei Sonnenuntergang das Fasten brechen",
+    "Abends gemeinsam essen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-087",
+   "typ": "ordnen",
+   "titel": "Vom Samenkorn zum Brot (Erntedank)",
+   "schritte": [
+    "Ein Samenkorn wird gesät",
+    "Das Getreide wächst",
+    "Das Korn wird geerntet",
+    "Aus Mehl wird Brot gebacken",
+    "Wir danken für das Essen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-088",
+   "typ": "sortieren",
+   "titel": "Welche Religion?",
+   "gruppen": [
+    {
+     "name": "Christentum",
+     "items": [
+      "Kirche",
+      "Bibel",
+      "Weihnachten"
+     ]
+    },
+    {
+     "name": "Islam",
+     "items": [
+      "Moschee",
+      "Koran",
+      "Ramadan"
+     ]
+    },
+    {
+     "name": "Judentum",
+     "items": [
+      "Synagoge",
+      "Tora",
+      "Chanukka"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-089",
+   "typ": "sortieren",
+   "titel": "Angenehmes oder unangenehmes Gefühl?",
+   "gruppen": [
+    {
+     "name": "angenehm",
+     "items": [
+      "Freude",
+      "Stolz",
+      "Geborgenheit"
+     ]
+    },
+    {
+     "name": "unangenehm",
+     "items": [
+      "Angst",
+      "Wut",
+      "Trauer"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-090",
+   "typ": "sortieren",
+   "titel": "Fair oder unfair?",
+   "gruppen": [
+    {
+     "name": "fair",
+     "items": [
+      "abwechseln",
+      "teilen",
+      "mitspielen lassen"
+     ]
+    },
+    {
+     "name": "unfair",
+     "items": [
+      "vordrängeln",
+      "auslachen",
+      "schummeln"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-091",
+   "typ": "sortieren",
+   "titel": "Was hilft im Streit?",
+   "gruppen": [
+    {
+     "name": "hilft",
+     "items": [
+      "zuhören",
+      "entschuldigen",
+      "Stopp sagen"
+     ]
+    },
+    {
+     "name": "hilft nicht",
+     "items": [
+      "schreien",
+      "schubsen",
+      "beleidigen"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-092",
+   "typ": "sortieren",
+   "titel": "Gut für die Natur oder schlecht?",
+   "gruppen": [
+    {
+     "name": "gut",
+     "items": [
+      "Müll trennen",
+      "Blumen gießen",
+      "Vogelhaus bauen"
+     ]
+    },
+    {
+     "name": "schlecht",
+     "items": [
+      "Müll liegen lassen",
+      "Äste abreißen",
+      "Tiere jagen"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-093",
+   "typ": "thema",
+   "titel": "Mein bester Freund oder meine beste Freundin",
+   "stichworte": [
+    "Name",
+    "gemeinsame Spiele",
+    "was ich mag",
+    "Streit",
+    "Versöhnung"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-094",
+   "typ": "thema",
+   "titel": "Ein Fest, das ich mag",
+   "stichworte": [
+    "Name des Festes",
+    "wann",
+    "wer feiert",
+    "Essen",
+    "Bräuche"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-095",
+   "typ": "thema",
+   "titel": "Gefühle",
+   "stichworte": [
+    "Freude",
+    "Wut",
+    "Angst",
+    "Trauer",
+    "was hilft"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-096",
+   "typ": "thema",
+   "titel": "Unsere Klassenregeln",
+   "stichworte": [
+    "zuhören",
+    "helfen",
+    "fair sein",
+    "leise sein",
+    "aufräumen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-097",
+   "typ": "thema",
+   "titel": "Danke sagen",
+   "stichworte": [
+    "Familie",
+    "Freunde",
+    "Natur",
+    "Essen",
+    "Gesundheit"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-098",
+   "typ": "diskussion",
+   "frage": "Darf man lügen, um jemanden nicht traurig zu machen?",
+   "impulse": [
+    "Wahrheit",
+    "Gefühle",
+    "Notlüge"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-099",
+   "typ": "diskussion",
+   "frage": "Was ist wichtiger: gewinnen oder fair spielen?",
+   "impulse": [
+    "Spaß",
+    "Regeln",
+    "Freundschaft"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-100",
+   "typ": "diskussion",
+   "frage": "Muss man mit allen in der Klasse befreundet sein?",
+   "impulse": [
+    "Respekt",
+    "Freundschaft",
+    "niemanden ausschließen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-101",
+   "typ": "diskussion",
+   "frage": "Was machst du, wenn jemand ausgelacht wird?",
+   "impulse": [
+    "Mut",
+    "Hilfe holen",
+    "trösten"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-102",
+   "typ": "diskussion",
+   "frage": "Sollen Kinder Taschengeld teilen?",
+   "impulse": [
+    "eigene Wünsche",
+    "helfen",
+    "freiwillig"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-103",
+   "typ": "diskussion",
+   "frage": "Warum feiern Menschen Feste?",
+   "impulse": [
+    "Gemeinschaft",
+    "Erinnern",
+    "Freude"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "re-104",
+   "typ": "begriff",
+   "begriff": "Ethik",
+   "erklaerung": "Nachdenken darüber, was gutes und richtiges Handeln ist.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-105",
+   "typ": "begriff",
+   "begriff": "Moral",
+   "erklaerung": "Werte und Regeln, nach denen Menschen in einer Gemeinschaft handeln.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-106",
+   "typ": "begriff",
+   "begriff": "Wert",
+   "erklaerung": "Etwas, das Menschen wichtig ist, zum Beispiel Freiheit oder Ehrlichkeit.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-107",
+   "typ": "begriff",
+   "begriff": "Norm",
+   "erklaerung": "Regel, die vorgibt, wie man sich verhalten soll.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-108",
+   "typ": "begriff",
+   "begriff": "Gewissen",
+   "erklaerung": "Innere Stimme, die sagt, was richtig oder falsch ist.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-109",
+   "typ": "begriff",
+   "begriff": "Dilemma",
+   "erklaerung": "Situation, in der man sich zwischen zwei schwierigen Möglichkeiten entscheiden muss.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-110",
+   "typ": "begriff",
+   "begriff": "Toleranz",
+   "erklaerung": "Andere Meinungen und Lebensweisen respektieren.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-111",
+   "typ": "begriff",
+   "begriff": "Vorurteil",
+   "erklaerung": "Urteil über Menschen, ohne sie wirklich zu kennen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-112",
+   "typ": "begriff",
+   "begriff": "Diskriminierung",
+   "erklaerung": "Benachteiligung von Menschen wegen eines Merkmals.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-113",
+   "typ": "begriff",
+   "begriff": "Menschenwürde",
+   "erklaerung": "Wert, den jeder Mensch allein dadurch hat, dass er Mensch ist.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-114",
+   "typ": "begriff",
+   "begriff": "Menschenrechte",
+   "erklaerung": "Rechte, die jedem Menschen zustehen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-115",
+   "typ": "begriff",
+   "begriff": "Goldene Regel",
+   "erklaerung": "„Behandle andere so, wie du selbst behandelt werden möchtest.“",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-116",
+   "typ": "begriff",
+   "begriff": "Gerechtigkeit",
+   "erklaerung": "Jede und jeder bekommt, was ihr oder ihm zusteht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-117",
+   "typ": "begriff",
+   "begriff": "Solidarität",
+   "erklaerung": "Zusammenhalt und gegenseitige Unterstützung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-118",
+   "typ": "begriff",
+   "begriff": "Verantwortung",
+   "erklaerung": "Für die Folgen des eigenen Handelns einstehen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-119",
+   "typ": "begriff",
+   "begriff": "Freiheit",
+   "erklaerung": "Selbst entscheiden können, ohne andere zu schaden.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-120",
+   "typ": "begriff",
+   "begriff": "Konflikt",
+   "erklaerung": "Auseinandersetzung zwischen verschiedenen Interessen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-121",
+   "typ": "begriff",
+   "begriff": "Monotheismus",
+   "erklaerung": "Glaube an einen einzigen Gott.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-122",
+   "typ": "begriff",
+   "begriff": "Weltreligionen",
+   "erklaerung": "Große Religionen wie Christentum, Islam, Judentum, Hinduismus und Buddhismus.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-123",
+   "typ": "begriff",
+   "begriff": "Buddha",
+   "erklaerung": "Beiname des Religionsstifters Siddhartha Gautama.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-124",
+   "typ": "begriff",
+   "begriff": "Meditation",
+   "erklaerung": "Übung zur Konzentration und inneren Ruhe.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-125",
+   "typ": "begriff",
+   "begriff": "Prophet",
+   "erklaerung": "Mensch, der nach dem Glauben einer Religion Gottes Botschaft verkündet.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-126",
+   "typ": "begriff",
+   "begriff": "Ritual",
+   "erklaerung": "Feste, immer gleiche Handlung, zum Beispiel bei einem Fest.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-127",
+   "typ": "begriff",
+   "begriff": "Pilgerfahrt",
+   "erklaerung": "Reise zu einem heiligen Ort.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-128",
+   "typ": "begriff",
+   "begriff": "Philosophie",
+   "erklaerung": "Liebe zur Weisheit; Nachdenken über grundlegende Fragen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-129",
+   "typ": "begriff",
+   "begriff": "Nachhaltigkeit",
+   "erklaerung": "So leben, dass auch künftige Generationen gut leben können.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-130",
+   "typ": "begriff",
+   "begriff": "Zivilcourage",
+   "erklaerung": "Mut, in der Öffentlichkeit für andere einzutreten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-131",
+   "typ": "begriff",
+   "begriff": "Identität",
+   "erklaerung": "Das, was einen Menschen ausmacht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-132",
+   "typ": "quiz",
+   "frage": "Was besagt die Goldene Regel?",
+   "antwort": "Behandle andere so, wie du selbst behandelt werden möchtest.",
+   "falsch": [
+    "Wer zuerst kommt, mahlt zuerst.",
+    "Der Stärkere gewinnt."
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-133",
+   "typ": "quiz",
+   "frage": "Was ist ein Dilemma?",
+   "antwort": "eine Entscheidung zwischen zwei schwierigen Möglichkeiten",
+   "falsch": [
+    "ein Gesetz",
+    "ein Fest"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-134",
+   "typ": "quiz",
+   "frage": "Was ist ein Vorurteil?",
+   "antwort": "ein Urteil ohne genaue Kenntnis",
+   "falsch": [
+    "eine gute Note",
+    "eine bewiesene Tatsache"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-135",
+   "typ": "quiz",
+   "frage": "Was bedeutet Toleranz?",
+   "antwort": "andere Meinungen respektieren",
+   "falsch": [
+    "allen zustimmen",
+    "alles verbieten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-136",
+   "typ": "quiz",
+   "frage": "Welche drei Religionen berufen sich auf Abraham?",
+   "antwort": "Judentum, Christentum, Islam",
+   "falsch": [
+    "Hinduismus, Buddhismus, Shinto",
+    "nur das Christentum"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-137",
+   "typ": "quiz",
+   "frage": "Wie heißt die heilige Stadt des Islam, zu der viele Gläubige pilgern?",
+   "antwort": "Mekka",
+   "falsch": [
+    "Rom",
+    "Varanasi"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-138",
+   "typ": "quiz",
+   "frage": "In welchem Land liegt der Ursprung des Buddhismus?",
+   "antwort": "im Gebiet des heutigen Indien/Nepal",
+   "falsch": [
+    "in Ägypten",
+    "in Griechenland"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-139",
+   "typ": "quiz",
+   "frage": "Wie heißt die Lehre von Ursache und Wirkung des Handelns im Hinduismus und Buddhismus?",
+   "antwort": "Karma",
+   "falsch": [
+    "Sabbat",
+    "Ramadan"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-140",
+   "typ": "quiz",
+   "frage": "Wie heißt das hinduistische Lichterfest?",
+   "antwort": "Diwali",
+   "falsch": [
+    "Chanukka",
+    "Pfingsten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-141",
+   "typ": "quiz",
+   "frage": "Wie viele Säulen hat der Islam?",
+   "antwort": "fünf",
+   "falsch": [
+    "drei",
+    "zehn"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-142",
+   "typ": "quiz",
+   "frage": "Woran erinnert das jüdische Pessachfest?",
+   "antwort": "an den Auszug aus Ägypten",
+   "falsch": [
+    "an die Geburt Jesu",
+    "an die Ernte"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-143",
+   "typ": "quiz",
+   "frage": "Was feiern Christinnen und Christen an Pfingsten?",
+   "antwort": "die Sendung des Heiligen Geistes",
+   "falsch": [
+    "die Geburt Jesu",
+    "den Jahreswechsel"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-144",
+   "typ": "quiz",
+   "frage": "Wann wurde die Allgemeine Erklärung der Menschenrechte verkündet?",
+   "antwort": "1948",
+   "falsch": [
+    "1789",
+    "2001"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-145",
+   "typ": "quiz",
+   "frage": "Was steht in Artikel 1 des Grundgesetzes?",
+   "antwort": "Die Würde des Menschen ist unantastbar.",
+   "falsch": [
+    "Alle müssen Sport treiben.",
+    "Religion ist verboten."
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-146",
+   "typ": "quiz",
+   "frage": "Wer gilt als Begründer der Philosophie im antiken Athen, der viel durch Fragen lehrte?",
+   "antwort": "Sokrates",
+   "falsch": [
+    "Cäsar",
+    "Karl der Große"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-147",
+   "typ": "quiz",
+   "frage": "Was ist Zivilcourage?",
+   "antwort": "Mut, öffentlich für andere einzustehen",
+   "falsch": [
+    "eine Uniform",
+    "ein Gesetz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-148",
+   "typ": "quiz",
+   "frage": "Was versteht man unter Diskriminierung?",
+   "antwort": "Benachteiligung wegen eines Merkmals",
+   "falsch": [
+    "eine Belohnung",
+    "einen Wettbewerb"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-149",
+   "typ": "quiz",
+   "frage": "Was gehört zu den Zehn Geboten?",
+   "antwort": "Du sollst nicht stehlen.",
+   "falsch": [
+    "Du sollst jeden Tag Sport treiben.",
+    "Du sollst reich werden."
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-150",
+   "typ": "quiz",
+   "frage": "Welche Religion kennt die „Vier Edlen Wahrheiten“?",
+   "antwort": "Buddhismus",
+   "falsch": [
+    "Judentum",
+    "Islam"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-151",
+   "typ": "quiz",
+   "frage": "Was bedeutet Monotheismus?",
+   "antwort": "Glaube an einen einzigen Gott",
+   "falsch": [
+    "Glaube an viele Götter",
+    "kein Glaube"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-152",
+   "typ": "quiz",
+   "frage": "Was ist Meditation?",
+   "antwort": "eine Übung zur Konzentration und inneren Ruhe",
+   "falsch": [
+    "ein Wettkampf",
+    "ein Gesetz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-153",
+   "typ": "quiz",
+   "frage": "Was ist ein Ritual?",
+   "antwort": "eine immer gleiche, feste Handlung",
+   "falsch": [
+    "eine spontane Idee",
+    "ein Streit"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-154",
+   "typ": "quiz",
+   "frage": "Welche Haltung bedeutet Solidarität?",
+   "antwort": "sich gegenseitig unterstützen",
+   "falsch": [
+    "nur an sich denken",
+    "andere ausschließen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-155",
+   "typ": "quiz",
+   "frage": "Was ist das Gewissen?",
+   "antwort": "die innere Stimme für richtig und falsch",
+   "falsch": [
+    "ein Körperteil",
+    "eine Religion"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-156",
+   "typ": "quiz",
+   "frage": "Wie heißt das jüdische Fest zum Neujahr?",
+   "antwort": "Rosch ha-Schana",
+   "falsch": [
+    "Diwali",
+    "Weihnachten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-157",
+   "typ": "rf",
+   "aussage": "Judentum, Christentum und Islam glauben an einen Gott.",
+   "wahr": true,
+   "begruendung": "Richtig: Man nennt sie monotheistische Religionen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-158",
+   "typ": "rf",
+   "aussage": "Der Buddhismus entstand in Europa.",
+   "wahr": false,
+   "begruendung": "Falsch: Er entstand vor etwa 2500 Jahren in Südasien (heutiges Indien/Nepal).",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-159",
+   "typ": "rf",
+   "aussage": "Die Goldene Regel gibt es in ähnlicher Form in vielen Religionen und Kulturen.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie ist eine weit verbreitete Grundregel.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-160",
+   "typ": "rf",
+   "aussage": "Toleranz bedeutet, allen Meinungen zuzustimmen.",
+   "wahr": false,
+   "begruendung": "Falsch: Toleranz bedeutet, andere Meinungen zu respektieren, auch wenn man sie nicht teilt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-161",
+   "typ": "rf",
+   "aussage": "Vorurteile entstehen oft aus Unwissen.",
+   "wahr": true,
+   "begruendung": "Richtig: Kennenlernen kann helfen, Vorurteile abzubauen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-162",
+   "typ": "rf",
+   "aussage": "Menschenrechte gelten nur für Erwachsene.",
+   "wahr": false,
+   "begruendung": "Falsch: Menschenrechte gelten für alle Menschen; Kinder haben zusätzlich Kinderrechte.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-163",
+   "typ": "rf",
+   "aussage": "Die Allgemeine Erklärung der Menschenrechte wurde 1948 verkündet.",
+   "wahr": true,
+   "begruendung": "Richtig: Von den Vereinten Nationen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-164",
+   "typ": "rf",
+   "aussage": "Ein Dilemma hat immer eine einfache Lösung.",
+   "wahr": false,
+   "begruendung": "Falsch: Bei einem Dilemma hat jede Möglichkeit Nachteile.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-165",
+   "typ": "rf",
+   "aussage": "Diwali ist ein hinduistisches Lichterfest.",
+   "wahr": true,
+   "begruendung": "Richtig: Es wird im Herbst gefeiert.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-166",
+   "typ": "rf",
+   "aussage": "Pessach ist ein islamisches Fest.",
+   "wahr": false,
+   "begruendung": "Falsch: Pessach ist ein jüdisches Fest, das an den Auszug aus Ägypten erinnert.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-167",
+   "typ": "rf",
+   "aussage": "Mekka ist für Musliminnen und Muslime eine heilige Stadt.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Pilgerfahrt dorthin heißt Hadsch.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-168",
+   "typ": "rf",
+   "aussage": "Der Koran ist auf Lateinisch geschrieben.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Koran ist auf Arabisch geschrieben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-169",
+   "typ": "rf",
+   "aussage": "Das Neue Testament ist Teil der christlichen Bibel.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Bibel besteht aus dem Alten und dem Neuen Testament.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-170",
+   "typ": "rf",
+   "aussage": "Philosophie beschäftigt sich nur mit Zahlen.",
+   "wahr": false,
+   "begruendung": "Falsch: Philosophie fragt nach Grundfragen wie Gerechtigkeit, Wahrheit und Glück.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-171",
+   "typ": "rf",
+   "aussage": "Zivilcourage kann bedeuten, Hilfe zu holen, wenn jemand bedroht wird.",
+   "wahr": true,
+   "begruendung": "Richtig: Man muss sich dabei nicht selbst in Gefahr bringen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-172",
+   "typ": "rf",
+   "aussage": "Wer anderer Meinung ist, ist automatisch ein schlechter Mensch.",
+   "wahr": false,
+   "begruendung": "Falsch: Unterschiedliche Meinungen gehören zum Zusammenleben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-173",
+   "typ": "rf",
+   "aussage": "Werte können sich im Laufe der Zeit verändern.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel die Gleichberechtigung von Frauen und Männern.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-174",
+   "typ": "rf",
+   "aussage": "Diskriminierung ist in Deutschland erlaubt.",
+   "wahr": false,
+   "begruendung": "Falsch: Das Grundgesetz verbietet Benachteiligung, etwa wegen Herkunft, Geschlecht oder Religion.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-175",
+   "typ": "rf",
+   "aussage": "Sokrates war ein Philosoph im antiken Athen.",
+   "wahr": true,
+   "begruendung": "Richtig: Er lehrte vor allem durch Fragen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-176",
+   "typ": "rf",
+   "aussage": "Im Buddhismus gibt es einen Schöpfergott, der alles lenkt.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Buddhismus kennt keinen Schöpfergott im Mittelpunkt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-177",
+   "typ": "rf",
+   "aussage": "Die Fünf Säulen sind grundlegende Pflichten im Islam.",
+   "wahr": true,
+   "begruendung": "Richtig: Glaubensbekenntnis, Gebet, Almosen, Fasten und Pilgerfahrt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-178",
+   "typ": "rf",
+   "aussage": "Das Gewissen ist bei allen Menschen genau gleich.",
+   "wahr": false,
+   "begruendung": "Falsch: Das Gewissen wird durch Erziehung und Erfahrungen geprägt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-179",
+   "typ": "rf",
+   "aussage": "Nachhaltigkeit hat auch mit Verantwortung für künftige Generationen zu tun.",
+   "wahr": true,
+   "begruendung": "Richtig: Heute so handeln, dass auch später gut gelebt werden kann.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-180",
+   "typ": "rf",
+   "aussage": "Religionsfreiheit bedeutet, dass alle derselben Religion angehören müssen.",
+   "wahr": false,
+   "begruendung": "Falsch: Jeder Mensch darf seine Religion frei wählen oder keine haben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-181",
+   "typ": "rf",
+   "aussage": "Rituale gibt es in Religionen und im Alltag.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Geburtstagsrituale oder Gebete.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-182",
+   "typ": "luecke",
+   "titel": "Werte und Normen",
+   "text": "Was Menschen wichtig ist, nennt man [Werte]. Regeln, die sagen, wie man handeln soll, heißen [Normen]. Die innere Stimme, die uns sagt, was richtig ist, heißt [Gewissen]. Das Nachdenken über gutes Handeln nennt man [Ethik].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-183",
+   "typ": "luecke",
+   "titel": "Die abrahamitischen Religionen",
+   "text": "[Judentum], Christentum und [Islam] berufen sich auf Abraham. Alle drei glauben an [einen] Gott. Ihre Gotteshäuser heißen Synagoge, Kirche und [Moschee].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-184",
+   "typ": "luecke",
+   "titel": "Menschenrechte",
+   "text": "Die Allgemeine Erklärung der Menschenrechte wurde [1948] verkündet. Sie gilt für [alle] Menschen. Im Grundgesetz heißt es: Die [Würde] des Menschen ist unantastbar. Benachteiligung nennt man [Diskriminierung].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-185",
+   "typ": "luecke",
+   "titel": "Der Buddhismus",
+   "text": "Der Buddhismus geht auf Siddhartha Gautama zurück, der [Buddha] genannt wird. Er entstand vor etwa [2500] Jahren in Südasien. Eine wichtige Übung ist die [Meditation]. Die Lehre von Ursache und Wirkung heißt [Karma].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-186",
+   "typ": "luecke",
+   "titel": "Vorurteile",
+   "text": "Ein [Vorurteil] ist ein Urteil über Menschen, ohne sie zu kennen. Wer andere wegen eines Merkmals benachteiligt, [diskriminiert] sie. Wer andere Meinungen respektiert, ist [tolerant]. Mut, öffentlich für andere einzustehen, heißt [Zivilcourage].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-187",
+   "typ": "luecke",
+   "titel": "Der Islam",
+   "text": "Die heilige Schrift des Islam ist der [Koran]. Es gibt [fünf] Säulen des Islam. Im Monat [Ramadan] fasten viele Gläubige tagsüber. Die Pilgerfahrt nach [Mekka] heißt Hadsch.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-188",
+   "typ": "ordnen",
+   "titel": "Ein Dilemma durchdenken",
+   "schritte": [
+    "Die Situation genau beschreiben",
+    "Die Möglichkeiten sammeln",
+    "Die Folgen jeder Möglichkeit überlegen",
+    "Werte abwägen",
+    "Eine Entscheidung treffen und begründen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-189",
+   "typ": "ordnen",
+   "titel": "Religionen nach ungefährem Entstehungsalter (älteste zuerst)",
+   "schritte": [
+    "Judentum",
+    "Buddhismus",
+    "Christentum",
+    "Islam"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-190",
+   "typ": "ordnen",
+   "titel": "Feste im christlichen Kirchenjahr",
+   "schritte": [
+    "Advent",
+    "Weihnachten",
+    "Karfreitag",
+    "Ostern",
+    "Christi Himmelfahrt",
+    "Pfingsten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-191",
+   "typ": "ordnen",
+   "titel": "Zivilcourage: Was tun bei Mobbing?",
+   "schritte": [
+    "Hinschauen statt wegschauen",
+    "Die betroffene Person ansprechen und unterstützen",
+    "Andere um Hilfe bitten",
+    "Eine Lehrkraft informieren",
+    "Das Geschehene aufschreiben"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-192",
+   "typ": "ordnen",
+   "titel": "Eine Argumentation aufbauen",
+   "schritte": [
+    "These aufstellen",
+    "Argument nennen",
+    "Beispiel geben",
+    "Gegenargument prüfen",
+    "Schlussfolgerung ziehen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-193",
+   "typ": "sortieren",
+   "titel": "Welche Religion? (abrahamitische Religionen)",
+   "gruppen": [
+    {
+     "name": "Judentum",
+     "items": [
+      "Tora",
+      "Synagoge",
+      "Sabbat",
+      "Pessach"
+     ]
+    },
+    {
+     "name": "Christentum",
+     "items": [
+      "Bibel",
+      "Kirche",
+      "Ostern",
+      "Taufe"
+     ]
+    },
+    {
+     "name": "Islam",
+     "items": [
+      "Koran",
+      "Moschee",
+      "Ramadan",
+      "Mekka"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-194",
+   "typ": "sortieren",
+   "titel": "Wert oder Norm?",
+   "gruppen": [
+    {
+     "name": "Wert",
+     "items": [
+      "Freiheit",
+      "Ehrlichkeit",
+      "Gerechtigkeit"
+     ]
+    },
+    {
+     "name": "Norm",
+     "items": [
+      "Du sollst nicht stehlen.",
+      "Bei Rot halten.",
+      "Pünktlich sein."
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-195",
+   "typ": "sortieren",
+   "titel": "Toleranz oder Intoleranz?",
+   "gruppen": [
+    {
+     "name": "tolerant",
+     "items": [
+      "andere ausreden lassen",
+      "Neugier auf andere Kulturen",
+      "Kompromisse suchen"
+     ]
+    },
+    {
+     "name": "intolerant",
+     "items": [
+      "andere ausgrenzen",
+      "Witze über Herkunft",
+      "Meinungen verbieten"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-196",
+   "typ": "sortieren",
+   "titel": "Menschenrecht oder Wunsch?",
+   "gruppen": [
+    {
+     "name": "Menschenrecht",
+     "items": [
+      "Recht auf Leben",
+      "Recht auf Bildung",
+      "Meinungsfreiheit"
+     ]
+    },
+    {
+     "name": "persönlicher Wunsch",
+     "items": [
+      "neues Handy",
+      "Urlaub am Meer",
+      "Markenschuhe"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-197",
+   "typ": "sortieren",
+   "titel": "Eigeninteresse oder Gemeinwohl?",
+   "gruppen": [
+    {
+     "name": "Eigeninteresse",
+     "items": [
+      "möglichst viel Taschengeld",
+      "bester Platz im Bus"
+     ]
+    },
+    {
+     "name": "Gemeinwohl",
+     "items": [
+      "saubere Schule",
+      "sicherer Schulweg",
+      "Spielplatz für alle"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-198",
+   "typ": "sortieren",
+   "titel": "Fest und Religion",
+   "gruppen": [
+    {
+     "name": "Judentum",
+     "items": [
+      "Pessach",
+      "Chanukka",
+      "Rosch ha-Schana"
+     ]
+    },
+    {
+     "name": "Christentum",
+     "items": [
+      "Weihnachten",
+      "Ostern",
+      "Pfingsten"
+     ]
+    },
+    {
+     "name": "Islam",
+     "items": [
+      "Fest des Fastenbrechens",
+      "Opferfest"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-199",
+   "typ": "thema",
+   "titel": "Was ist Glück?",
+   "stichworte": [
+    "Freunde",
+    "Gesundheit",
+    "Erfolg",
+    "Zufriedenheit",
+    "Familie"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-200",
+   "typ": "thema",
+   "titel": "Eine Weltreligion",
+   "stichworte": [
+    "Entstehung",
+    "heilige Schrift",
+    "Gotteshaus",
+    "Feste",
+    "Regeln"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-201",
+   "typ": "thema",
+   "titel": "Menschenrechte",
+   "stichworte": [
+    "Würde",
+    "Freiheit",
+    "Gleichheit",
+    "Bildung",
+    "Schutz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-202",
+   "typ": "thema",
+   "titel": "Vorurteile",
+   "stichworte": [
+    "Entstehung",
+    "Folgen",
+    "Beispiele",
+    "abbauen",
+    "Begegnung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-203",
+   "typ": "thema",
+   "titel": "Verantwortung für die Umwelt",
+   "stichworte": [
+    "Klima",
+    "Konsum",
+    "Tiere",
+    "Generationen",
+    "eigenes Handeln"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-204",
+   "typ": "thema",
+   "titel": "Freundschaft",
+   "stichworte": [
+    "Vertrauen",
+    "Ehrlichkeit",
+    "Streit",
+    "Loyalität",
+    "Freundschaft im Internet"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-205",
+   "typ": "diskussion",
+   "frage": "Darf man lügen, um eine Freundin oder einen Freund zu schützen?",
+   "impulse": [
+    "Ehrlichkeit",
+    "Loyalität",
+    "Folgen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-206",
+   "typ": "diskussion",
+   "frage": "Ist es in Ordnung, Fleisch zu essen?",
+   "impulse": [
+    "Tierwohl",
+    "Gesundheit",
+    "Tradition",
+    "Klima"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-207",
+   "typ": "diskussion",
+   "frage": "Sollte man einen gefundenen Geldbeutel mit 50 € abgeben?",
+   "impulse": [
+    "Ehrlichkeit",
+    "Eigentum",
+    "Belohnung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-208",
+   "typ": "diskussion",
+   "frage": "Darf man jemanden verpetzen, der etwas Verbotenes tut?",
+   "impulse": [
+    "Verantwortung",
+    "Freundschaft",
+    "Schaden"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-209",
+   "typ": "diskussion",
+   "frage": "Macht Geld glücklich?",
+   "impulse": [
+    "Sicherheit",
+    "Freiheit",
+    "Beziehungen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-210",
+   "typ": "diskussion",
+   "frage": "Sollten Tiere dieselben Rechte haben wie Menschen?",
+   "impulse": [
+    "Schmerz",
+    "Verantwortung",
+    "Unterschiede"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-211",
+   "typ": "diskussion",
+   "frage": "Ist es gerecht, wenn alle in der Klasse dieselbe Note bekommen?",
+   "impulse": [
+    "Leistung",
+    "Gleichheit",
+    "Motivation"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-212",
+   "typ": "diskussion",
+   "frage": "Was ist wichtiger: Freiheit oder Sicherheit?",
+   "impulse": [
+    "Überwachung",
+    "Selbstbestimmung",
+    "Schutz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "re-213",
+   "typ": "sortieren",
+   "titel": "Hinduismus oder Buddhismus?",
+   "gruppen": [
+    {
+     "name": "Hinduismus",
+     "items": [
+      "Veden",
+      "Diwali",
+      "Ganges",
+      "viele Gottheiten"
+     ]
+    },
+    {
+     "name": "Buddhismus",
+     "items": [
+      "Siddhartha Gautama",
+      "Vier Edle Wahrheiten",
+      "Meditation im Kloster",
+      "Achtfacher Pfad"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  }
+ ]
+}

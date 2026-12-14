@@ -1,0 +1,1329 @@
+{
+ "id": "kunst_werken.wissen",
+ "titel": "Kunst/Werken: Wissen",
+ "fach": "kunst_werken",
+ "stufen": [
+  1,
+  4
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "kw-001",
+   "typ": "begriff",
+   "begriff": "Grundfarben",
+   "erklaerung": "Rot, Gelb und Blau – aus ihnen kann man viele andere Farben mischen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-002",
+   "typ": "begriff",
+   "begriff": "Mischfarben",
+   "erklaerung": "Farben, die man aus zwei Grundfarben mischt, zum Beispiel Grün.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-003",
+   "typ": "begriff",
+   "begriff": "Orange",
+   "erklaerung": "Mischfarbe aus Rot und Gelb.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-004",
+   "typ": "begriff",
+   "begriff": "Grün",
+   "erklaerung": "Mischfarbe aus Gelb und Blau.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-005",
+   "typ": "begriff",
+   "begriff": "Violett",
+   "erklaerung": "Mischfarbe aus Rot und Blau.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-006",
+   "typ": "begriff",
+   "begriff": "Pinsel",
+   "erklaerung": "Werkzeug mit Haaren zum Malen mit Farbe.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-007",
+   "typ": "begriff",
+   "begriff": "Palette",
+   "erklaerung": "Platte, auf der man Farben mischt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-008",
+   "typ": "begriff",
+   "begriff": "Wasserfarben",
+   "erklaerung": "Farben, die man mit Wasser und Pinsel aufträgt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-009",
+   "typ": "begriff",
+   "begriff": "Wachsmalstifte",
+   "erklaerung": "Dicke, weiche Stifte aus Wachs.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-010",
+   "typ": "begriff",
+   "begriff": "Collage",
+   "erklaerung": "Bild, das aus aufgeklebten Papierstücken oder Materialien besteht.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-011",
+   "typ": "begriff",
+   "begriff": "Schere",
+   "erklaerung": "Werkzeug zum Schneiden von Papier.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-012",
+   "typ": "begriff",
+   "begriff": "Kleber",
+   "erklaerung": "Damit klebt man Teile zusammen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-013",
+   "typ": "begriff",
+   "begriff": "Muster",
+   "erklaerung": "Formen oder Farben, die sich regelmäßig wiederholen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-014",
+   "typ": "begriff",
+   "begriff": "Linie",
+   "erklaerung": "Strich, der gerade, gebogen oder gezackt sein kann.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-015",
+   "typ": "begriff",
+   "begriff": "Kreis",
+   "erklaerung": "Runde Form ohne Ecken.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-016",
+   "typ": "begriff",
+   "begriff": "Dreieck",
+   "erklaerung": "Form mit drei Ecken.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-017",
+   "typ": "begriff",
+   "begriff": "Rechteck",
+   "erklaerung": "Form mit vier Ecken und vier rechten Winkeln.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-018",
+   "typ": "begriff",
+   "begriff": "Porträt",
+   "erklaerung": "Bild von einem Menschen, meist vom Gesicht.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-019",
+   "typ": "begriff",
+   "begriff": "Landschaft",
+   "erklaerung": "Bild von Natur, zum Beispiel Bergen, Wiesen oder Meer.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-020",
+   "typ": "begriff",
+   "begriff": "Stillleben",
+   "erklaerung": "Bild von Dingen, die ruhig daliegen, zum Beispiel Obst.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-021",
+   "typ": "begriff",
+   "begriff": "Skizze",
+   "erklaerung": "Schnelle Zeichnung, um eine Idee festzuhalten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-022",
+   "typ": "begriff",
+   "begriff": "Ausstellung",
+   "erklaerung": "Ort, an dem Bilder oder Kunstwerke gezeigt werden.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-023",
+   "typ": "begriff",
+   "begriff": "Museum",
+   "erklaerung": "Haus, in dem Kunstwerke aufbewahrt und gezeigt werden.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-024",
+   "typ": "begriff",
+   "begriff": "Ton",
+   "erklaerung": "Weiche Erde, aus der man Figuren formen kann.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-025",
+   "typ": "begriff",
+   "begriff": "Falten",
+   "erklaerung": "Papier knicken, um daraus etwas zu gestalten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-026",
+   "typ": "begriff",
+   "begriff": "Schraffur",
+   "erklaerung": "Viele feine Striche nebeneinander, die eine Fläche füllen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-027",
+   "typ": "begriff",
+   "begriff": "Hell und dunkel",
+   "erklaerung": "Gegensatz, der ein Bild spannend macht.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-028",
+   "typ": "quiz",
+   "frage": "Welche drei Farben sind Grundfarben?",
+   "antwort": "Rot, Gelb, Blau",
+   "falsch": [
+    "Grün, Orange, Lila",
+    "Schwarz, Weiß, Grau"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-029",
+   "typ": "quiz",
+   "frage": "Welche Farbe entsteht aus Gelb und Blau?",
+   "antwort": "Grün",
+   "falsch": [
+    "Orange",
+    "Violett"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-030",
+   "typ": "quiz",
+   "frage": "Welche Farbe entsteht aus Rot und Gelb?",
+   "antwort": "Orange",
+   "falsch": [
+    "Grün",
+    "Braun"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-031",
+   "typ": "quiz",
+   "frage": "Welche Farbe entsteht aus Rot und Blau?",
+   "antwort": "Violett",
+   "falsch": [
+    "Grün",
+    "Gelb"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-032",
+   "typ": "quiz",
+   "frage": "Womit malt man mit Wasserfarben?",
+   "antwort": "mit einem Pinsel",
+   "falsch": [
+    "mit einer Schere",
+    "mit einem Lineal"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-033",
+   "typ": "quiz",
+   "frage": "Was ist eine Collage?",
+   "antwort": "ein Bild aus aufgeklebten Teilen",
+   "falsch": [
+    "ein Lied",
+    "ein Tanz"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-034",
+   "typ": "quiz",
+   "frage": "Wie heißt ein Bild von einem Gesicht?",
+   "antwort": "Porträt",
+   "falsch": [
+    "Landschaft",
+    "Stillleben"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-035",
+   "typ": "quiz",
+   "frage": "Wie heißt ein Bild von Obst und Dingen auf einem Tisch?",
+   "antwort": "Stillleben",
+   "falsch": [
+    "Porträt",
+    "Comic"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-036",
+   "typ": "quiz",
+   "frage": "Wie viele Ecken hat ein Dreieck?",
+   "antwort": "drei",
+   "falsch": [
+    "vier",
+    "keine"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-037",
+   "typ": "quiz",
+   "frage": "Welche Form hat keine Ecken?",
+   "antwort": "Kreis",
+   "falsch": [
+    "Quadrat",
+    "Dreieck"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-038",
+   "typ": "quiz",
+   "frage": "Was ist ein Muster?",
+   "antwort": "etwas, das sich regelmäßig wiederholt",
+   "falsch": [
+    "ein einzelner Punkt",
+    "ein Fleck"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-039",
+   "typ": "quiz",
+   "frage": "Wo kann man berühmte Bilder anschauen?",
+   "antwort": "im Museum",
+   "falsch": [
+    "im Supermarkt",
+    "in der Garage"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-040",
+   "typ": "quiz",
+   "frage": "Was macht eine Farbe heller?",
+   "antwort": "Weiß dazumischen",
+   "falsch": [
+    "Schwarz dazumischen",
+    "gar nichts"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-041",
+   "typ": "quiz",
+   "frage": "Was macht eine Farbe dunkler?",
+   "antwort": "Schwarz dazumischen",
+   "falsch": [
+    "Weiß dazumischen",
+    "Wasser trinken"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-042",
+   "typ": "quiz",
+   "frage": "Welche Farben wirken warm?",
+   "antwort": "Rot, Orange, Gelb",
+   "falsch": [
+    "Blau, Türkis",
+    "Grau"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-043",
+   "typ": "quiz",
+   "frage": "Welche Farben wirken kalt?",
+   "antwort": "Blau und Türkis",
+   "falsch": [
+    "Rot und Orange",
+    "Gelb"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-044",
+   "typ": "quiz",
+   "frage": "Was macht man, bevor man die Farbe wechselt?",
+   "antwort": "den Pinsel auswaschen",
+   "falsch": [
+    "den Pinsel wegwerfen",
+    "den Pinsel trocknen lassen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-045",
+   "typ": "quiz",
+   "frage": "Was ist eine Skizze?",
+   "antwort": "eine schnelle Zeichnung",
+   "falsch": [
+    "ein fertiges Gemälde",
+    "eine Skulptur"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-046",
+   "typ": "quiz",
+   "frage": "Wie heißt die weiche Erde zum Formen?",
+   "antwort": "Ton",
+   "falsch": [
+    "Sand",
+    "Kies"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-047",
+   "typ": "quiz",
+   "frage": "Was braucht man zum Ausschneiden?",
+   "antwort": "eine Schere",
+   "falsch": [
+    "einen Pinsel",
+    "Wasser"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-048",
+   "typ": "quiz",
+   "frage": "Wie heißt ein Bild von Bergen und Wiesen?",
+   "antwort": "Landschaft",
+   "falsch": [
+    "Porträt",
+    "Stillleben"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-049",
+   "typ": "quiz",
+   "frage": "Wer malte das berühmte Bild „Mona Lisa“?",
+   "antwort": "Leonardo da Vinci",
+   "falsch": [
+    "Vincent van Gogh",
+    "Pablo Picasso"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-050",
+   "typ": "quiz",
+   "frage": "Welcher Maler malte „Sonnenblumen“ in leuchtendem Gelb?",
+   "antwort": "Vincent van Gogh",
+   "falsch": [
+    "Leonardo da Vinci",
+    "Albrecht Dürer"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-051",
+   "typ": "quiz",
+   "frage": "Was ist eine Schraffur?",
+   "antwort": "viele feine Striche nebeneinander",
+   "falsch": [
+    "ein großer Farbklecks",
+    "ein Kreis"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-052",
+   "typ": "quiz",
+   "frage": "Was passiert, wenn man alle Wasserfarben zusammenmischt?",
+   "antwort": "Es entsteht ein dunkles Braun oder Grau.",
+   "falsch": [
+    "Es entsteht Weiß.",
+    "Es entsteht Gelb."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-053",
+   "typ": "rf",
+   "aussage": "Rot, Gelb und Blau sind Grundfarben.",
+   "wahr": true,
+   "begruendung": "Richtig: Aus ihnen kann man viele Farben mischen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-054",
+   "typ": "rf",
+   "aussage": "Aus Rot und Gelb entsteht Grün.",
+   "wahr": false,
+   "begruendung": "Falsch: Aus Rot und Gelb entsteht Orange; Grün entsteht aus Gelb und Blau.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-055",
+   "typ": "rf",
+   "aussage": "Aus Blau und Gelb entsteht Grün.",
+   "wahr": true,
+   "begruendung": "Richtig: Grün ist eine Mischfarbe.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-056",
+   "typ": "rf",
+   "aussage": "Ein Porträt zeigt eine Landschaft.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Porträt zeigt einen Menschen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-057",
+   "typ": "rf",
+   "aussage": "Ein Stillleben zeigt Dinge, die ruhig daliegen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Obst, Blumen oder Gefäße.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-058",
+   "typ": "rf",
+   "aussage": "Ein Kreis hat vier Ecken.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Kreis hat keine Ecken.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-059",
+   "typ": "rf",
+   "aussage": "Mit Weiß kann man eine Farbe heller machen.",
+   "wahr": true,
+   "begruendung": "Richtig: Mit Schwarz macht man sie dunkler.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-060",
+   "typ": "rf",
+   "aussage": "Den Pinsel muss man nie auswaschen.",
+   "wahr": false,
+   "begruendung": "Falsch: Sonst vermischen sich die Farben ungewollt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-061",
+   "typ": "rf",
+   "aussage": "Eine Collage besteht aus aufgeklebten Teilen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel aus Papier, Stoff oder Fotos.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-062",
+   "typ": "rf",
+   "aussage": "Blau ist eine warme Farbe.",
+   "wahr": false,
+   "begruendung": "Falsch: Blau wirkt kühl; Rot, Orange und Gelb wirken warm.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-063",
+   "typ": "rf",
+   "aussage": "Ein Muster wiederholt sich.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Streifen oder Punkte.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-064",
+   "typ": "rf",
+   "aussage": "Im Museum darf man die Bilder anfassen.",
+   "wahr": false,
+   "begruendung": "Falsch: Bilder im Museum soll man nur anschauen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-065",
+   "typ": "rf",
+   "aussage": "Leonardo da Vinci malte die Mona Lisa.",
+   "wahr": true,
+   "begruendung": "Richtig: Das Bild hängt in Paris im Louvre.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-066",
+   "typ": "rf",
+   "aussage": "Aus Rot und Blau entsteht Orange.",
+   "wahr": false,
+   "begruendung": "Falsch: Aus Rot und Blau entsteht Violett.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-067",
+   "typ": "rf",
+   "aussage": "Eine Skizze ist eine schnelle Zeichnung.",
+   "wahr": true,
+   "begruendung": "Richtig: Damit hält man eine Idee fest.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-068",
+   "typ": "rf",
+   "aussage": "Mit Ton kann man nicht formen.",
+   "wahr": false,
+   "begruendung": "Falsch: Ton ist weich und lässt sich gut formen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-069",
+   "typ": "rf",
+   "aussage": "Vincent van Gogh malte Sonnenblumen.",
+   "wahr": true,
+   "begruendung": "Richtig: Er malte mehrere Bilder davon.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-070",
+   "typ": "rf",
+   "aussage": "Ein Dreieck hat vier Seiten.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Dreieck hat drei Seiten und drei Ecken.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-071",
+   "typ": "rf",
+   "aussage": "Mit Wachsmalstiften kann man auch auf dunklem Papier malen.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie decken gut.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-072",
+   "typ": "rf",
+   "aussage": "Schwarz und Weiß sind Grundfarben im Farbkasten.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Grundfarben sind Rot, Gelb und Blau.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-073",
+   "typ": "rf",
+   "aussage": "In einer Ausstellung werden Kunstwerke gezeigt.",
+   "wahr": true,
+   "begruendung": "Richtig: Auch in der Schule kann man eine Ausstellung machen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-074",
+   "typ": "rf",
+   "aussage": "Linien können nur gerade sein.",
+   "wahr": false,
+   "begruendung": "Falsch: Linien können auch gebogen, gezackt oder wellig sein.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-075",
+   "typ": "rf",
+   "aussage": "Hell und dunkel machen ein Bild spannend.",
+   "wahr": true,
+   "begruendung": "Richtig: Das nennt man Hell-Dunkel-Kontrast.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-076",
+   "typ": "rf",
+   "aussage": "Eine Schere trägt man mit der Spitze nach vorne.",
+   "wahr": false,
+   "begruendung": "Falsch: Man trägt sie mit geschlossener Spitze nach unten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-077",
+   "typ": "rf",
+   "aussage": "Kunst kann man auch aus Naturmaterialien machen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel aus Blättern, Steinen und Ästen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-078",
+   "typ": "luecke",
+   "titel": "Farben mischen",
+   "text": "Die Grundfarben sind Rot, [Gelb] und [Blau]. Aus Gelb und Blau wird [Grün]. Aus Rot und Gelb wird [Orange]. Aus Rot und Blau wird [Violett].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-079",
+   "typ": "luecke",
+   "titel": "Malen mit Wasserfarben",
+   "text": "Zuerst machen wir den [Pinsel] nass. Dann nehmen wir [Farbe] aus dem Kasten. Auf der [Palette] mischen wir Farben. Vor jeder neuen Farbe [waschen] wir den Pinsel aus.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-080",
+   "typ": "luecke",
+   "titel": "Bildarten",
+   "text": "Ein Bild von einem Menschen heißt [Porträt]. Ein Bild von Bergen und Wiesen heißt [Landschaft]. Ein Bild von Obst auf einem Tisch heißt [Stillleben].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-081",
+   "typ": "luecke",
+   "titel": "Formen",
+   "text": "Ein [Kreis] hat keine Ecken. Ein [Dreieck] hat drei Ecken. Ein [Quadrat] hat vier gleich lange Seiten. Wiederholen sich Formen, entsteht ein [Muster].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-082",
+   "typ": "luecke",
+   "titel": "Hell und dunkel",
+   "text": "Mischt man [Weiß] zu einer Farbe, wird sie heller. Mischt man [Schwarz] dazu, wird sie dunkler. Rot und Gelb wirken [warm], Blau wirkt [kalt].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-083",
+   "typ": "ordnen",
+   "titel": "Ein Bild mit Wasserfarben malen",
+   "schritte": [
+    "Tisch abdecken und Wasser holen",
+    "Mit Bleistift leicht vorzeichnen",
+    "Große Flächen zuerst malen",
+    "Kleine Einzelheiten malen",
+    "Pinsel auswaschen und aufräumen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-084",
+   "typ": "ordnen",
+   "titel": "Eine Collage gestalten",
+   "schritte": [
+    "Thema überlegen",
+    "Papier und Bilder sammeln",
+    "Teile ausschneiden oder reißen",
+    "Teile auf dem Blatt legen und verschieben",
+    "Teile aufkleben"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-085",
+   "typ": "ordnen",
+   "titel": "Vom hellen zum dunklen Blau",
+   "schritte": [
+    "Hellblau (viel Weiß)",
+    "Himmelblau",
+    "Blau",
+    "Dunkelblau",
+    "Nachtblau (etwas Schwarz)"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-086",
+   "typ": "ordnen",
+   "titel": "Ein Gesicht zeichnen",
+   "schritte": [
+    "Ein Oval für den Kopf zeichnen",
+    "Augen in die Mitte setzen",
+    "Nase und Mund einzeichnen",
+    "Ohren und Haare ergänzen",
+    "Ausmalen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-087",
+   "typ": "ordnen",
+   "titel": "Eine Ausstellung vorbereiten",
+   "schritte": [
+    "Bilder fertig malen",
+    "Bilder auswählen",
+    "Namensschilder schreiben",
+    "Bilder aufhängen",
+    "Gäste einladen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-088",
+   "typ": "sortieren",
+   "titel": "Grundfarbe oder Mischfarbe?",
+   "gruppen": [
+    {
+     "name": "Grundfarbe",
+     "items": [
+      "Rot",
+      "Gelb",
+      "Blau"
+     ]
+    },
+    {
+     "name": "Mischfarbe",
+     "items": [
+      "Grün",
+      "Orange",
+      "Violett"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-089",
+   "typ": "sortieren",
+   "titel": "Warme oder kalte Farbe?",
+   "gruppen": [
+    {
+     "name": "warm",
+     "items": [
+      "Rot",
+      "Orange",
+      "Gelb"
+     ]
+    },
+    {
+     "name": "kalt",
+     "items": [
+      "Blau",
+      "Türkis",
+      "Blaugrün"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-090",
+   "typ": "sortieren",
+   "titel": "Welche Bildart?",
+   "gruppen": [
+    {
+     "name": "Porträt",
+     "items": [
+      "Gesicht von Oma",
+      "Selbstbild"
+     ]
+    },
+    {
+     "name": "Landschaft",
+     "items": [
+      "Berge",
+      "Meer",
+      "Wiese"
+     ]
+    },
+    {
+     "name": "Stillleben",
+     "items": [
+      "Obstschale",
+      "Blumenvase"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-091",
+   "typ": "sortieren",
+   "titel": "Werkzeug zum Malen oder zum Schneiden und Kleben?",
+   "gruppen": [
+    {
+     "name": "Malen",
+     "items": [
+      "Pinsel",
+      "Wachsmalstift",
+      "Buntstift"
+     ]
+    },
+    {
+     "name": "Schneiden und Kleben",
+     "items": [
+      "Schere",
+      "Klebestift",
+      "Kleister"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-092",
+   "typ": "sortieren",
+   "titel": "Form mit Ecken oder ohne Ecken?",
+   "gruppen": [
+    {
+     "name": "mit Ecken",
+     "items": [
+      "Dreieck",
+      "Quadrat",
+      "Rechteck"
+     ]
+    },
+    {
+     "name": "ohne Ecken",
+     "items": [
+      "Kreis",
+      "Oval",
+      "Welle"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-093",
+   "typ": "thema",
+   "titel": "Mein Lieblingsbild",
+   "stichworte": [
+    "was zu sehen ist",
+    "Farben",
+    "Gefühle",
+    "warum ich es mag"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-094",
+   "typ": "thema",
+   "titel": "Farben im Herbst",
+   "stichworte": [
+    "Rot",
+    "Orange",
+    "Gelb",
+    "Braun",
+    "Blätter"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-095",
+   "typ": "thema",
+   "titel": "Ein Muster erfinden",
+   "stichworte": [
+    "Formen",
+    "Farben",
+    "Wiederholung",
+    "Reihen",
+    "Rand"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-096",
+   "typ": "thema",
+   "titel": "Ein Tier aus Formen",
+   "stichworte": [
+    "Kreis",
+    "Dreieck",
+    "Rechteck",
+    "Augen",
+    "Farben"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-097",
+   "typ": "thema",
+   "titel": "Kunst aus der Natur",
+   "stichworte": [
+    "Blätter",
+    "Steine",
+    "Äste",
+    "legen",
+    "fotografieren"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-098",
+   "typ": "diskussion",
+   "frage": "Ist ein Bild schöner, wenn es bunt ist?",
+   "impulse": [
+    "Farben",
+    "Gefühle",
+    "Geschmack"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-099",
+   "typ": "diskussion",
+   "frage": "Kann man Kunst falsch machen?",
+   "impulse": [
+    "Ideen",
+    "Regeln",
+    "Fantasie"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-100",
+   "typ": "diskussion",
+   "frage": "Sollen alle Kinderbilder aufgehängt werden?",
+   "impulse": [
+    "Freude",
+    "Platz",
+    "Auswahl"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-101",
+   "typ": "diskussion",
+   "frage": "Was macht ein Bild für dich besonders?",
+   "impulse": [
+    "Farben",
+    "Thema",
+    "Überraschung"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "kw-102",
+   "typ": "diskussion",
+   "frage": "Darf man ein Bild von einem anderen abmalen?",
+   "impulse": [
+    "üben",
+    "eigene Ideen",
+    "fragen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  }
+ ]
+}

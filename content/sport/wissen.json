@@ -1,0 +1,2732 @@
+{
+ "id": "sport.wissen",
+ "titel": "Sport: Wissen",
+ "fach": "sport",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "sp-001",
+   "typ": "begriff",
+   "begriff": "Aufwärmen",
+   "erklaerung": "Den Körper vor dem Sport langsam auf Bewegung vorbereiten.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-002",
+   "typ": "begriff",
+   "begriff": "Fair Play",
+   "erklaerung": "Nach den Regeln spielen und andere respektieren.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-003",
+   "typ": "begriff",
+   "begriff": "Mannschaft",
+   "erklaerung": "Gruppe, die zusammen spielt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-004",
+   "typ": "begriff",
+   "begriff": "Schiedsrichter",
+   "erklaerung": "Person, die auf die Regeln achtet.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-005",
+   "typ": "begriff",
+   "begriff": "Foul",
+   "erklaerung": "Regelwidriges Verhalten gegen andere Spielerinnen oder Spieler.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-006",
+   "typ": "begriff",
+   "begriff": "Tor",
+   "erklaerung": "Ziel, in das man beim Fußball oder Handball den Ball spielt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-007",
+   "typ": "begriff",
+   "begriff": "Muskeln",
+   "erklaerung": "Körperteile, die uns bewegen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-008",
+   "typ": "begriff",
+   "begriff": "Herz",
+   "erklaerung": "Pumpt beim Sport schneller, damit die Muskeln genug Blut bekommen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-009",
+   "typ": "begriff",
+   "begriff": "Schweiß",
+   "erklaerung": "Kühlt den Körper, wenn er warm wird.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-010",
+   "typ": "begriff",
+   "begriff": "Ausdauer",
+   "erklaerung": "Lange in Bewegung bleiben können.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-011",
+   "typ": "begriff",
+   "begriff": "Kraft",
+   "erklaerung": "Etwas Schweres heben oder schieben können.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-012",
+   "typ": "begriff",
+   "begriff": "Gleichgewicht",
+   "erklaerung": "Sicher stehen, ohne umzufallen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-013",
+   "typ": "begriff",
+   "begriff": "Beweglichkeit",
+   "erklaerung": "Den Körper gut dehnen und biegen können.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-014",
+   "typ": "begriff",
+   "begriff": "Sprint",
+   "erklaerung": "Ganz schneller, kurzer Lauf.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-015",
+   "typ": "begriff",
+   "begriff": "Staffellauf",
+   "erklaerung": "Laufen, bei dem man einen Stab an die nächste Person weitergibt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-016",
+   "typ": "begriff",
+   "begriff": "Turnhalle",
+   "erklaerung": "Raum für Sport in der Schule.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-017",
+   "typ": "begriff",
+   "begriff": "Matte",
+   "erklaerung": "Weiche Unterlage zum Turnen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-018",
+   "typ": "begriff",
+   "begriff": "Purzelbaum",
+   "erklaerung": "Rolle vorwärts über den Kopf.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-019",
+   "typ": "begriff",
+   "begriff": "Hürde",
+   "erklaerung": "Hindernis, über das man springt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-020",
+   "typ": "begriff",
+   "begriff": "Seilspringen",
+   "erklaerung": "Über ein schwingendes Seil hüpfen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-021",
+   "typ": "begriff",
+   "begriff": "Schwimmen",
+   "erklaerung": "Sich im Wasser fortbewegen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-022",
+   "typ": "begriff",
+   "begriff": "Trinkpause",
+   "erklaerung": "Kurze Pause, um Wasser zu trinken.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-023",
+   "typ": "begriff",
+   "begriff": "Sieger",
+   "erklaerung": "Wer einen Wettkampf gewinnt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-024",
+   "typ": "begriff",
+   "begriff": "Teamgeist",
+   "erklaerung": "Gemeinsam für ein Ziel kämpfen und einander helfen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-025",
+   "typ": "begriff",
+   "begriff": "Sportkleidung",
+   "erklaerung": "Bequeme Kleidung und Turnschuhe für den Sport.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-026",
+   "typ": "begriff",
+   "begriff": "Pfiff",
+   "erklaerung": "Zeichen des Schiedsrichters mit der Pfeife.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-027",
+   "typ": "begriff",
+   "begriff": "Medaille",
+   "erklaerung": "Auszeichnung für die Besten bei einem Wettkampf.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-028",
+   "typ": "quiz",
+   "frage": "Was macht man vor dem Sport, damit man sich nicht verletzt?",
+   "antwort": "aufwärmen",
+   "falsch": [
+    "sofort sprinten",
+    "lange sitzen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-029",
+   "typ": "quiz",
+   "frage": "Was ist Fair Play?",
+   "antwort": "fair spielen und andere respektieren",
+   "falsch": [
+    "immer gewinnen",
+    "schummeln"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-030",
+   "typ": "quiz",
+   "frage": "Wie viele Spielerinnen oder Spieler hat eine Fußballmannschaft auf dem Feld?",
+   "antwort": "elf",
+   "falsch": [
+    "sechs",
+    "zwanzig"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-031",
+   "typ": "quiz",
+   "frage": "Was passiert mit dem Herzen beim Sport?",
+   "antwort": "Es schlägt schneller.",
+   "falsch": [
+    "Es bleibt stehen.",
+    "Es schlägt langsamer."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-032",
+   "typ": "quiz",
+   "frage": "Was sollte man beim Sport tragen?",
+   "antwort": "Turnschuhe und bequeme Kleidung",
+   "falsch": [
+    "Hausschuhe",
+    "Schmuck"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-033",
+   "typ": "quiz",
+   "frage": "Warum nimmt man vor dem Sport Schmuck ab?",
+   "antwort": "damit sich niemand verletzt",
+   "falsch": [
+    "damit er nicht nass wird",
+    "weil er stört beim Singen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-034",
+   "typ": "quiz",
+   "frage": "Welches Getränk ist beim Sport am besten?",
+   "antwort": "Wasser",
+   "falsch": [
+    "Limonade",
+    "Kakao"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-035",
+   "typ": "quiz",
+   "frage": "Wer achtet beim Spiel auf die Regeln?",
+   "antwort": "der Schiedsrichter oder die Schiedsrichterin",
+   "falsch": [
+    "der Fan",
+    "der Hausmeister"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-036",
+   "typ": "quiz",
+   "frage": "Bei welchem Spiel darf man den Ball mit den Händen werfen?",
+   "antwort": "Handball",
+   "falsch": [
+    "Fußball",
+    "Hockey"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-037",
+   "typ": "quiz",
+   "frage": "Bei welcher Sportart braucht man einen Schläger?",
+   "antwort": "Tennis",
+   "falsch": [
+    "Schwimmen",
+    "Fußball"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-038",
+   "typ": "quiz",
+   "frage": "Welche Farben hat die olympische Flagge außer Weiß?",
+   "antwort": "Blau, Gelb, Schwarz, Grün, Rot",
+   "falsch": [
+    "nur Rot",
+    "Lila und Orange"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-039",
+   "typ": "quiz",
+   "frage": "Wie viele Ringe hat das olympische Symbol?",
+   "antwort": "fünf",
+   "falsch": [
+    "drei",
+    "sieben"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-040",
+   "typ": "quiz",
+   "frage": "Was macht man, wenn jemand beim Spiel hinfällt?",
+   "antwort": "helfen und fragen, ob alles gut ist",
+   "falsch": [
+    "weiterlaufen und lachen",
+    "den Ball wegnehmen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-041",
+   "typ": "quiz",
+   "frage": "Wofür braucht man Ausdauer?",
+   "antwort": "um lange zu laufen",
+   "falsch": [
+    "um hoch zu springen",
+    "um zu schlafen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-042",
+   "typ": "quiz",
+   "frage": "Was trainiert man beim Balancieren?",
+   "antwort": "Gleichgewicht",
+   "falsch": [
+    "Schnelligkeit",
+    "Kraft in den Armen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-043",
+   "typ": "quiz",
+   "frage": "Was gibt man beim Staffellauf weiter?",
+   "antwort": "einen Stab",
+   "falsch": [
+    "einen Ball",
+    "einen Schuh"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-044",
+   "typ": "quiz",
+   "frage": "Was zeigt ein Pfiff im Spiel an?",
+   "antwort": "Das Spiel wird unterbrochen.",
+   "falsch": [
+    "Alle müssen singen.",
+    "Das Spiel ist vorbei für immer."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-045",
+   "typ": "quiz",
+   "frage": "Was ist ein Foul?",
+   "antwort": "ein Regelverstoß gegen andere",
+   "falsch": [
+    "ein Tor",
+    "ein Pass"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-046",
+   "typ": "quiz",
+   "frage": "Warum schwitzt man beim Sport?",
+   "antwort": "damit der Körper abkühlt",
+   "falsch": [
+    "weil man friert",
+    "weil man müde ist"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-047",
+   "typ": "quiz",
+   "frage": "Was ist beim Verlieren fair?",
+   "antwort": "dem Sieger gratulieren",
+   "falsch": [
+    "schimpfen",
+    "den Ball wegwerfen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-048",
+   "typ": "quiz",
+   "frage": "Wie heißt das große Sportfest, das alle vier Jahre stattfindet?",
+   "antwort": "Olympische Spiele",
+   "falsch": [
+    "Weihnachtsmarkt",
+    "Fasching"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-049",
+   "typ": "quiz",
+   "frage": "Welche Sportart macht man im Wasser?",
+   "antwort": "Schwimmen",
+   "falsch": [
+    "Turnen",
+    "Radfahren"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-050",
+   "typ": "quiz",
+   "frage": "Was ist ein Purzelbaum?",
+   "antwort": "eine Rolle vorwärts",
+   "falsch": [
+    "ein Baum im Wald",
+    "ein Sprung ins Wasser"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-051",
+   "typ": "quiz",
+   "frage": "Was ist wichtig, bevor man ins Schwimmbecken springt?",
+   "antwort": "schauen, dass niemand darunter ist",
+   "falsch": [
+    "schnell rennen",
+    "Augen zu"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-052",
+   "typ": "quiz",
+   "frage": "Was gehört zum Teamgeist?",
+   "antwort": "sich gegenseitig helfen",
+   "falsch": [
+    "allein spielen",
+    "die anderen auslachen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-053",
+   "typ": "rf",
+   "aussage": "Vor dem Sport sollte man sich aufwärmen.",
+   "wahr": true,
+   "begruendung": "Richtig: So werden die Muskeln vorbereitet.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-054",
+   "typ": "rf",
+   "aussage": "Beim Sport sollte man Schmuck tragen.",
+   "wahr": false,
+   "begruendung": "Falsch: Schmuck kann zu Verletzungen führen und wird abgelegt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-055",
+   "typ": "rf",
+   "aussage": "Eine Fußballmannschaft hat elf Spielerinnen oder Spieler auf dem Feld.",
+   "wahr": true,
+   "begruendung": "Richtig: Darunter ist eine Torhüterin oder ein Torhüter.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-056",
+   "typ": "rf",
+   "aussage": "Beim Sport trinkt man am besten Limonade.",
+   "wahr": false,
+   "begruendung": "Falsch: Wasser ist das beste Getränk beim Sport.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-057",
+   "typ": "rf",
+   "aussage": "Beim Sport schlägt das Herz schneller.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Muskeln brauchen mehr Sauerstoff.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-058",
+   "typ": "rf",
+   "aussage": "Fair Play bedeutet, dass man immer gewinnen muss.",
+   "wahr": false,
+   "begruendung": "Falsch: Fair Play bedeutet, fair zu spielen und andere zu respektieren.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-059",
+   "typ": "rf",
+   "aussage": "Die olympischen Ringe sind fünf Ringe.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie stehen für die fünf Kontinente.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-060",
+   "typ": "rf",
+   "aussage": "Beim Fußball dürfen alle den Ball mit der Hand spielen.",
+   "wahr": false,
+   "begruendung": "Falsch: Nur die Torhüterin oder der Torhüter im eigenen Strafraum.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-061",
+   "typ": "rf",
+   "aussage": "Schwitzen kühlt den Körper.",
+   "wahr": true,
+   "begruendung": "Richtig: Der Schweiß verdunstet auf der Haut.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-062",
+   "typ": "rf",
+   "aussage": "Wer verliert, darf den Gegner beschimpfen.",
+   "wahr": false,
+   "begruendung": "Falsch: Zum Fair Play gehört, auch beim Verlieren freundlich zu bleiben.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-063",
+   "typ": "rf",
+   "aussage": "Beim Staffellauf gibt man einen Stab weiter.",
+   "wahr": true,
+   "begruendung": "Richtig: Er heißt auch Staffelstab.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-064",
+   "typ": "rf",
+   "aussage": "Die Olympischen Spiele finden jedes Jahr statt.",
+   "wahr": false,
+   "begruendung": "Falsch: Sommer- und Winterspiele finden jeweils alle vier Jahre statt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-065",
+   "typ": "rf",
+   "aussage": "Balancieren trainiert das Gleichgewicht.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel auf einer Langbank.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-066",
+   "typ": "rf",
+   "aussage": "Beim Basketball wirft man den Ball in ein Tor auf dem Boden.",
+   "wahr": false,
+   "begruendung": "Falsch: Beim Basketball wirft man den Ball in einen Korb.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-067",
+   "typ": "rf",
+   "aussage": "Bewegung ist gut für die Gesundheit.",
+   "wahr": true,
+   "begruendung": "Richtig: Kinder sollten sich jeden Tag bewegen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-068",
+   "typ": "rf",
+   "aussage": "Turnschuhe braucht man beim Sport nicht.",
+   "wahr": false,
+   "begruendung": "Falsch: Gute Turnschuhe schützen die Füße und geben Halt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-069",
+   "typ": "rf",
+   "aussage": "Beim Handball spielt man den Ball mit der Hand.",
+   "wahr": true,
+   "begruendung": "Richtig: Der Name verrät es schon.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-070",
+   "typ": "rf",
+   "aussage": "Muskeln werden durch Sport schwächer.",
+   "wahr": false,
+   "begruendung": "Falsch: Durch Training werden Muskeln stärker.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-071",
+   "typ": "rf",
+   "aussage": "Der Schiedsrichter oder die Schiedsrichterin achtet auf die Regeln.",
+   "wahr": true,
+   "begruendung": "Richtig: Er oder sie pfeift bei Fouls.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-072",
+   "typ": "rf",
+   "aussage": "Nach dem Sport sollte man sofort ganz viel Süßes essen.",
+   "wahr": false,
+   "begruendung": "Falsch: Besser sind Wasser und gesunde Nahrung.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-073",
+   "typ": "rf",
+   "aussage": "Ins Schwimmbecken springt man nur, wenn niemand darunter ist.",
+   "wahr": true,
+   "begruendung": "Richtig: Sonst kann man andere verletzen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-074",
+   "typ": "rf",
+   "aussage": "Ein Foul ist ein besonders schönes Tor.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Foul ist ein Regelverstoß.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-075",
+   "typ": "rf",
+   "aussage": "Beim Tennis braucht man einen Schläger.",
+   "wahr": true,
+   "begruendung": "Richtig: Damit schlägt man den Ball über das Netz.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-076",
+   "typ": "rf",
+   "aussage": "Ausdauer braucht man nur beim Schlafen.",
+   "wahr": false,
+   "begruendung": "Falsch: Ausdauer braucht man, um lange in Bewegung zu bleiben.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-077",
+   "typ": "rf",
+   "aussage": "Teamgeist heißt, einander zu helfen.",
+   "wahr": true,
+   "begruendung": "Richtig: Gemeinsam ist man stärker.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-078",
+   "typ": "luecke",
+   "titel": "Vor dem Sport",
+   "text": "Vor dem Sport ziehen wir [Turnschuhe] an. Schmuck legen wir [ab]. Dann [wärmen] wir uns auf. So beugen wir [Verletzungen] vor.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-079",
+   "typ": "luecke",
+   "titel": "Fair Play",
+   "text": "Beim Spiel halten wir uns an die [Regeln]. Wir behandeln andere mit [Respekt]. Wenn jemand hinfällt, [helfen] wir. Nach dem Spiel [gratulieren] wir den Siegern.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-080",
+   "typ": "luecke",
+   "titel": "Mein Körper beim Sport",
+   "text": "Beim Sport schlägt das [Herz] schneller. Wir atmen [schneller]. Uns wird warm und wir [schwitzen]. Wir trinken am besten [Wasser].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-081",
+   "typ": "luecke",
+   "titel": "Ballspiele",
+   "text": "Beim [Fußball] spielt man den Ball mit dem Fuß. Beim [Handball] wirft man den Ball mit der Hand. Beim [Basketball] wirft man den Ball in einen Korb. Beim [Volleyball] spielt man den Ball über ein Netz.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-082",
+   "typ": "luecke",
+   "titel": "Die Olympischen Spiele",
+   "text": "Die Olympischen Spiele finden alle [vier] Jahre statt. Ihr Zeichen sind [fünf] Ringe. Die Besten bekommen eine [Medaille]. Es gibt Sommer- und [Winterspiele].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-083",
+   "typ": "ordnen",
+   "titel": "Eine Sportstunde",
+   "schritte": [
+    "Umziehen",
+    "Aufwärmen",
+    "Übungen oder Spiel",
+    "Abkühlen und Dehnen",
+    "Aufräumen und umziehen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-084",
+   "typ": "ordnen",
+   "titel": "Medaillen (vom ersten Platz an)",
+   "schritte": [
+    "Gold",
+    "Silber",
+    "Bronze"
+   ],
+   "auftrag": "Ordne die Medaillen vom ersten zum dritten Platz.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-085",
+   "typ": "ordnen",
+   "titel": "Ein Staffellauf",
+   "schritte": [
+    "Alle stellen sich an ihren Platz",
+    "Die erste Läuferin oder der erste Läufer startet mit dem Stab",
+    "Der Stab wird übergeben",
+    "Die nächste Person läuft",
+    "Die letzte Person läuft ins Ziel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-086",
+   "typ": "ordnen",
+   "titel": "Richtig aufwärmen",
+   "schritte": [
+    "Locker gehen",
+    "Leicht traben",
+    "Arme kreisen",
+    "Hampelmann",
+    "Kurzer Sprint"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-087",
+   "typ": "ordnen",
+   "titel": "Nach dem Sport",
+   "schritte": [
+    "Langsam auslaufen",
+    "Wasser trinken",
+    "Sachen wegräumen",
+    "Umziehen",
+    "Hände waschen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-088",
+   "typ": "sortieren",
+   "titel": "Mit Ball oder ohne Ball?",
+   "gruppen": [
+    {
+     "name": "mit Ball",
+     "items": [
+      "Fußball",
+      "Basketball",
+      "Volleyball"
+     ]
+    },
+    {
+     "name": "ohne Ball",
+     "items": [
+      "Schwimmen",
+      "Turnen",
+      "Seilspringen"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-089",
+   "typ": "sortieren",
+   "titel": "Sommer- oder Wintersport?",
+   "gruppen": [
+    {
+     "name": "Sommer",
+     "items": [
+      "Schwimmen",
+      "Radfahren",
+      "Leichtathletik"
+     ]
+    },
+    {
+     "name": "Winter",
+     "items": [
+      "Skifahren",
+      "Schlittschuhlaufen",
+      "Rodeln"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-090",
+   "typ": "sortieren",
+   "titel": "Fair oder unfair?",
+   "gruppen": [
+    {
+     "name": "fair",
+     "items": [
+      "gratulieren",
+      "helfen",
+      "Regeln beachten"
+     ]
+    },
+    {
+     "name": "unfair",
+     "items": [
+      "schubsen",
+      "schummeln",
+      "auslachen"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-091",
+   "typ": "sortieren",
+   "titel": "Was trainiere ich?",
+   "gruppen": [
+    {
+     "name": "Ausdauer",
+     "items": [
+      "lange laufen",
+      "Radfahren"
+     ]
+    },
+    {
+     "name": "Kraft",
+     "items": [
+      "Liegestütze",
+      "Klettern"
+     ]
+    },
+    {
+     "name": "Gleichgewicht",
+     "items": [
+      "Balancieren",
+      "auf einem Bein stehen"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-092",
+   "typ": "sortieren",
+   "titel": "Mannschaft oder allein?",
+   "gruppen": [
+    {
+     "name": "Mannschaftssport",
+     "items": [
+      "Fußball",
+      "Handball",
+      "Staffellauf"
+     ]
+    },
+    {
+     "name": "Einzelsport",
+     "items": [
+      "Turnen",
+      "Tennis-Einzel",
+      "Weitsprung"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-093",
+   "typ": "thema",
+   "titel": "Mein Lieblingssport",
+   "stichworte": [
+    "Name",
+    "Regeln",
+    "Ausrüstung",
+    "Ort",
+    "warum ich ihn mag"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-094",
+   "typ": "thema",
+   "titel": "Fair Play",
+   "stichworte": [
+    "Regeln",
+    "Respekt",
+    "helfen",
+    "gratulieren",
+    "nicht schummeln"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-095",
+   "typ": "thema",
+   "titel": "Gesund und fit",
+   "stichworte": [
+    "Bewegung",
+    "Wasser",
+    "Schlaf",
+    "Obst",
+    "Spielen draußen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-096",
+   "typ": "thema",
+   "titel": "Ein neues Spiel erfinden",
+   "stichworte": [
+    "Name",
+    "Spielfeld",
+    "Material",
+    "Regeln",
+    "Ziel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-097",
+   "typ": "thema",
+   "titel": "Die Olympischen Spiele",
+   "stichworte": [
+    "Ringe",
+    "Medaillen",
+    "Sportarten",
+    "Fackel",
+    "Länder"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-098",
+   "typ": "diskussion",
+   "frage": "Ist gewinnen das Wichtigste beim Sport?",
+   "impulse": [
+    "Spaß",
+    "Fair Play",
+    "Freunde"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-099",
+   "typ": "diskussion",
+   "frage": "Sollten Jungen und Mädchen zusammen Fußball spielen?",
+   "impulse": [
+    "alle können mitmachen",
+    "Teamgeist",
+    "Regeln"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-100",
+   "typ": "diskussion",
+   "frage": "Was macht ein gutes Team aus?",
+   "impulse": [
+    "helfen",
+    "reden",
+    "jeder ist wichtig"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-101",
+   "typ": "diskussion",
+   "frage": "Was tun, wenn jemand immer schummelt?",
+   "impulse": [
+    "Regeln",
+    "ansprechen",
+    "Schiedsrichter"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-102",
+   "typ": "diskussion",
+   "frage": "Brauchen wir jeden Tag Bewegung?",
+   "impulse": [
+    "Gesundheit",
+    "Spaß",
+    "Konzentration"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sp-103",
+   "typ": "begriff",
+   "begriff": "Aufwärmen",
+   "erklaerung": "Vorbereitung des Körpers auf Belastung: Puls, Muskeln und Gelenke werden aktiviert.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-104",
+   "typ": "begriff",
+   "begriff": "Ausdauer",
+   "erklaerung": "Fähigkeit, eine Belastung lange durchzuhalten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-105",
+   "typ": "begriff",
+   "begriff": "Schnelligkeit",
+   "erklaerung": "Fähigkeit, Bewegungen möglichst schnell auszuführen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-106",
+   "typ": "begriff",
+   "begriff": "Koordination",
+   "erklaerung": "Zusammenspiel von Nerven und Muskeln für geschickte Bewegungen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-107",
+   "typ": "begriff",
+   "begriff": "Beweglichkeit",
+   "erklaerung": "Fähigkeit, Gelenke in großem Umfang zu bewegen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-108",
+   "typ": "begriff",
+   "begriff": "Puls",
+   "erklaerung": "Zahl der Herzschläge pro Minute.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-109",
+   "typ": "begriff",
+   "begriff": "Ruhepuls",
+   "erklaerung": "Herzschläge pro Minute in völliger Ruhe.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-110",
+   "typ": "begriff",
+   "begriff": "Muskelkater",
+   "erklaerung": "Schmerzen in den Muskeln einige Zeit nach ungewohnter Belastung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-111",
+   "typ": "begriff",
+   "begriff": "Dehnen",
+   "erklaerung": "Muskeln vorsichtig verlängern, um beweglich zu bleiben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-112",
+   "typ": "begriff",
+   "begriff": "Doping",
+   "erklaerung": "Verbotene Mittel oder Methoden zur Leistungssteigerung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-113",
+   "typ": "begriff",
+   "begriff": "Fair Play",
+   "erklaerung": "Regeln einhalten und Gegnerinnen und Gegner respektieren.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-114",
+   "typ": "begriff",
+   "begriff": "Abseits",
+   "erklaerung": "Fußballregel gegen das Warten vor dem gegnerischen Tor.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-115",
+   "typ": "begriff",
+   "begriff": "Freiwurf",
+   "erklaerung": "Wurf nach einem Foul, etwa beim Basketball oder Handball.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-116",
+   "typ": "begriff",
+   "begriff": "Strafraum",
+   "erklaerung": "Bereich vor dem Tor beim Fußball.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-117",
+   "typ": "begriff",
+   "begriff": "Satz",
+   "erklaerung": "Spielabschnitt zum Beispiel im Volleyball oder Tennis.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-118",
+   "typ": "begriff",
+   "begriff": "Aufschlag",
+   "erklaerung": "Spieleröffnung beim Volleyball, Tennis oder Badminton.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-119",
+   "typ": "begriff",
+   "begriff": "Doppelpass",
+   "erklaerung": "Zwei Spieler passen sich den Ball schnell zweimal zu.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-120",
+   "typ": "begriff",
+   "begriff": "Leichtathletik",
+   "erklaerung": "Laufen, Springen und Werfen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-121",
+   "typ": "begriff",
+   "begriff": "Disziplin",
+   "erklaerung": "Einzelne Wettkampfart, zum Beispiel Weitsprung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-122",
+   "typ": "begriff",
+   "begriff": "Paralympics",
+   "erklaerung": "Olympische Spiele für Sportlerinnen und Sportler mit Behinderung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-123",
+   "typ": "begriff",
+   "begriff": "Superkompensation",
+   "erklaerung": "Nach Training und Erholung steigt die Leistungsfähigkeit.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-124",
+   "typ": "begriff",
+   "begriff": "Regeneration",
+   "erklaerung": "Erholung des Körpers nach der Belastung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-125",
+   "typ": "begriff",
+   "begriff": "Kondition",
+   "erklaerung": "Körperliche Leistungsfähigkeit aus Ausdauer, Kraft, Schnelligkeit und Beweglichkeit.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-126",
+   "typ": "begriff",
+   "begriff": "Taktik",
+   "erklaerung": "Geplantes Vorgehen, um ein Spiel zu gewinnen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-127",
+   "typ": "begriff",
+   "begriff": "Zweikampf",
+   "erklaerung": "Direktes Duell zweier Spielerinnen oder Spieler um den Ball.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-128",
+   "typ": "begriff",
+   "begriff": "Erste Hilfe",
+   "erklaerung": "Sofortige Hilfe bei Verletzungen bis zum Eintreffen von Fachleuten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-129",
+   "typ": "begriff",
+   "begriff": "PECH-Regel",
+   "erklaerung": "Pause, Eis, Compression, Hochlagern – Erste Hilfe bei Sportverletzungen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-130",
+   "typ": "quiz",
+   "frage": "Wie viele Spielerinnen oder Spieler stehen beim Volleyball pro Team auf dem Feld?",
+   "antwort": "sechs",
+   "falsch": [
+    "fünf",
+    "elf"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-131",
+   "typ": "quiz",
+   "frage": "Wie viele Spielerinnen oder Spieler stehen beim Basketball pro Team auf dem Feld?",
+   "antwort": "fünf",
+   "falsch": [
+    "sechs",
+    "sieben"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-132",
+   "typ": "quiz",
+   "frage": "Wie viele Feldspielerinnen oder -spieler plus Torwart hat eine Handballmannschaft auf dem Feld?",
+   "antwort": "sechs plus Torwart",
+   "falsch": [
+    "zehn plus Torwart",
+    "vier plus Torwart"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-133",
+   "typ": "quiz",
+   "frage": "Wie lange dauert ein Fußballspiel ohne Verlängerung?",
+   "antwort": "2 × 45 Minuten",
+   "falsch": [
+    "2 × 30 Minuten",
+    "4 × 20 Minuten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-134",
+   "typ": "quiz",
+   "frage": "Wie viele Punkte gibt ein Treffer im Basketball von außerhalb der Dreipunktelinie?",
+   "antwort": "drei",
+   "falsch": [
+    "zwei",
+    "einer"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-135",
+   "typ": "quiz",
+   "frage": "Was bedeutet die PECH-Regel?",
+   "antwort": "Pause, Eis, Compression, Hochlagern",
+   "falsch": [
+    "Pfeifen, Erklären, Coachen, Helfen",
+    "Pumpen, Essen, Chillen, Hüpfen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-136",
+   "typ": "quiz",
+   "frage": "Was ist ein normaler Ruhepuls bei Jugendlichen ungefähr?",
+   "antwort": "60–90 Schläge pro Minute",
+   "falsch": [
+    "10–20 Schläge pro Minute",
+    "200 Schläge pro Minute"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-137",
+   "typ": "quiz",
+   "frage": "Wo kann man den Puls gut fühlen?",
+   "antwort": "am Handgelenk oder am Hals",
+   "falsch": [
+    "am Knie",
+    "am Ellbogen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-138",
+   "typ": "quiz",
+   "frage": "Was ist Doping?",
+   "antwort": "verbotene Leistungssteigerung",
+   "falsch": [
+    "gesundes Frühstück",
+    "eine Sportart"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-139",
+   "typ": "quiz",
+   "frage": "Was gehört zur Leichtathletik?",
+   "antwort": "Weitsprung",
+   "falsch": [
+    "Schwimmen",
+    "Fußball"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-140",
+   "typ": "quiz",
+   "frage": "Wie lang ist die Marathonstrecke?",
+   "antwort": "etwa 42 km",
+   "falsch": [
+    "etwa 10 km",
+    "etwa 100 km"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-141",
+   "typ": "quiz",
+   "frage": "Wo fanden die Olympischen Spiele der Antike statt?",
+   "antwort": "in Olympia (Griechenland)",
+   "falsch": [
+    "in Rom",
+    "in Paris"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-142",
+   "typ": "quiz",
+   "frage": "Wie heißt der Wettkampf für Sportlerinnen und Sportler mit Behinderung?",
+   "antwort": "Paralympics",
+   "falsch": [
+    "Weltjugendspiele",
+    "Tour de France"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-143",
+   "typ": "quiz",
+   "frage": "Wann wird beim Volleyball ein Satz normalerweise gewonnen?",
+   "antwort": "mit 25 Punkten und 2 Punkten Vorsprung",
+   "falsch": [
+    "mit 10 Punkten",
+    "mit 100 Punkten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-144",
+   "typ": "quiz",
+   "frage": "Was ist im Fußball beim Einwurf wichtig?",
+   "antwort": "mit beiden Händen über den Kopf werfen",
+   "falsch": [
+    "mit einer Hand werfen",
+    "mit dem Fuß schießen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-145",
+   "typ": "quiz",
+   "frage": "Was ist Regeneration?",
+   "antwort": "Erholung nach der Belastung",
+   "falsch": [
+    "ein Foul",
+    "eine Taktik"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-146",
+   "typ": "quiz",
+   "frage": "Welche Fähigkeit trainiert man vor allem beim langen, ruhigen Laufen?",
+   "antwort": "Ausdauer",
+   "falsch": [
+    "Schnelligkeit",
+    "Beweglichkeit"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-147",
+   "typ": "quiz",
+   "frage": "Welche Fähigkeit trainiert man beim Jonglieren?",
+   "antwort": "Koordination",
+   "falsch": [
+    "Kraft",
+    "Ausdauer"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-148",
+   "typ": "quiz",
+   "frage": "Was macht man bei einem Verdacht auf eine Verstauchung zuerst?",
+   "antwort": "Belastung stoppen und kühlen",
+   "falsch": [
+    "weiterlaufen",
+    "massieren und wärmen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-149",
+   "typ": "quiz",
+   "frage": "Was ist ein Doppelpass?",
+   "antwort": "zwei schnelle Pässe zwischen zwei Spielern",
+   "falsch": [
+    "zwei Tore hintereinander",
+    "ein doppelter Aufschlag"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-150",
+   "typ": "quiz",
+   "frage": "Wann ist man im Fußball im Abseits (vereinfacht)?",
+   "antwort": "wenn man beim Abspiel näher am gegnerischen Tor ist als der vorletzte Gegner",
+   "falsch": [
+    "wenn man den Ball mit der Hand spielt",
+    "wenn man zu spät kommt"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-151",
+   "typ": "quiz",
+   "frage": "Wie viele Disziplinen hat ein Zehnkampf?",
+   "antwort": "zehn",
+   "falsch": [
+    "sieben",
+    "fünf"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-152",
+   "typ": "quiz",
+   "frage": "Wie heißt die Spieleröffnung beim Tennis?",
+   "antwort": "Aufschlag",
+   "falsch": [
+    "Anstoß",
+    "Einwurf"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-153",
+   "typ": "quiz",
+   "frage": "Was bewirkt regelmäßiges Ausdauertraining beim Herzen?",
+   "antwort": "Es wird leistungsfähiger.",
+   "falsch": [
+    "Es wird kleiner und schwächer.",
+    "Gar nichts."
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-154",
+   "typ": "quiz",
+   "frage": "Was ist eine gute Taktik bei Überzahl?",
+   "antwort": "den freien Mitspieler suchen",
+   "falsch": [
+    "allein dribbeln",
+    "den Ball wegschießen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-155",
+   "typ": "rf",
+   "aussage": "Beim Volleyball stehen pro Team sechs Spielerinnen oder Spieler auf dem Feld.",
+   "wahr": true,
+   "begruendung": "Richtig: Nach jedem Aufschlagwechsel wird rotiert.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-156",
+   "typ": "rf",
+   "aussage": "Ein Fußballspiel dauert ohne Verlängerung 2 × 30 Minuten.",
+   "wahr": false,
+   "begruendung": "Falsch: Es dauert 2 × 45 Minuten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-157",
+   "typ": "rf",
+   "aussage": "Die PECH-Regel hilft bei Sportverletzungen wie Verstauchungen.",
+   "wahr": true,
+   "begruendung": "Richtig: Pause, Eis, Compression, Hochlagern.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-158",
+   "typ": "rf",
+   "aussage": "Bei einer Verstauchung sollte man sofort weiterspielen.",
+   "wahr": false,
+   "begruendung": "Falsch: Man sollte die Belastung abbrechen und kühlen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-159",
+   "typ": "rf",
+   "aussage": "Doping ist im Sport verboten.",
+   "wahr": true,
+   "begruendung": "Richtig: Es ist unfair und kann der Gesundheit schaden.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-160",
+   "typ": "rf",
+   "aussage": "Dehnen ist immer gefährlich.",
+   "wahr": false,
+   "begruendung": "Falsch: Richtig ausgeführtes Dehnen hält beweglich.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-161",
+   "typ": "rf",
+   "aussage": "Ein Marathon ist etwa 42 Kilometer lang.",
+   "wahr": true,
+   "begruendung": "Richtig: Genau 42,195 km.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-162",
+   "typ": "rf",
+   "aussage": "Die Olympischen Spiele der Antike fanden in Rom statt.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie fanden in Olympia in Griechenland statt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-163",
+   "typ": "rf",
+   "aussage": "Ausdauertraining stärkt Herz und Kreislauf.",
+   "wahr": true,
+   "begruendung": "Richtig: Der Ruhepuls kann sinken.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-164",
+   "typ": "rf",
+   "aussage": "Muskelkater entsteht sofort während des Trainings.",
+   "wahr": false,
+   "begruendung": "Falsch: Muskelkater spürt man meist erst einige Stunden bis Tage danach.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-165",
+   "typ": "rf",
+   "aussage": "Beim Basketball gibt ein Wurf von außerhalb der Dreipunktelinie drei Punkte.",
+   "wahr": true,
+   "begruendung": "Richtig: Innerhalb gibt es zwei Punkte.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-166",
+   "typ": "rf",
+   "aussage": "Beim Handball dürfen alle Spieler in den Torraum laufen.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Torraum gehört allein der Torhüterin oder dem Torhüter.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-167",
+   "typ": "rf",
+   "aussage": "Den Puls kann man am Handgelenk messen.",
+   "wahr": true,
+   "begruendung": "Richtig: Man zählt zum Beispiel 15 Sekunden und nimmt mal 4.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-168",
+   "typ": "rf",
+   "aussage": "Erholung ist für das Training unwichtig.",
+   "wahr": false,
+   "begruendung": "Falsch: Erst in der Erholung passt sich der Körper an und wird leistungsfähiger.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-169",
+   "typ": "rf",
+   "aussage": "Die Paralympics sind Spiele für Sportlerinnen und Sportler mit Behinderung.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie finden im Anschluss an die Olympischen Spiele statt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-170",
+   "typ": "rf",
+   "aussage": "Koordination hat nichts mit dem Gehirn zu tun.",
+   "wahr": false,
+   "begruendung": "Falsch: Koordination ist das Zusammenspiel von Nervensystem und Muskeln.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-171",
+   "typ": "rf",
+   "aussage": "Fair Play gilt auch für Zuschauerinnen und Zuschauer.",
+   "wahr": true,
+   "begruendung": "Richtig: Auch sie sollen respektvoll sein.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-172",
+   "typ": "rf",
+   "aussage": "Beim Einwurf im Fußball darf man mit einer Hand werfen.",
+   "wahr": false,
+   "begruendung": "Falsch: Man muss mit beiden Händen über den Kopf werfen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-173",
+   "typ": "rf",
+   "aussage": "Weitsprung gehört zur Leichtathletik.",
+   "wahr": true,
+   "begruendung": "Richtig: Ebenso Laufen und Werfen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-174",
+   "typ": "rf",
+   "aussage": "Wer viel trinkt, kann beim Sport nicht mehr laufen.",
+   "wahr": false,
+   "begruendung": "Falsch: Ausreichend trinken ist beim Sport wichtig.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-175",
+   "typ": "rf",
+   "aussage": "Zum Aufwärmen gehört, den Puls langsam zu steigern.",
+   "wahr": true,
+   "begruendung": "Richtig: So wird der Kreislauf vorbereitet.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-176",
+   "typ": "rf",
+   "aussage": "Beim Volleyball darf man den Ball fangen und werfen.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Ball wird nur gespielt (gepritscht, gebaggert), nicht gefangen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-177",
+   "typ": "rf",
+   "aussage": "Ein Zehnkampf besteht aus zehn Disziplinen.",
+   "wahr": true,
+   "begruendung": "Richtig: Verteilt auf zwei Tage.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-178",
+   "typ": "rf",
+   "aussage": "Kondition bedeutet nur Kraft.",
+   "wahr": false,
+   "begruendung": "Falsch: Kondition umfasst Ausdauer, Kraft, Schnelligkeit und Beweglichkeit.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-179",
+   "typ": "rf",
+   "aussage": "Taktik bedeutet geplantes Vorgehen im Spiel.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Raumdeckung oder Manndeckung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-180",
+   "typ": "luecke",
+   "titel": "Konditionelle Fähigkeiten",
+   "text": "Zur Kondition gehören [Ausdauer], [Kraft], [Schnelligkeit] und [Beweglichkeit]. Für geschickte Bewegungen braucht man außerdem [Koordination].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-181",
+   "typ": "luecke",
+   "titel": "Erste Hilfe beim Sport",
+   "text": "Bei einer Verstauchung gilt die [PECH]-Regel: [Pause], [Eis], Compression und [Hochlagern]. Bei schweren Verletzungen holt man sofort [Hilfe].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-182",
+   "typ": "luecke",
+   "titel": "Puls",
+   "text": "Die Zahl der Herzschläge pro Minute heißt [Puls]. Man kann ihn am [Handgelenk] oder am Hals fühlen. Bei Belastung [steigt] er. Durch Ausdauertraining kann der [Ruhepuls] sinken.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-183",
+   "typ": "luecke",
+   "titel": "Ballsport-Regeln",
+   "text": "Beim Fußball dauert ein Spiel 2 × [45] Minuten. Beim Volleyball stehen [sechs] Spielerinnen oder Spieler pro Team auf dem Feld. Beim Basketball sind es [fünf]. Ein Wurf von weit draußen gibt beim Basketball [drei] Punkte.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-184",
+   "typ": "luecke",
+   "titel": "Training",
+   "text": "Wer trainiert, belastet den Körper. In der [Erholung] passt sich der Körper an. Danach ist er [leistungsfähiger]. Verbotene Mittel zur Leistungssteigerung nennt man [Doping].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-185",
+   "typ": "luecke",
+   "titel": "Olympia",
+   "text": "Die Olympischen Spiele der Antike fanden in [Olympia] statt. Die modernen Spiele gibt es seit [1896]. Sportlerinnen und Sportler mit Behinderung treten bei den [Paralympics] an. Ein [Marathon] ist etwa 42 km lang.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-186",
+   "typ": "ordnen",
+   "titel": "Aufbau einer Trainingseinheit",
+   "schritte": [
+    "Aufwärmen",
+    "Hauptteil mit Belastung",
+    "Abwärmen (Cool-down)",
+    "Dehnen",
+    "Erholung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-187",
+   "typ": "ordnen",
+   "titel": "PECH-Regel",
+   "schritte": [
+    "Pause",
+    "Eis",
+    "Compression",
+    "Hochlagern"
+   ],
+   "auftrag": "Bringe die Schritte der PECH-Regel in die richtige Reihenfolge.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-188",
+   "typ": "ordnen",
+   "titel": "Pulsmessung",
+   "schritte": [
+    "Zwei Finger auf das Handgelenk legen",
+    "Den Puls ertasten",
+    "15 Sekunden lang die Schläge zählen",
+    "Die Zahl mit 4 multiplizieren",
+    "Ergebnis notieren"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-189",
+   "typ": "ordnen",
+   "titel": "Hochsprung (Flop) – Bewegungsablauf",
+   "schritte": [
+    "Bogenförmiger Anlauf",
+    "Absprung mit dem kurvenäußeren Bein",
+    "Rücken zur Latte drehen",
+    "Über die Latte bogen",
+    "Landung auf dem Rücken auf der Matte"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-190",
+   "typ": "ordnen",
+   "titel": "Ein Volleyball-Spielzug",
+   "schritte": [
+    "Aufschlag",
+    "Annahme (Baggern)",
+    "Zuspiel (Pritschen)",
+    "Angriff (Schmettern)"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-191",
+   "typ": "sortieren",
+   "titel": "Welche konditionelle Fähigkeit?",
+   "gruppen": [
+    {
+     "name": "Ausdauer",
+     "items": [
+      "30 Minuten joggen",
+      "Radtour"
+     ]
+    },
+    {
+     "name": "Kraft",
+     "items": [
+      "Liegestütze",
+      "Klimmzüge"
+     ]
+    },
+    {
+     "name": "Schnelligkeit",
+     "items": [
+      "Sprint",
+      "Reaktionsstart"
+     ]
+    },
+    {
+     "name": "Beweglichkeit",
+     "items": [
+      "Spagat",
+      "Dehnübungen"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-192",
+   "typ": "sortieren",
+   "titel": "Welche Sportart?",
+   "gruppen": [
+    {
+     "name": "Volleyball",
+     "items": [
+      "Baggern",
+      "Pritschen",
+      "Netz"
+     ]
+    },
+    {
+     "name": "Basketball",
+     "items": [
+      "Korb",
+      "Dribbling",
+      "Dreipunktewurf"
+     ]
+    },
+    {
+     "name": "Fußball",
+     "items": [
+      "Abseits",
+      "Elfmeter",
+      "Einwurf"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-193",
+   "typ": "sortieren",
+   "titel": "Leichtathletik: Laufen, Springen oder Werfen?",
+   "gruppen": [
+    {
+     "name": "Laufen",
+     "items": [
+      "Sprint",
+      "Hürdenlauf",
+      "Marathon"
+     ]
+    },
+    {
+     "name": "Springen",
+     "items": [
+      "Weitsprung",
+      "Hochsprung",
+      "Dreisprung"
+     ]
+    },
+    {
+     "name": "Werfen",
+     "items": [
+      "Kugelstoßen",
+      "Speerwurf",
+      "Diskuswurf"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-194",
+   "typ": "sortieren",
+   "titel": "Fair oder unfair?",
+   "gruppen": [
+    {
+     "name": "fair",
+     "items": [
+      "Hand reichen",
+      "Fehler zugeben",
+      "Gegner aufhelfen"
+     ]
+    },
+    {
+     "name": "unfair",
+     "items": [
+      "Schwalbe",
+      "Doping",
+      "Beleidigung"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-195",
+   "typ": "sortieren",
+   "titel": "Mannschafts- oder Individualsportart?",
+   "gruppen": [
+    {
+     "name": "Mannschaft",
+     "items": [
+      "Handball",
+      "Hockey",
+      "Wasserball"
+     ]
+    },
+    {
+     "name": "individuell",
+     "items": [
+      "Turnen",
+      "Leichtathletik",
+      "Schwimmen"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-196",
+   "typ": "sortieren",
+   "titel": "Belastung oder Erholung?",
+   "gruppen": [
+    {
+     "name": "Belastung",
+     "items": [
+      "Intervalllauf",
+      "Krafttraining",
+      "Wettkampf"
+     ]
+    },
+    {
+     "name": "Erholung",
+     "items": [
+      "Schlaf",
+      "lockeres Auslaufen",
+      "Ruhetag"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-197",
+   "typ": "thema",
+   "titel": "Eine Sportart vorstellen",
+   "stichworte": [
+    "Regeln",
+    "Spielfeld",
+    "Ausrüstung",
+    "Geschichte",
+    "Fähigkeiten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-198",
+   "typ": "thema",
+   "titel": "Gesund trainieren",
+   "stichworte": [
+    "Aufwärmen",
+    "Belastung",
+    "Erholung",
+    "Ernährung",
+    "Trinken"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-199",
+   "typ": "thema",
+   "titel": "Fair Play",
+   "stichworte": [
+    "Regeln",
+    "Respekt",
+    "Doping",
+    "Zuschauer",
+    "Vorbilder"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-200",
+   "typ": "thema",
+   "titel": "Die Olympischen Spiele",
+   "stichworte": [
+    "Antike",
+    "Neuzeit",
+    "Ringe",
+    "Paralympics",
+    "Disziplinen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-201",
+   "typ": "thema",
+   "titel": "Sportverletzungen",
+   "stichworte": [
+    "Ursachen",
+    "PECH-Regel",
+    "Vorbeugung",
+    "Aufwärmen",
+    "Ausrüstung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-202",
+   "typ": "thema",
+   "titel": "Ein Trainingsplan für mich",
+   "stichworte": [
+    "Ziel",
+    "Häufigkeit",
+    "Übungen",
+    "Pausen",
+    "Fortschritt"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-203",
+   "typ": "diskussion",
+   "frage": "Sollten im Sportunterricht alle nach denselben Maßstäben benotet werden?",
+   "impulse": [
+    "Fairness",
+    "Leistung",
+    "Gleichberechtigung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-204",
+   "typ": "diskussion",
+   "frage": "Ist E-Sport echter Sport?",
+   "impulse": [
+    "Bewegung",
+    "Training",
+    "Wettkampf"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-205",
+   "typ": "diskussion",
+   "frage": "Sollten Profisportlerinnen und Profisportler so viel verdienen?",
+   "impulse": [
+    "Leistung",
+    "Vorbilder",
+    "Gerechtigkeit"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-206",
+   "typ": "diskussion",
+   "frage": "Sollte es in der Schule jeden Tag Sport geben?",
+   "impulse": [
+    "Gesundheit",
+    "Konzentration",
+    "Stundenplan"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-207",
+   "typ": "diskussion",
+   "frage": "Wie sollte man mit Dopingsündern umgehen?",
+   "impulse": [
+    "Strafen",
+    "zweite Chance",
+    "Fairness"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sp-208",
+   "typ": "diskussion",
+   "frage": "Sollten Sportarten mit hohem Verletzungsrisiko in der Schule erlaubt sein?",
+   "impulse": [
+    "Sicherheit",
+    "Abwechslung",
+    "Verantwortung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  }
+ ]
+}
