@@ -1,0 +1,353 @@
+{
+ "id": "gemeinsam.namen",
+ "titel": "Vornamen für Aufgaben",
+ "fach": "allgemein",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung, bewusst vielfältig",
+ "items": [
+  {
+   "id": "n-001",
+   "name": "Lena"
+  },
+  {
+   "id": "n-002",
+   "name": "Jonas"
+  },
+  {
+   "id": "n-003",
+   "name": "Mia"
+  },
+  {
+   "id": "n-004",
+   "name": "Elias"
+  },
+  {
+   "id": "n-005",
+   "name": "Emma"
+  },
+  {
+   "id": "n-006",
+   "name": "Noah"
+  },
+  {
+   "id": "n-007",
+   "name": "Hannah"
+  },
+  {
+   "id": "n-008",
+   "name": "Paul"
+  },
+  {
+   "id": "n-009",
+   "name": "Lea"
+  },
+  {
+   "id": "n-010",
+   "name": "Ben"
+  },
+  {
+   "id": "n-011",
+   "name": "Sophie"
+  },
+  {
+   "id": "n-012",
+   "name": "Luca"
+  },
+  {
+   "id": "n-013",
+   "name": "Marie"
+  },
+  {
+   "id": "n-014",
+   "name": "Finn"
+  },
+  {
+   "id": "n-015",
+   "name": "Clara"
+  },
+  {
+   "id": "n-016",
+   "name": "Felix"
+  },
+  {
+   "id": "n-017",
+   "name": "Ida"
+  },
+  {
+   "id": "n-018",
+   "name": "Anton"
+  },
+  {
+   "id": "n-019",
+   "name": "Lina"
+  },
+  {
+   "id": "n-020",
+   "name": "Emil"
+  },
+  {
+   "id": "n-021",
+   "name": "Ayşe"
+  },
+  {
+   "id": "n-022",
+   "name": "Mehmet"
+  },
+  {
+   "id": "n-023",
+   "name": "Elif"
+  },
+  {
+   "id": "n-024",
+   "name": "Emre"
+  },
+  {
+   "id": "n-025",
+   "name": "Zeynep"
+  },
+  {
+   "id": "n-026",
+   "name": "Yusuf"
+  },
+  {
+   "id": "n-027",
+   "name": "Defne"
+  },
+  {
+   "id": "n-028",
+   "name": "Can"
+  },
+  {
+   "id": "n-029",
+   "name": "Amira"
+  },
+  {
+   "id": "n-030",
+   "name": "Omar"
+  },
+  {
+   "id": "n-031",
+   "name": "Layla"
+  },
+  {
+   "id": "n-032",
+   "name": "Karim"
+  },
+  {
+   "id": "n-033",
+   "name": "Yasmin"
+  },
+  {
+   "id": "n-034",
+   "name": "Samir"
+  },
+  {
+   "id": "n-035",
+   "name": "Noor"
+  },
+  {
+   "id": "n-036",
+   "name": "Malik"
+  },
+  {
+   "id": "n-037",
+   "name": "Zofia"
+  },
+  {
+   "id": "n-038",
+   "name": "Jakub"
+  },
+  {
+   "id": "n-039",
+   "name": "Natalia"
+  },
+  {
+   "id": "n-040",
+   "name": "Kacper"
+  },
+  {
+   "id": "n-041",
+   "name": "Anastasia"
+  },
+  {
+   "id": "n-042",
+   "name": "Dmitri"
+  },
+  {
+   "id": "n-043",
+   "name": "Darya"
+  },
+  {
+   "id": "n-044",
+   "name": "Nikita"
+  },
+  {
+   "id": "n-045",
+   "name": "Giulia"
+  },
+  {
+   "id": "n-046",
+   "name": "Matteo"
+  },
+  {
+   "id": "n-047",
+   "name": "Chiara"
+  },
+  {
+   "id": "n-048",
+   "name": "Eleni"
+  },
+  {
+   "id": "n-049",
+   "name": "Nikos"
+  },
+  {
+   "id": "n-050",
+   "name": "Ivana"
+  },
+  {
+   "id": "n-051",
+   "name": "Luka"
+  },
+  {
+   "id": "n-052",
+   "name": "Mila"
+  },
+  {
+   "id": "n-053",
+   "name": "Petar"
+  },
+  {
+   "id": "n-054",
+   "name": "Rojin"
+  },
+  {
+   "id": "n-055",
+   "name": "Baran"
+  },
+  {
+   "id": "n-056",
+   "name": "Linh"
+  },
+  {
+   "id": "n-057",
+   "name": "Minh"
+  },
+  {
+   "id": "n-058",
+   "name": "Ama"
+  },
+  {
+   "id": "n-059",
+   "name": "Kofi"
+  },
+  {
+   "id": "n-060",
+   "name": "Adwoa"
+  },
+  {
+   "id": "n-061",
+   "name": "Kwame"
+  },
+  {
+   "id": "n-062",
+   "name": "Aaliyah"
+  },
+  {
+   "id": "n-063",
+   "name": "Jamal"
+  },
+  {
+   "id": "n-064",
+   "name": "Sara"
+  },
+  {
+   "id": "n-065",
+   "name": "David"
+  },
+  {
+   "id": "n-066",
+   "name": "Ella"
+  },
+  {
+   "id": "n-067",
+   "name": "Tom"
+  },
+  {
+   "id": "n-068",
+   "name": "Nele"
+  },
+  {
+   "id": "n-069",
+   "name": "Jan"
+  },
+  {
+   "id": "n-070",
+   "name": "Maya"
+  },
+  {
+   "id": "n-071",
+   "name": "Ali"
+  },
+  {
+   "id": "n-072",
+   "name": "Fatma"
+  },
+  {
+   "id": "n-073",
+   "name": "Leon"
+  },
+  {
+   "id": "n-074",
+   "name": "Selin"
+  },
+  {
+   "id": "n-075",
+   "name": "Moritz"
+  },
+  {
+   "id": "n-076",
+   "name": "Aylin"
+  },
+  {
+   "id": "n-077",
+   "name": "Milan"
+  },
+  {
+   "id": "n-078",
+   "name": "Ronja"
+  },
+  {
+   "id": "n-079",
+   "name": "Tim"
+  },
+  {
+   "id": "n-080",
+   "name": "Jule"
+  },
+  {
+   "id": "n-081",
+   "name": "Erik"
+  },
+  {
+   "id": "n-082",
+   "name": "Esra"
+  },
+  {
+   "id": "n-083",
+   "name": "Theo"
+  },
+  {
+   "id": "n-084",
+   "name": "Kira"
+  },
+  {
+   "id": "n-085",
+   "name": "Deniz"
+  }
+ ]
+}

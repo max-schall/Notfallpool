@@ -1,0 +1,2101 @@
+{
+ "id": "deutsch.woerter",
+ "titel": "Grundwortschatz mit Wortart, Artikel, Mehrzahl und Silben",
+ "fach": "deutsch",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "stufe = ab dieser Klassenstufe. silben = Sprechsilben mit Bindestrich.",
+ "items": [
+  {
+   "id": "w-0001",
+   "wort": "Hund",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Hund",
+   "stufe": 1,
+   "plural": "Hunde"
+  },
+  {
+   "id": "w-0002",
+   "wort": "Katze",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Kat-ze",
+   "stufe": 1,
+   "plural": "Katzen"
+  },
+  {
+   "id": "w-0003",
+   "wort": "Haus",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Haus",
+   "stufe": 1,
+   "plural": "Häuser"
+  },
+  {
+   "id": "w-0004",
+   "wort": "Ball",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Ball",
+   "stufe": 1,
+   "plural": "Bälle"
+  },
+  {
+   "id": "w-0005",
+   "wort": "Maus",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Maus",
+   "stufe": 1,
+   "plural": "Mäuse"
+  },
+  {
+   "id": "w-0006",
+   "wort": "Auto",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Au-to",
+   "stufe": 1,
+   "plural": "Autos"
+  },
+  {
+   "id": "w-0007",
+   "wort": "Sonne",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Son-ne",
+   "stufe": 1,
+   "plural": "Sonnen"
+  },
+  {
+   "id": "w-0008",
+   "wort": "Mond",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Mond",
+   "stufe": 1,
+   "plural": "Monde"
+  },
+  {
+   "id": "w-0009",
+   "wort": "Blume",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Blu-me",
+   "stufe": 1,
+   "plural": "Blumen"
+  },
+  {
+   "id": "w-0010",
+   "wort": "Baum",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Baum",
+   "stufe": 1,
+   "plural": "Bäume"
+  },
+  {
+   "id": "w-0011",
+   "wort": "Buch",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Buch",
+   "stufe": 1,
+   "plural": "Bücher"
+  },
+  {
+   "id": "w-0012",
+   "wort": "Tafel",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ta-fel",
+   "stufe": 1,
+   "plural": "Tafeln"
+  },
+  {
+   "id": "w-0013",
+   "wort": "Tisch",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Tisch",
+   "stufe": 1,
+   "plural": "Tische"
+  },
+  {
+   "id": "w-0014",
+   "wort": "Hose",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ho-se",
+   "stufe": 1,
+   "plural": "Hosen"
+  },
+  {
+   "id": "w-0015",
+   "wort": "Rad",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Rad",
+   "stufe": 1,
+   "plural": "Räder"
+  },
+  {
+   "id": "w-0016",
+   "wort": "Nase",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Na-se",
+   "stufe": 1,
+   "plural": "Nasen"
+  },
+  {
+   "id": "w-0017",
+   "wort": "Fisch",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Fisch",
+   "stufe": 1,
+   "plural": "Fische"
+  },
+  {
+   "id": "w-0018",
+   "wort": "Ente",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "En-te",
+   "stufe": 1,
+   "plural": "Enten"
+  },
+  {
+   "id": "w-0019",
+   "wort": "Ei",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ei",
+   "stufe": 1,
+   "plural": "Eier"
+  },
+  {
+   "id": "w-0020",
+   "wort": "Igel",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "I-gel",
+   "stufe": 1,
+   "plural": "Igel"
+  },
+  {
+   "id": "w-0021",
+   "wort": "Oma",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "O-ma",
+   "stufe": 1,
+   "plural": "Omas"
+  },
+  {
+   "id": "w-0022",
+   "wort": "Opa",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "O-pa",
+   "stufe": 1,
+   "plural": "Opas"
+  },
+  {
+   "id": "w-0023",
+   "wort": "Lampe",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Lam-pe",
+   "stufe": 1,
+   "plural": "Lampen"
+  },
+  {
+   "id": "w-0024",
+   "wort": "Sofa",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "So-fa",
+   "stufe": 1,
+   "plural": "Sofas"
+  },
+  {
+   "id": "w-0025",
+   "wort": "Banane",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ba-na-ne",
+   "stufe": 1,
+   "plural": "Bananen"
+  },
+  {
+   "id": "w-0026",
+   "wort": "Tomate",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "To-ma-te",
+   "stufe": 1,
+   "plural": "Tomaten"
+  },
+  {
+   "id": "w-0027",
+   "wort": "Apfel",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Ap-fel",
+   "stufe": 1,
+   "plural": "Äpfel"
+  },
+  {
+   "id": "w-0028",
+   "wort": "Rose",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ro-se",
+   "stufe": 1,
+   "plural": "Rosen"
+  },
+  {
+   "id": "w-0029",
+   "wort": "Schaf",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Schaf",
+   "stufe": 1,
+   "plural": "Schafe"
+  },
+  {
+   "id": "w-0030",
+   "wort": "Kuh",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Kuh",
+   "stufe": 1,
+   "plural": "Kühe"
+  },
+  {
+   "id": "w-0031",
+   "wort": "Hase",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Ha-se",
+   "stufe": 1,
+   "plural": "Hasen"
+  },
+  {
+   "id": "w-0032",
+   "wort": "Schule",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Schu-le",
+   "stufe": 1,
+   "plural": "Schulen"
+  },
+  {
+   "id": "w-0033",
+   "wort": "Stift",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Stift",
+   "stufe": 1,
+   "plural": "Stifte"
+  },
+  {
+   "id": "w-0034",
+   "wort": "Bett",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Bett",
+   "stufe": 1,
+   "plural": "Betten"
+  },
+  {
+   "id": "w-0035",
+   "wort": "Tür",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Tür",
+   "stufe": 1,
+   "plural": "Türen"
+  },
+  {
+   "id": "w-0036",
+   "wort": "Fenster",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Fens-ter",
+   "stufe": 2,
+   "plural": "Fenster"
+  },
+  {
+   "id": "w-0037",
+   "wort": "Garten",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Gar-ten",
+   "stufe": 2,
+   "plural": "Gärten"
+  },
+  {
+   "id": "w-0038",
+   "wort": "Schokolade",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Scho-ko-la-de",
+   "stufe": 2,
+   "plural": "Schokoladen"
+  },
+  {
+   "id": "w-0039",
+   "wort": "Elefant",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "E-le-fant",
+   "stufe": 2,
+   "plural": "Elefanten"
+  },
+  {
+   "id": "w-0040",
+   "wort": "Giraffe",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Gi-raf-fe",
+   "stufe": 2,
+   "plural": "Giraffen"
+  },
+  {
+   "id": "w-0041",
+   "wort": "Krokodil",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Kro-ko-dil",
+   "stufe": 2,
+   "plural": "Krokodile"
+  },
+  {
+   "id": "w-0042",
+   "wort": "Teller",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Tel-ler",
+   "stufe": 2,
+   "plural": "Teller"
+  },
+  {
+   "id": "w-0043",
+   "wort": "Gabel",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ga-bel",
+   "stufe": 2,
+   "plural": "Gabeln"
+  },
+  {
+   "id": "w-0044",
+   "wort": "Löffel",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Löf-fel",
+   "stufe": 2,
+   "plural": "Löffel"
+  },
+  {
+   "id": "w-0045",
+   "wort": "Messer",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Mes-ser",
+   "stufe": 2,
+   "plural": "Messer"
+  },
+  {
+   "id": "w-0046",
+   "wort": "Tasche",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ta-sche",
+   "stufe": 2,
+   "plural": "Taschen"
+  },
+  {
+   "id": "w-0047",
+   "wort": "Rucksack",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Ruck-sack",
+   "stufe": 2,
+   "plural": "Rucksäcke"
+  },
+  {
+   "id": "w-0048",
+   "wort": "Heft",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Heft",
+   "stufe": 2,
+   "plural": "Hefte"
+  },
+  {
+   "id": "w-0049",
+   "wort": "Brille",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Bril-le",
+   "stufe": 2,
+   "plural": "Brillen"
+  },
+  {
+   "id": "w-0050",
+   "wort": "Schuh",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Schuh",
+   "stufe": 2,
+   "plural": "Schuhe"
+  },
+  {
+   "id": "w-0051",
+   "wort": "Jacke",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ja-cke",
+   "stufe": 2,
+   "plural": "Jacken"
+  },
+  {
+   "id": "w-0052",
+   "wort": "Kleid",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Kleid",
+   "stufe": 2,
+   "plural": "Kleider"
+  },
+  {
+   "id": "w-0053",
+   "wort": "Vogel",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Vo-gel",
+   "stufe": 2,
+   "plural": "Vögel"
+  },
+  {
+   "id": "w-0054",
+   "wort": "Wolke",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Wol-ke",
+   "stufe": 2,
+   "plural": "Wolken"
+  },
+  {
+   "id": "w-0055",
+   "wort": "Gewitter",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ge-wit-ter",
+   "stufe": 2,
+   "plural": "Gewitter"
+  },
+  {
+   "id": "w-0056",
+   "wort": "Regen",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Re-gen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0057",
+   "wort": "Schnee",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Schnee",
+   "stufe": 2
+  },
+  {
+   "id": "w-0058",
+   "wort": "Straße",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Stra-ße",
+   "stufe": 2,
+   "plural": "Straßen"
+  },
+  {
+   "id": "w-0059",
+   "wort": "Fahrrad",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Fahr-rad",
+   "stufe": 2,
+   "plural": "Fahrräder"
+  },
+  {
+   "id": "w-0060",
+   "wort": "Bus",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Bus",
+   "stufe": 2,
+   "plural": "Busse"
+  },
+  {
+   "id": "w-0061",
+   "wort": "Zug",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Zug",
+   "stufe": 2,
+   "plural": "Züge"
+  },
+  {
+   "id": "w-0062",
+   "wort": "Flugzeug",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Flug-zeug",
+   "stufe": 2,
+   "plural": "Flugzeuge"
+  },
+  {
+   "id": "w-0063",
+   "wort": "Brücke",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Brü-cke",
+   "stufe": 2,
+   "plural": "Brücken"
+  },
+  {
+   "id": "w-0064",
+   "wort": "Berg",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Berg",
+   "stufe": 2,
+   "plural": "Berge"
+  },
+  {
+   "id": "w-0065",
+   "wort": "See",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "See",
+   "stufe": 2,
+   "plural": "Seen"
+  },
+  {
+   "id": "w-0066",
+   "wort": "Meer",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Meer",
+   "stufe": 2,
+   "plural": "Meere"
+  },
+  {
+   "id": "w-0067",
+   "wort": "Insel",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "In-sel",
+   "stufe": 2,
+   "plural": "Inseln"
+  },
+  {
+   "id": "w-0068",
+   "wort": "Wald",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Wald",
+   "stufe": 2,
+   "plural": "Wälder"
+  },
+  {
+   "id": "w-0069",
+   "wort": "Wiese",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Wie-se",
+   "stufe": 2,
+   "plural": "Wiesen"
+  },
+  {
+   "id": "w-0070",
+   "wort": "Pferd",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Pferd",
+   "stufe": 2,
+   "plural": "Pferde"
+  },
+  {
+   "id": "w-0071",
+   "wort": "Frosch",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Frosch",
+   "stufe": 2,
+   "plural": "Frösche"
+  },
+  {
+   "id": "w-0072",
+   "wort": "Schnecke",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Schne-cke",
+   "stufe": 2,
+   "plural": "Schnecken"
+  },
+  {
+   "id": "w-0073",
+   "wort": "Käfer",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Kä-fer",
+   "stufe": 2,
+   "plural": "Käfer"
+  },
+  {
+   "id": "w-0074",
+   "wort": "Kaninchen",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ka-nin-chen",
+   "stufe": 2,
+   "plural": "Kaninchen"
+  },
+  {
+   "id": "w-0075",
+   "wort": "Kuchen",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Ku-chen",
+   "stufe": 2,
+   "plural": "Kuchen"
+  },
+  {
+   "id": "w-0076",
+   "wort": "Suppe",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Sup-pe",
+   "stufe": 2,
+   "plural": "Suppen"
+  },
+  {
+   "id": "w-0077",
+   "wort": "Brot",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Brot",
+   "stufe": 2,
+   "plural": "Brote"
+  },
+  {
+   "id": "w-0078",
+   "wort": "Käse",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Kä-se",
+   "stufe": 2,
+   "plural": "Käse"
+  },
+  {
+   "id": "w-0079",
+   "wort": "Zitrone",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Zi-tro-ne",
+   "stufe": 2,
+   "plural": "Zitronen"
+  },
+  {
+   "id": "w-0080",
+   "wort": "Kartoffel",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Kar-tof-fel",
+   "stufe": 2,
+   "plural": "Kartoffeln"
+  },
+  {
+   "id": "w-0081",
+   "wort": "Glas",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Glas",
+   "stufe": 2,
+   "plural": "Gläser"
+  },
+  {
+   "id": "w-0082",
+   "wort": "Flasche",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Fla-sche",
+   "stufe": 2,
+   "plural": "Flaschen"
+  },
+  {
+   "id": "w-0083",
+   "wort": "Schlüssel",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Schlüs-sel",
+   "stufe": 2,
+   "plural": "Schlüssel"
+  },
+  {
+   "id": "w-0084",
+   "wort": "Uhr",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Uhr",
+   "stufe": 2,
+   "plural": "Uhren"
+  },
+  {
+   "id": "w-0085",
+   "wort": "Kalender",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Ka-len-der",
+   "stufe": 3,
+   "plural": "Kalender"
+  },
+  {
+   "id": "w-0086",
+   "wort": "Geschenk",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ge-schenk",
+   "stufe": 3,
+   "plural": "Geschenke"
+  },
+  {
+   "id": "w-0087",
+   "wort": "Geschichte",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ge-schich-te",
+   "stufe": 3,
+   "plural": "Geschichten"
+  },
+  {
+   "id": "w-0088",
+   "wort": "Computer",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Com-pu-ter",
+   "stufe": 3,
+   "plural": "Computer"
+  },
+  {
+   "id": "w-0089",
+   "wort": "Zeitung",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Zei-tung",
+   "stufe": 3,
+   "plural": "Zeitungen"
+  },
+  {
+   "id": "w-0090",
+   "wort": "Rätsel",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Rät-sel",
+   "stufe": 3,
+   "plural": "Rätsel"
+  },
+  {
+   "id": "w-0091",
+   "wort": "Hafen",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Ha-fen",
+   "stufe": 3,
+   "plural": "Häfen"
+  },
+  {
+   "id": "w-0092",
+   "wort": "Burg",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Burg",
+   "stufe": 3,
+   "plural": "Burgen"
+  },
+  {
+   "id": "w-0093",
+   "wort": "Schloss",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Schloss",
+   "stufe": 3,
+   "plural": "Schlösser"
+  },
+  {
+   "id": "w-0094",
+   "wort": "Ritter",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Rit-ter",
+   "stufe": 3,
+   "plural": "Ritter"
+  },
+  {
+   "id": "w-0095",
+   "wort": "Hexe",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "He-xe",
+   "stufe": 3,
+   "plural": "Hexen"
+  },
+  {
+   "id": "w-0096",
+   "wort": "Gespenst",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ge-spenst",
+   "stufe": 3,
+   "plural": "Gespenster"
+  },
+  {
+   "id": "w-0097",
+   "wort": "Drache",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Dra-che",
+   "stufe": 3,
+   "plural": "Drachen"
+  },
+  {
+   "id": "w-0098",
+   "wort": "Höhle",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Höh-le",
+   "stufe": 3,
+   "plural": "Höhlen"
+  },
+  {
+   "id": "w-0099",
+   "wort": "Planet",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Pla-net",
+   "stufe": 3,
+   "plural": "Planeten"
+  },
+  {
+   "id": "w-0100",
+   "wort": "Rakete",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ra-ke-te",
+   "stufe": 3,
+   "plural": "Raketen"
+  },
+  {
+   "id": "w-0101",
+   "wort": "Abenteuer",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "A-ben-teu-er",
+   "stufe": 3,
+   "plural": "Abenteuer"
+  },
+  {
+   "id": "w-0102",
+   "wort": "Bahnhof",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Bahn-hof",
+   "stufe": 3,
+   "plural": "Bahnhöfe"
+  },
+  {
+   "id": "w-0103",
+   "wort": "Ampel",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Am-pel",
+   "stufe": 3,
+   "plural": "Ampeln"
+  },
+  {
+   "id": "w-0104",
+   "wort": "Gemüse",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ge-mü-se",
+   "stufe": 3
+  },
+  {
+   "id": "w-0105",
+   "wort": "Spiegel",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Spie-gel",
+   "stufe": 3,
+   "plural": "Spiegel"
+  },
+  {
+   "id": "w-0106",
+   "wort": "Treppe",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Trep-pe",
+   "stufe": 3,
+   "plural": "Treppen"
+  },
+  {
+   "id": "w-0107",
+   "wort": "Keller",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Kel-ler",
+   "stufe": 3,
+   "plural": "Keller"
+  },
+  {
+   "id": "w-0108",
+   "wort": "Zimmer",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Zim-mer",
+   "stufe": 3,
+   "plural": "Zimmer"
+  },
+  {
+   "id": "w-0109",
+   "wort": "Küche",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Kü-che",
+   "stufe": 3,
+   "plural": "Küchen"
+  },
+  {
+   "id": "w-0110",
+   "wort": "Nachbar",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Nach-bar",
+   "stufe": 3,
+   "plural": "Nachbarn"
+  },
+  {
+   "id": "w-0111",
+   "wort": "Freundin",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Freun-din",
+   "stufe": 3,
+   "plural": "Freundinnen"
+  },
+  {
+   "id": "w-0112",
+   "wort": "Freund",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Freund",
+   "stufe": 3,
+   "plural": "Freunde"
+  },
+  {
+   "id": "w-0113",
+   "wort": "Gesicht",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ge-sicht",
+   "stufe": 3,
+   "plural": "Gesichter"
+  },
+  {
+   "id": "w-0114",
+   "wort": "Hand",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Hand",
+   "stufe": 1,
+   "plural": "Hände"
+  },
+  {
+   "id": "w-0115",
+   "wort": "Fuß",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Fuß",
+   "stufe": 2,
+   "plural": "Füße"
+  },
+  {
+   "id": "w-0116",
+   "wort": "Ohr",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ohr",
+   "stufe": 1,
+   "plural": "Ohren"
+  },
+  {
+   "id": "w-0117",
+   "wort": "Auge",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Au-ge",
+   "stufe": 1,
+   "plural": "Augen"
+  },
+  {
+   "id": "w-0118",
+   "wort": "Mund",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Mund",
+   "stufe": 1,
+   "plural": "Münder"
+  },
+  {
+   "id": "w-0119",
+   "wort": "Märchen",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Mär-chen",
+   "stufe": 3,
+   "plural": "Märchen"
+  },
+  {
+   "id": "w-0120",
+   "wort": "Prinzessin",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Prin-zes-sin",
+   "stufe": 3,
+   "plural": "Prinzessinnen"
+  },
+  {
+   "id": "w-0121",
+   "wort": "König",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Kö-nig",
+   "stufe": 3,
+   "plural": "Könige"
+  },
+  {
+   "id": "w-0122",
+   "wort": "Ferien",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Fe-ri-en",
+   "stufe": 3
+  },
+  {
+   "id": "w-0123",
+   "wort": "Wetter",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Wet-ter",
+   "stufe": 3
+  },
+  {
+   "id": "w-0124",
+   "wort": "Erfindung",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Er-fin-dung",
+   "stufe": 5,
+   "plural": "Erfindungen"
+  },
+  {
+   "id": "w-0125",
+   "wort": "Ergebnis",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Er-geb-nis",
+   "stufe": 5,
+   "plural": "Ergebnisse"
+  },
+  {
+   "id": "w-0126",
+   "wort": "Meinung",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Mei-nung",
+   "stufe": 5,
+   "plural": "Meinungen"
+  },
+  {
+   "id": "w-0127",
+   "wort": "Vorschlag",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Vor-schlag",
+   "stufe": 5,
+   "plural": "Vorschläge"
+  },
+  {
+   "id": "w-0128",
+   "wort": "Freiheit",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Frei-heit",
+   "stufe": 5
+  },
+  {
+   "id": "w-0129",
+   "wort": "Gefühl",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ge-fühl",
+   "stufe": 5,
+   "plural": "Gefühle"
+  },
+  {
+   "id": "w-0130",
+   "wort": "Umwelt",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Um-welt",
+   "stufe": 5
+  },
+  {
+   "id": "w-0131",
+   "wort": "Verkehr",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Ver-kehr",
+   "stufe": 5
+  },
+  {
+   "id": "w-0132",
+   "wort": "Wissenschaft",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Wis-sen-schaft",
+   "stufe": 7,
+   "plural": "Wissenschaften"
+  },
+  {
+   "id": "w-0133",
+   "wort": "Gesetz",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Ge-setz",
+   "stufe": 7,
+   "plural": "Gesetze"
+  },
+  {
+   "id": "w-0134",
+   "wort": "Verantwortung",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ver-ant-wor-tung",
+   "stufe": 7
+  },
+  {
+   "id": "w-0135",
+   "wort": "Unterschied",
+   "wortart": "Nomen",
+   "artikel": "der",
+   "silben": "Un-ter-schied",
+   "stufe": 5,
+   "plural": "Unterschiede"
+  },
+  {
+   "id": "w-0136",
+   "wort": "Gemeinschaft",
+   "wortart": "Nomen",
+   "artikel": "die",
+   "silben": "Ge-mein-schaft",
+   "stufe": 7,
+   "plural": "Gemeinschaften"
+  },
+  {
+   "id": "w-0137",
+   "wort": "Ereignis",
+   "wortart": "Nomen",
+   "artikel": "das",
+   "silben": "Er-eig-nis",
+   "stufe": 7,
+   "plural": "Ereignisse"
+  },
+  {
+   "id": "w-0138",
+   "wort": "malen",
+   "wortart": "Verb",
+   "silben": "ma-len",
+   "stufe": 1
+  },
+  {
+   "id": "w-0139",
+   "wort": "lesen",
+   "wortart": "Verb",
+   "silben": "le-sen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0140",
+   "wort": "rennen",
+   "wortart": "Verb",
+   "silben": "ren-nen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0141",
+   "wort": "spielen",
+   "wortart": "Verb",
+   "silben": "spie-len",
+   "stufe": 1
+  },
+  {
+   "id": "w-0142",
+   "wort": "lachen",
+   "wortart": "Verb",
+   "silben": "la-chen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0143",
+   "wort": "singen",
+   "wortart": "Verb",
+   "silben": "sin-gen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0144",
+   "wort": "tanzen",
+   "wortart": "Verb",
+   "silben": "tan-zen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0145",
+   "wort": "essen",
+   "wortart": "Verb",
+   "silben": "es-sen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0146",
+   "wort": "trinken",
+   "wortart": "Verb",
+   "silben": "trin-ken",
+   "stufe": 1
+  },
+  {
+   "id": "w-0147",
+   "wort": "schlafen",
+   "wortart": "Verb",
+   "silben": "schla-fen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0148",
+   "wort": "laufen",
+   "wortart": "Verb",
+   "silben": "lau-fen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0149",
+   "wort": "springen",
+   "wortart": "Verb",
+   "silben": "sprin-gen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0150",
+   "wort": "schreiben",
+   "wortart": "Verb",
+   "silben": "schrei-ben",
+   "stufe": 1
+  },
+  {
+   "id": "w-0151",
+   "wort": "rufen",
+   "wortart": "Verb",
+   "silben": "ru-fen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0152",
+   "wort": "gehen",
+   "wortart": "Verb",
+   "silben": "ge-hen",
+   "stufe": 1
+  },
+  {
+   "id": "w-0153",
+   "wort": "kochen",
+   "wortart": "Verb",
+   "silben": "ko-chen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0154",
+   "wort": "backen",
+   "wortart": "Verb",
+   "silben": "ba-cken",
+   "stufe": 2
+  },
+  {
+   "id": "w-0155",
+   "wort": "schwimmen",
+   "wortart": "Verb",
+   "silben": "schwim-men",
+   "stufe": 2
+  },
+  {
+   "id": "w-0156",
+   "wort": "klettern",
+   "wortart": "Verb",
+   "silben": "klet-tern",
+   "stufe": 2
+  },
+  {
+   "id": "w-0157",
+   "wort": "bauen",
+   "wortart": "Verb",
+   "silben": "bau-en",
+   "stufe": 2
+  },
+  {
+   "id": "w-0158",
+   "wort": "fliegen",
+   "wortart": "Verb",
+   "silben": "flie-gen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0159",
+   "wort": "fahren",
+   "wortart": "Verb",
+   "silben": "fah-ren",
+   "stufe": 2
+  },
+  {
+   "id": "w-0160",
+   "wort": "helfen",
+   "wortart": "Verb",
+   "silben": "hel-fen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0161",
+   "wort": "suchen",
+   "wortart": "Verb",
+   "silben": "su-chen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0162",
+   "wort": "finden",
+   "wortart": "Verb",
+   "silben": "fin-den",
+   "stufe": 2
+  },
+  {
+   "id": "w-0163",
+   "wort": "erzählen",
+   "wortart": "Verb",
+   "silben": "er-zäh-len",
+   "stufe": 2
+  },
+  {
+   "id": "w-0164",
+   "wort": "fragen",
+   "wortart": "Verb",
+   "silben": "fra-gen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0165",
+   "wort": "antworten",
+   "wortart": "Verb",
+   "silben": "ant-wor-ten",
+   "stufe": 3
+  },
+  {
+   "id": "w-0166",
+   "wort": "träumen",
+   "wortart": "Verb",
+   "silben": "träu-men",
+   "stufe": 2
+  },
+  {
+   "id": "w-0167",
+   "wort": "weinen",
+   "wortart": "Verb",
+   "silben": "wei-nen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0168",
+   "wort": "hören",
+   "wortart": "Verb",
+   "silben": "hö-ren",
+   "stufe": 2
+  },
+  {
+   "id": "w-0169",
+   "wort": "sehen",
+   "wortart": "Verb",
+   "silben": "se-hen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0170",
+   "wort": "denken",
+   "wortart": "Verb",
+   "silben": "den-ken",
+   "stufe": 3
+  },
+  {
+   "id": "w-0171",
+   "wort": "rechnen",
+   "wortart": "Verb",
+   "silben": "rech-nen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0172",
+   "wort": "basteln",
+   "wortart": "Verb",
+   "silben": "bas-teln",
+   "stufe": 2
+  },
+  {
+   "id": "w-0173",
+   "wort": "putzen",
+   "wortart": "Verb",
+   "silben": "put-zen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0174",
+   "wort": "waschen",
+   "wortart": "Verb",
+   "silben": "wa-schen",
+   "stufe": 2
+  },
+  {
+   "id": "w-0175",
+   "wort": "pflanzen",
+   "wortart": "Verb",
+   "silben": "pflan-zen",
+   "stufe": 3
+  },
+  {
+   "id": "w-0176",
+   "wort": "beobachten",
+   "wortart": "Verb",
+   "silben": "be-ob-ach-ten",
+   "stufe": 3
+  },
+  {
+   "id": "w-0177",
+   "wort": "entdecken",
+   "wortart": "Verb",
+   "silben": "ent-de-cken",
+   "stufe": 3
+  },
+  {
+   "id": "w-0178",
+   "wort": "vergessen",
+   "wortart": "Verb",
+   "silben": "ver-ges-sen",
+   "stufe": 3
+  },
+  {
+   "id": "w-0179",
+   "wort": "erklären",
+   "wortart": "Verb",
+   "silben": "er-klä-ren",
+   "stufe": 3
+  },
+  {
+   "id": "w-0180",
+   "wort": "beginnen",
+   "wortart": "Verb",
+   "silben": "be-gin-nen",
+   "stufe": 3
+  },
+  {
+   "id": "w-0181",
+   "wort": "verstehen",
+   "wortart": "Verb",
+   "silben": "ver-ste-hen",
+   "stufe": 3
+  },
+  {
+   "id": "w-0182",
+   "wort": "diskutieren",
+   "wortart": "Verb",
+   "silben": "dis-ku-tie-ren",
+   "stufe": 5
+  },
+  {
+   "id": "w-0183",
+   "wort": "überlegen",
+   "wortart": "Verb",
+   "silben": "ü-ber-le-gen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0184",
+   "wort": "beschreiben",
+   "wortart": "Verb",
+   "silben": "be-schrei-ben",
+   "stufe": 5
+  },
+  {
+   "id": "w-0185",
+   "wort": "vergleichen",
+   "wortart": "Verb",
+   "silben": "ver-glei-chen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0186",
+   "wort": "entscheiden",
+   "wortart": "Verb",
+   "silben": "ent-schei-den",
+   "stufe": 5
+  },
+  {
+   "id": "w-0187",
+   "wort": "groß",
+   "wortart": "Adjektiv",
+   "silben": "groß",
+   "stufe": 1,
+   "komparativ": "größer",
+   "superlativ": "am größten"
+  },
+  {
+   "id": "w-0188",
+   "wort": "klein",
+   "wortart": "Adjektiv",
+   "silben": "klein",
+   "stufe": 1,
+   "komparativ": "kleiner",
+   "superlativ": "am kleinsten"
+  },
+  {
+   "id": "w-0189",
+   "wort": "schnell",
+   "wortart": "Adjektiv",
+   "silben": "schnell",
+   "stufe": 1,
+   "komparativ": "schneller",
+   "superlativ": "am schnellsten"
+  },
+  {
+   "id": "w-0190",
+   "wort": "langsam",
+   "wortart": "Adjektiv",
+   "silben": "lang-sam",
+   "stufe": 2,
+   "komparativ": "langsamer",
+   "superlativ": "am langsamsten"
+  },
+  {
+   "id": "w-0191",
+   "wort": "laut",
+   "wortart": "Adjektiv",
+   "silben": "laut",
+   "stufe": 1,
+   "komparativ": "lauter",
+   "superlativ": "am lautesten"
+  },
+  {
+   "id": "w-0192",
+   "wort": "leise",
+   "wortart": "Adjektiv",
+   "silben": "lei-se",
+   "stufe": 1,
+   "komparativ": "leiser",
+   "superlativ": "am leisesten"
+  },
+  {
+   "id": "w-0193",
+   "wort": "rot",
+   "wortart": "Adjektiv",
+   "silben": "rot",
+   "stufe": 1
+  },
+  {
+   "id": "w-0194",
+   "wort": "blau",
+   "wortart": "Adjektiv",
+   "silben": "blau",
+   "stufe": 1
+  },
+  {
+   "id": "w-0195",
+   "wort": "grün",
+   "wortart": "Adjektiv",
+   "silben": "grün",
+   "stufe": 1
+  },
+  {
+   "id": "w-0196",
+   "wort": "gelb",
+   "wortart": "Adjektiv",
+   "silben": "gelb",
+   "stufe": 1
+  },
+  {
+   "id": "w-0197",
+   "wort": "lustig",
+   "wortart": "Adjektiv",
+   "silben": "lus-tig",
+   "stufe": 1,
+   "komparativ": "lustiger",
+   "superlativ": "am lustigsten"
+  },
+  {
+   "id": "w-0198",
+   "wort": "traurig",
+   "wortart": "Adjektiv",
+   "silben": "trau-rig",
+   "stufe": 2,
+   "komparativ": "trauriger",
+   "superlativ": "am traurigsten"
+  },
+  {
+   "id": "w-0199",
+   "wort": "warm",
+   "wortart": "Adjektiv",
+   "silben": "warm",
+   "stufe": 1,
+   "komparativ": "wärmer",
+   "superlativ": "am wärmsten"
+  },
+  {
+   "id": "w-0200",
+   "wort": "kalt",
+   "wortart": "Adjektiv",
+   "silben": "kalt",
+   "stufe": 1,
+   "komparativ": "kälter",
+   "superlativ": "am kältesten"
+  },
+  {
+   "id": "w-0201",
+   "wort": "alt",
+   "wortart": "Adjektiv",
+   "silben": "alt",
+   "stufe": 1,
+   "komparativ": "älter",
+   "superlativ": "am ältesten"
+  },
+  {
+   "id": "w-0202",
+   "wort": "jung",
+   "wortart": "Adjektiv",
+   "silben": "jung",
+   "stufe": 2,
+   "komparativ": "jünger",
+   "superlativ": "am jüngsten"
+  },
+  {
+   "id": "w-0203",
+   "wort": "lang",
+   "wortart": "Adjektiv",
+   "silben": "lang",
+   "stufe": 1,
+   "komparativ": "länger",
+   "superlativ": "am längsten"
+  },
+  {
+   "id": "w-0204",
+   "wort": "kurz",
+   "wortart": "Adjektiv",
+   "silben": "kurz",
+   "stufe": 2,
+   "komparativ": "kürzer",
+   "superlativ": "am kürzesten"
+  },
+  {
+   "id": "w-0205",
+   "wort": "hell",
+   "wortart": "Adjektiv",
+   "silben": "hell",
+   "stufe": 2,
+   "komparativ": "heller",
+   "superlativ": "am hellsten"
+  },
+  {
+   "id": "w-0206",
+   "wort": "dunkel",
+   "wortart": "Adjektiv",
+   "silben": "dun-kel",
+   "stufe": 2,
+   "komparativ": "dunkler",
+   "superlativ": "am dunkelsten"
+  },
+  {
+   "id": "w-0207",
+   "wort": "weich",
+   "wortart": "Adjektiv",
+   "silben": "weich",
+   "stufe": 2,
+   "komparativ": "weicher",
+   "superlativ": "am weichsten"
+  },
+  {
+   "id": "w-0208",
+   "wort": "hart",
+   "wortart": "Adjektiv",
+   "silben": "hart",
+   "stufe": 2,
+   "komparativ": "härter",
+   "superlativ": "am härtesten"
+  },
+  {
+   "id": "w-0209",
+   "wort": "süß",
+   "wortart": "Adjektiv",
+   "silben": "süß",
+   "stufe": 2,
+   "komparativ": "süßer",
+   "superlativ": "am süßesten"
+  },
+  {
+   "id": "w-0210",
+   "wort": "sauer",
+   "wortart": "Adjektiv",
+   "silben": "sau-er",
+   "stufe": 2,
+   "komparativ": "saurer",
+   "superlativ": "am sauersten"
+  },
+  {
+   "id": "w-0211",
+   "wort": "mutig",
+   "wortart": "Adjektiv",
+   "silben": "mu-tig",
+   "stufe": 2,
+   "komparativ": "mutiger",
+   "superlativ": "am mutigsten"
+  },
+  {
+   "id": "w-0212",
+   "wort": "freundlich",
+   "wortart": "Adjektiv",
+   "silben": "freund-lich",
+   "stufe": 3,
+   "komparativ": "freundlicher",
+   "superlativ": "am freundlichsten"
+  },
+  {
+   "id": "w-0213",
+   "wort": "fleißig",
+   "wortart": "Adjektiv",
+   "silben": "flei-ßig",
+   "stufe": 3,
+   "komparativ": "fleißiger",
+   "superlativ": "am fleißigsten"
+  },
+  {
+   "id": "w-0214",
+   "wort": "ehrlich",
+   "wortart": "Adjektiv",
+   "silben": "ehr-lich",
+   "stufe": 3,
+   "komparativ": "ehrlicher",
+   "superlativ": "am ehrlichsten"
+  },
+  {
+   "id": "w-0215",
+   "wort": "spannend",
+   "wortart": "Adjektiv",
+   "silben": "span-nend",
+   "stufe": 3,
+   "komparativ": "spannender",
+   "superlativ": "am spannendsten"
+  },
+  {
+   "id": "w-0216",
+   "wort": "gefährlich",
+   "wortart": "Adjektiv",
+   "silben": "ge-fähr-lich",
+   "stufe": 3,
+   "komparativ": "gefährlicher",
+   "superlativ": "am gefährlichsten"
+  },
+  {
+   "id": "w-0217",
+   "wort": "gut",
+   "wortart": "Adjektiv",
+   "silben": "gut",
+   "stufe": 2,
+   "komparativ": "besser",
+   "superlativ": "am besten"
+  },
+  {
+   "id": "w-0218",
+   "wort": "viel",
+   "wortart": "Adjektiv",
+   "silben": "viel",
+   "stufe": 3,
+   "komparativ": "mehr",
+   "superlativ": "am meisten"
+  },
+  {
+   "id": "w-0219",
+   "wort": "hoch",
+   "wortart": "Adjektiv",
+   "silben": "hoch",
+   "stufe": 3,
+   "komparativ": "höher",
+   "superlativ": "am höchsten"
+  },
+  {
+   "id": "w-0220",
+   "wort": "nah",
+   "wortart": "Adjektiv",
+   "silben": "nah",
+   "stufe": 3,
+   "komparativ": "näher",
+   "superlativ": "am nächsten"
+  },
+  {
+   "id": "w-0221",
+   "wort": "teuer",
+   "wortart": "Adjektiv",
+   "silben": "teu-er",
+   "stufe": 3,
+   "komparativ": "teurer",
+   "superlativ": "am teuersten"
+  },
+  {
+   "id": "w-0222",
+   "wort": "billig",
+   "wortart": "Adjektiv",
+   "silben": "bil-lig",
+   "stufe": 3,
+   "komparativ": "billiger",
+   "superlativ": "am billigsten"
+  },
+  {
+   "id": "w-0223",
+   "wort": "dick",
+   "wortart": "Adjektiv",
+   "silben": "dick",
+   "stufe": 2,
+   "komparativ": "dicker",
+   "superlativ": "am dicksten"
+  },
+  {
+   "id": "w-0224",
+   "wort": "dünn",
+   "wortart": "Adjektiv",
+   "silben": "dünn",
+   "stufe": 2,
+   "komparativ": "dünner",
+   "superlativ": "am dünnsten"
+  },
+  {
+   "id": "w-0225",
+   "wort": "klug",
+   "wortart": "Adjektiv",
+   "silben": "klug",
+   "stufe": 3,
+   "komparativ": "klüger",
+   "superlativ": "am klügsten"
+  },
+  {
+   "id": "w-0226",
+   "wort": "schwer",
+   "wortart": "Adjektiv",
+   "silben": "schwer",
+   "stufe": 2,
+   "komparativ": "schwerer",
+   "superlativ": "am schwersten"
+  },
+  {
+   "id": "w-0227",
+   "wort": "leicht",
+   "wortart": "Adjektiv",
+   "silben": "leicht",
+   "stufe": 2,
+   "komparativ": "leichter",
+   "superlativ": "am leichtesten"
+  },
+  {
+   "id": "w-0228",
+   "wort": "neugierig",
+   "wortart": "Adjektiv",
+   "silben": "neu-gie-rig",
+   "stufe": 3,
+   "komparativ": "neugieriger",
+   "superlativ": "am neugierigsten"
+  },
+  {
+   "id": "w-0229",
+   "wort": "wichtig",
+   "wortart": "Adjektiv",
+   "silben": "wich-tig",
+   "stufe": 5,
+   "komparativ": "wichtiger",
+   "superlativ": "am wichtigsten"
+  },
+  {
+   "id": "w-0230",
+   "wort": "gerecht",
+   "wortart": "Adjektiv",
+   "silben": "ge-recht",
+   "stufe": 5,
+   "komparativ": "gerechter",
+   "superlativ": "am gerechtesten"
+  },
+  {
+   "id": "w-0231",
+   "wort": "ich",
+   "wortart": "Pronomen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0232",
+   "wort": "du",
+   "wortart": "Pronomen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0233",
+   "wort": "wir",
+   "wortart": "Pronomen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0234",
+   "wort": "ihr",
+   "wortart": "Pronomen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0235",
+   "wort": "sie",
+   "wortart": "Pronomen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0236",
+   "wort": "euch",
+   "wortart": "Pronomen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0237",
+   "wort": "mein",
+   "wortart": "Pronomen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0238",
+   "wort": "unser",
+   "wortart": "Pronomen",
+   "stufe": 5
+  },
+  {
+   "id": "w-0239",
+   "wort": "auf",
+   "wortart": "Präposition",
+   "stufe": 5
+  },
+  {
+   "id": "w-0240",
+   "wort": "unter",
+   "wortart": "Präposition",
+   "stufe": 5
+  },
+  {
+   "id": "w-0241",
+   "wort": "neben",
+   "wortart": "Präposition",
+   "stufe": 5
+  },
+  {
+   "id": "w-0242",
+   "wort": "hinter",
+   "wortart": "Präposition",
+   "stufe": 5
+  },
+  {
+   "id": "w-0243",
+   "wort": "mit",
+   "wortart": "Präposition",
+   "stufe": 5
+  },
+  {
+   "id": "w-0244",
+   "wort": "ohne",
+   "wortart": "Präposition",
+   "stufe": 5
+  },
+  {
+   "id": "w-0245",
+   "wort": "wegen",
+   "wortart": "Präposition",
+   "stufe": 5
+  },
+  {
+   "id": "w-0246",
+   "wort": "zwischen",
+   "wortart": "Präposition",
+   "stufe": 5
+  },
+  {
+   "id": "w-0247",
+   "wort": "und",
+   "wortart": "Konjunktion",
+   "stufe": 5
+  },
+  {
+   "id": "w-0248",
+   "wort": "oder",
+   "wortart": "Konjunktion",
+   "stufe": 5
+  },
+  {
+   "id": "w-0249",
+   "wort": "aber",
+   "wortart": "Konjunktion",
+   "stufe": 5
+  },
+  {
+   "id": "w-0250",
+   "wort": "weil",
+   "wortart": "Konjunktion",
+   "stufe": 5
+  },
+  {
+   "id": "w-0251",
+   "wort": "dass",
+   "wortart": "Konjunktion",
+   "stufe": 5
+  },
+  {
+   "id": "w-0252",
+   "wort": "obwohl",
+   "wortart": "Konjunktion",
+   "stufe": 5
+  }
+ ]
+}

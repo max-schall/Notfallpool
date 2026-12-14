@@ -1,0 +1,796 @@
+{
+ "id": "deutsch.satzglieder",
+ "titel": "Sätze mit bestimmten Satzgliedern",
+ "fach": "deutsch",
+ "stufen": [
+  5,
+  8
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Rollen: S Subjekt, P Prädikat, AO Akkusativobjekt, DO Dativobjekt, Z Adverbiale der Zeit, O des Ortes, A der Art und Weise, G des Grundes. Zweiteilige Prädikate stehen als zwei P-Teile.",
+ "items": [
+  {
+   "id": "sg-001",
+   "teile": [
+    {
+     "text": "Am Morgen",
+     "rolle": "Z"
+    },
+    {
+     "text": "bringt",
+     "rolle": "P"
+    },
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "dem Lehrer",
+     "rolle": "DO"
+    },
+    {
+     "text": "ein Heft",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-002",
+   "teile": [
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "spielt",
+     "rolle": "P"
+    },
+    {
+     "text": "nach der Schule",
+     "rolle": "Z"
+    },
+    {
+     "text": "im Garten",
+     "rolle": "O"
+    },
+    {
+     "text": "Fußball",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-003",
+   "teile": [
+    {
+     "text": "Der Hund",
+     "rolle": "S"
+    },
+    {
+     "text": "bellt",
+     "rolle": "P"
+    },
+    {
+     "text": "laut",
+     "rolle": "A"
+    },
+    {
+     "text": "am Gartenzaun",
+     "rolle": "O"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-004",
+   "teile": [
+    {
+     "text": "Im Sommer",
+     "rolle": "Z"
+    },
+    {
+     "text": "schwimmen",
+     "rolle": "P"
+    },
+    {
+     "text": "die Kinder",
+     "rolle": "S"
+    },
+    {
+     "text": "im See",
+     "rolle": "O"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-005",
+   "teile": [
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "schenkt",
+     "rolle": "P"
+    },
+    {
+     "text": "der Oma",
+     "rolle": "DO"
+    },
+    {
+     "text": "einen Blumenstrauß",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-006",
+   "teile": [
+    {
+     "text": "Die Katze",
+     "rolle": "S"
+    },
+    {
+     "text": "schläft",
+     "rolle": "P"
+    },
+    {
+     "text": "den ganzen Tag",
+     "rolle": "Z"
+    },
+    {
+     "text": "auf dem Sofa",
+     "rolle": "O"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-007",
+   "teile": [
+    {
+     "text": "Wegen des Regens",
+     "rolle": "G"
+    },
+    {
+     "text": "bleibt",
+     "rolle": "P"
+    },
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "zu Hause",
+     "rolle": "O"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-008",
+   "teile": [
+    {
+     "text": "Der Bäcker",
+     "rolle": "S"
+    },
+    {
+     "text": "backt",
+     "rolle": "P"
+    },
+    {
+     "text": "jeden Morgen",
+     "rolle": "Z"
+    },
+    {
+     "text": "frische Brötchen",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-009",
+   "teile": [
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "erklärt",
+     "rolle": "P"
+    },
+    {
+     "text": "dem Freund",
+     "rolle": "DO"
+    },
+    {
+     "text": "die Hausaufgabe",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-010",
+   "teile": [
+    {
+     "text": "Gestern",
+     "rolle": "Z"
+    },
+    {
+     "text": "fand",
+     "rolle": "P"
+    },
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "im Wald",
+     "rolle": "O"
+    },
+    {
+     "text": "einen Pilz",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-011",
+   "teile": [
+    {
+     "text": "Die Klasse",
+     "rolle": "S"
+    },
+    {
+     "text": "besucht",
+     "rolle": "P"
+    },
+    {
+     "text": "am Freitag",
+     "rolle": "Z"
+    },
+    {
+     "text": "das Museum",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-012",
+   "teile": [
+    {
+     "text": "Vorsichtig",
+     "rolle": "A"
+    },
+    {
+     "text": "trägt",
+     "rolle": "P"
+    },
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "das Glas",
+     "rolle": "AO"
+    },
+    {
+     "text": "in die Küche",
+     "rolle": "O"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-013",
+   "teile": [
+    {
+     "text": "Der Trainer",
+     "rolle": "S"
+    },
+    {
+     "text": "zeigt",
+     "rolle": "P"
+    },
+    {
+     "text": "den Spielern",
+     "rolle": "DO"
+    },
+    {
+     "text": "eine neue Übung",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-014",
+   "teile": [
+    {
+     "text": "Wegen der Hitze",
+     "rolle": "G"
+    },
+    {
+     "text": "fällt",
+     "rolle": "P"
+    },
+    {
+     "text": "der Sportunterricht",
+     "rolle": "S"
+    },
+    {
+     "text": "heute",
+     "rolle": "Z"
+    },
+    {
+     "text": "aus",
+     "rolle": "P"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-015",
+   "teile": [
+    {
+     "text": "Im Herbst",
+     "rolle": "Z"
+    },
+    {
+     "text": "fallen",
+     "rolle": "P"
+    },
+    {
+     "text": "die Blätter",
+     "rolle": "S"
+    },
+    {
+     "text": "von den Bäumen",
+     "rolle": "O"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-016",
+   "teile": [
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "liest",
+     "rolle": "P"
+    },
+    {
+     "text": "der kleinen Schwester",
+     "rolle": "DO"
+    },
+    {
+     "text": "ein Märchen",
+     "rolle": "AO"
+    },
+    {
+     "text": "vor",
+     "rolle": "P"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-017",
+   "teile": [
+    {
+     "text": "Die Feuerwehr",
+     "rolle": "S"
+    },
+    {
+     "text": "löscht",
+     "rolle": "P"
+    },
+    {
+     "text": "schnell",
+     "rolle": "A"
+    },
+    {
+     "text": "den Brand",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-018",
+   "teile": [
+    {
+     "text": "Nach dem Essen",
+     "rolle": "Z"
+    },
+    {
+     "text": "räumt",
+     "rolle": "P"
+    },
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "den Tisch",
+     "rolle": "AO"
+    },
+    {
+     "text": "ab",
+     "rolle": "P"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-019",
+   "teile": [
+    {
+     "text": "Die Ärztin",
+     "rolle": "S"
+    },
+    {
+     "text": "gibt",
+     "rolle": "P"
+    },
+    {
+     "text": "dem Patienten",
+     "rolle": "DO"
+    },
+    {
+     "text": "ein Rezept",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-020",
+   "teile": [
+    {
+     "text": "In der Pause",
+     "rolle": "Z"
+    },
+    {
+     "text": "essen",
+     "rolle": "P"
+    },
+    {
+     "text": "viele Kinder",
+     "rolle": "S"
+    },
+    {
+     "text": "auf dem Schulhof",
+     "rolle": "O"
+    },
+    {
+     "text": "ihr Brot",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-021",
+   "teile": [
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "wartet",
+     "rolle": "P"
+    },
+    {
+     "text": "ungeduldig",
+     "rolle": "A"
+    },
+    {
+     "text": "an der Haltestelle",
+     "rolle": "O"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-022",
+   "teile": [
+    {
+     "text": "Aus Neugier",
+     "rolle": "G"
+    },
+    {
+     "text": "öffnet",
+     "rolle": "P"
+    },
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "das Paket",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-023",
+   "teile": [
+    {
+     "text": "Der Wind",
+     "rolle": "S"
+    },
+    {
+     "text": "weht",
+     "rolle": "P"
+    },
+    {
+     "text": "heute",
+     "rolle": "Z"
+    },
+    {
+     "text": "sehr stark",
+     "rolle": "A"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-024",
+   "teile": [
+    {
+     "text": "Am Wochenende",
+     "rolle": "Z"
+    },
+    {
+     "text": "besucht",
+     "rolle": "P"
+    },
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "die Großeltern",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-025",
+   "teile": [
+    {
+     "text": "Die Schülerinnen und Schüler",
+     "rolle": "S"
+    },
+    {
+     "text": "schreiben",
+     "rolle": "P"
+    },
+    {
+     "text": "morgen",
+     "rolle": "Z"
+    },
+    {
+     "text": "eine Arbeit",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-026",
+   "teile": [
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "bringt",
+     "rolle": "P"
+    },
+    {
+     "text": "dem Nachbarn",
+     "rolle": "DO"
+    },
+    {
+     "text": "die Zeitung",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-027",
+   "teile": [
+    {
+     "text": "Im Zoo",
+     "rolle": "O"
+    },
+    {
+     "text": "füttert",
+     "rolle": "P"
+    },
+    {
+     "text": "die Tierpflegerin",
+     "rolle": "S"
+    },
+    {
+     "text": "die Pinguine",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-028",
+   "teile": [
+    {
+     "text": "Leise",
+     "rolle": "A"
+    },
+    {
+     "text": "schleicht",
+     "rolle": "P"
+    },
+    {
+     "text": "die Katze",
+     "rolle": "S"
+    },
+    {
+     "text": "durch das Gras",
+     "rolle": "O"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-029",
+   "teile": [
+    {
+     "text": "Wegen eines Unfalls",
+     "rolle": "G"
+    },
+    {
+     "text": "hat",
+     "rolle": "P"
+    },
+    {
+     "text": "der Bus",
+     "rolle": "S"
+    },
+    {
+     "text": "Verspätung",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sg-030",
+   "teile": [
+    {
+     "text": "Jeden Abend",
+     "rolle": "Z"
+    },
+    {
+     "text": "gießt",
+     "rolle": "P"
+    },
+    {
+     "text": "{name}",
+     "rolle": "S"
+    },
+    {
+     "text": "die Blumen",
+     "rolle": "AO"
+    }
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  }
+ ]
+}

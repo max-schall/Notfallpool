@@ -1,0 +1,1880 @@
+{
+ "id": "mathe.sachkontexte",
+ "titel": "Sachaufgaben-Vorlagen",
+ "fach": "mathe",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Platzhalter: {name}, {name2}, Variablen aus vars/abgeleitet (Bereiche inkl.). Variablen mit ct… sind Cent und werden als Euro angezeigt. format: zahl | euro | bruch | prozent | stundenminuten | busse.",
+ "items": [
+  {
+   "id": "sa-001",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "{name} hat {a} Murmeln. {name2} schenkt {name} noch {b} Murmeln dazu. Wie viele Murmeln hat {name} jetzt?",
+   "vars": {
+    "a": [
+     3,
+     9
+    ],
+    "b": [
+     2,
+     9
+    ]
+   },
+   "formel": "a+b",
+   "antwort": "{name} hat jetzt {erg} Murmeln.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-002",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "Im Bus sitzen {a} Kinder. An der Haltestelle steigen {b} Kinder aus. Wie viele Kinder sitzen noch im Bus?",
+   "vars": {
+    "a": [
+     8,
+     19
+    ],
+    "b": [
+     2,
+     7
+    ]
+   },
+   "formel": "a-b",
+   "antwort": "Es sitzen noch {erg} Kinder im Bus.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-003",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "Auf dem Teller liegen {a} Äpfel und {b} Birnen. Wie viele Früchte sind es zusammen?",
+   "vars": {
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     2,
+     9
+    ]
+   },
+   "formel": "a+b",
+   "antwort": "Es sind {erg} Früchte.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-004",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "{name} hat {a} Sticker. {name} klebt {b} Sticker in ein Heft. Wie viele Sticker sind übrig?",
+   "vars": {
+    "a": [
+     10,
+     20
+    ],
+    "b": [
+     3,
+     9
+    ]
+   },
+   "formel": "a-b",
+   "antwort": "Es sind {erg} Sticker übrig.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-005",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "Im Garten sitzen {a} Vögel auf dem Zaun. {b} Vögel fliegen dazu. Wie viele Vögel sitzen jetzt auf dem Zaun?",
+   "vars": {
+    "a": [
+     4,
+     12
+    ],
+    "b": [
+     2,
+     8
+    ]
+   },
+   "formel": "a+b",
+   "antwort": "Jetzt sitzen {erg} Vögel auf dem Zaun.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-006",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "In der Klasse sind {a} Kinder. Heute fehlen {b} Kinder. Wie viele Kinder sind da?",
+   "vars": {
+    "a": [
+     18,
+     20
+    ],
+    "b": [
+     1,
+     5
+    ]
+   },
+   "formel": "a-b",
+   "antwort": "Es sind {erg} Kinder da.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-007",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "{name} legt {a} Bauklötze auf den Tisch. {name2} legt {b} Bauklötze dazu. Dann fallen {c} herunter. Wie viele liegen noch auf dem Tisch?",
+   "vars": {
+    "a": [
+     3,
+     8
+    ],
+    "b": [
+     2,
+     7
+    ],
+    "c": [
+     1,
+     4
+    ]
+   },
+   "formel": "a+b-c",
+   "antwort": "Es liegen noch {erg} Bauklötze auf dem Tisch.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-008",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "Ein Marienkäfer hat 6 Beine. Wie viele Beine haben {a} Marienkäfer zusammen?",
+   "vars": {
+    "a": [
+     2,
+     3
+    ]
+   },
+   "formel": "6*a",
+   "antwort": "{a} Marienkäfer haben {erg} Beine.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-009",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "In einer Schachtel sind {a} Stifte. {name} nimmt {b} Stifte heraus. Wie viele Stifte sind noch drin?",
+   "vars": {
+    "a": [
+     10,
+     20
+    ],
+    "b": [
+     2,
+     9
+    ]
+   },
+   "formel": "a-b",
+   "antwort": "Es sind noch {erg} Stifte drin.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-010",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "{name} hat {a} Euro gespart. Zum Geburtstag bekommt {name} {b} Euro. Wie viel Geld hat {name} jetzt?",
+   "vars": {
+    "a": [
+     5,
+     12
+    ],
+    "b": [
+     2,
+     8
+    ]
+   },
+   "formel": "a+b",
+   "antwort": "{name} hat jetzt {erg} Euro.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-011",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "Auf dem Spielplatz spielen {a} Kinder. {b} Kinder gehen nach Hause, {c} Kinder kommen neu dazu. Wie viele Kinder spielen jetzt dort?",
+   "vars": {
+    "a": [
+     8,
+     15
+    ],
+    "b": [
+     2,
+     5
+    ],
+    "c": [
+     1,
+     4
+    ]
+   },
+   "formel": "a-b+c",
+   "antwort": "Jetzt spielen {erg} Kinder auf dem Spielplatz.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-012",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "Ein Fahrrad hat 2 Räder. Wie viele Räder haben {a} Fahrräder?",
+   "vars": {
+    "a": [
+     2,
+     9
+    ]
+   },
+   "formel": "2*a",
+   "antwort": "{a} Fahrräder haben {erg} Räder.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-013",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": "{name} liest am Montag {a} Seiten und am Dienstag {b} Seiten. Wie viele Seiten sind das zusammen?",
+   "vars": {
+    "a": [
+     3,
+     9
+    ],
+    "b": [
+     3,
+     9
+    ]
+   },
+   "formel": "a+b",
+   "antwort": "Das sind {erg} Seiten.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-014",
+   "stufen": [
+    1,
+    3
+   ],
+   "text": "Im Korb liegen {a} Eier. {b} Eier sind kaputt. Wie viele Eier sind ganz?",
+   "vars": {
+    "a": [
+     10,
+     20
+    ],
+    "b": [
+     1,
+     4
+    ]
+   },
+   "formel": "a-b",
+   "antwort": "{erg} Eier sind ganz.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-015",
+   "stufen": [
+    1,
+    3
+   ],
+   "text": "{name} hat {a} Bonbons und teilt sie gerecht mit {name2}. Wie viele Bonbons bekommt jedes Kind?",
+   "vars": {
+    "k": [
+     2,
+     9
+    ]
+   },
+   "formel": "k",
+   "antwort": "Jedes Kind bekommt {erg} Bonbons.",
+   "format": "zahl",
+   "abgeleitet": {
+    "a": "2*k"
+   }
+  },
+  {
+   "id": "sa-016",
+   "stufen": [
+    1,
+    3
+   ],
+   "text": "Eine Hand hat 5 Finger. Wie viele Finger haben {a} Hände?",
+   "vars": {
+    "a": [
+     2,
+     4
+    ]
+   },
+   "formel": "5*a",
+   "antwort": "{a} Hände haben {erg} Finger.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-017",
+   "stufen": [
+    2,
+    3
+   ],
+   "text": "Ein Heft kostet {a} Euro. {name} kauft {b} Hefte. Wie viel muss {name} bezahlen?",
+   "vars": {
+    "a": [
+     2,
+     5
+    ],
+    "b": [
+     2,
+     5
+    ]
+   },
+   "formel": "a*b",
+   "antwort": "{name} muss {erg} Euro bezahlen.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-018",
+   "stufen": [
+    2,
+    3
+   ],
+   "text": "{p} Kinder wollen Fußball spielen. Sie bilden {k} gleich große Mannschaften. Wie viele Kinder sind in jeder Mannschaft?",
+   "vars": {
+    "k": [
+     2,
+     4
+    ],
+    "m": [
+     3,
+     6
+    ]
+   },
+   "formel": "m",
+   "antwort": "In jeder Mannschaft sind {erg} Kinder.",
+   "format": "zahl",
+   "abgeleitet": {
+    "p": "k*m"
+   }
+  },
+  {
+   "id": "sa-019",
+   "stufen": [
+    2,
+    3
+   ],
+   "text": "Ein Eierkarton hat Platz für 6 Eier. Wie viele Eier passen in {a} Kartons?",
+   "vars": {
+    "a": [
+     2,
+     9
+    ]
+   },
+   "formel": "6*a",
+   "antwort": "In {a} Kartons passen {erg} Eier.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-020",
+   "stufen": [
+    2,
+    3
+   ],
+   "text": "Eine Woche hat 7 Tage. Wie viele Tage sind {a} Wochen?",
+   "vars": {
+    "a": [
+     2,
+     9
+    ]
+   },
+   "formel": "7*a",
+   "antwort": "{a} Wochen sind {erg} Tage.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-021",
+   "stufen": [
+    2,
+    4
+   ],
+   "text": "{name} hat {a} Euro. Ein Buch kostet {b} Euro. Wie viel Geld bleibt übrig?",
+   "vars": {
+    "a": [
+     20,
+     50
+    ],
+    "b": [
+     7,
+     19
+    ]
+   },
+   "formel": "a-b",
+   "antwort": "Es bleiben {erg} Euro übrig.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-022",
+   "stufen": [
+    2,
+    4
+   ],
+   "text": "In einer Reihe stehen {a} Stühle. Es gibt {b} Reihen. Wie viele Stühle sind das?",
+   "vars": {
+    "a": [
+     4,
+     10
+    ],
+    "b": [
+     3,
+     9
+    ]
+   },
+   "formel": "a*b",
+   "antwort": "Das sind {erg} Stühle.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-023",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": "Die Klasse von {name} fährt mit {a} Kindern und {b} Erwachsenen in den Zoo. Der Eintritt kostet pro Person {c} Euro. Wie viel kostet der Eintritt insgesamt?",
+   "vars": {
+    "a": [
+     18,
+     28
+    ],
+    "b": [
+     2,
+     3
+    ],
+    "c": [
+     3,
+     8
+    ]
+   },
+   "formel": "(a+b)*c",
+   "antwort": "Der Eintritt kostet {erg} Euro.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-024",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": "Ein Bäcker backt am Morgen {a} Brötchen. Bis zum Mittag verkauft er {b} Brötchen. Wie viele Brötchen sind übrig?",
+   "vars": {
+    "a": [
+     300,
+     600
+    ],
+    "b": [
+     150,
+     290
+    ]
+   },
+   "formel": "a-b",
+   "antwort": "Es sind {erg} Brötchen übrig.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-025",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": "{name} spart jeden Monat {a} Euro. Wie viel Geld hat {name} nach {b} Monaten gespart?",
+   "vars": {
+    "a": [
+     5,
+     15
+    ],
+    "b": [
+     3,
+     12
+    ]
+   },
+   "formel": "a*b",
+   "antwort": "{name} hat {erg} Euro gespart.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-026",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": "Ein Zug fährt um {h}:00 Uhr ab. Die Fahrt dauert {d} Minuten, dazu kommen {v} Minuten Verspätung. Wie viele Minuten nach {h}:00 Uhr kommt er an?",
+   "vars": {
+    "h": [
+     7,
+     16
+    ],
+    "d": [
+     20,
+     45
+    ],
+    "v": [
+     3,
+     15
+    ]
+   },
+   "formel": "d+v",
+   "antwort": "Er kommt {erg} Minuten nach {h}:00 Uhr an.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-027",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": "{p} Gummibärchen werden gerecht an {k} Kinder verteilt. Wie viele bekommt jedes Kind?",
+   "vars": {
+    "k": [
+     3,
+     9
+    ],
+    "m": [
+     4,
+     12
+    ]
+   },
+   "formel": "m",
+   "antwort": "Jedes Kind bekommt {erg} Gummibärchen.",
+   "format": "zahl",
+   "abgeleitet": {
+    "p": "k*m"
+   }
+  },
+  {
+   "id": "sa-028",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": "Eine Turnhalle ist {a} m lang. {name} läuft {b}-mal hin und her (hin und zurück zählt als einmal). Wie viele Meter läuft {name}?",
+   "vars": {
+    "a": [
+     20,
+     30
+    ],
+    "b": [
+     2,
+     6
+    ]
+   },
+   "formel": "2*a*b",
+   "antwort": "{name} läuft {erg} m.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-029",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": "Ein Kinoticket kostet {a} Euro. Popcorn kostet {b} Euro. {name} und {name2} gehen zusammen ins Kino und kaufen jeder ein Popcorn. Wie viel bezahlen beide zusammen?",
+   "vars": {
+    "a": [
+     6,
+     9
+    ],
+    "b": [
+     2,
+     4
+    ]
+   },
+   "formel": "2*(a+b)",
+   "antwort": "Sie bezahlen zusammen {erg} Euro.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-030",
+   "stufen": [
+    3,
+    5
+   ],
+   "text": "Ein Regal hat {a} Bretter. Auf jedem Brett stehen {b} Bücher. {c} Bücher sind ausgeliehen. Wie viele Bücher stehen noch im Regal?",
+   "vars": {
+    "a": [
+     3,
+     6
+    ],
+    "b": [
+     12,
+     25
+    ],
+    "c": [
+     5,
+     15
+    ]
+   },
+   "formel": "a*b-c",
+   "antwort": "Es stehen noch {erg} Bücher im Regal.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-031",
+   "stufen": [
+    3,
+    5
+   ],
+   "text": "Ein Schulhof ist rechteckig: {a} m lang und {b} m breit. Wie lang ist der Zaun rundherum?",
+   "vars": {
+    "a": [
+     30,
+     80
+    ],
+    "b": [
+     20,
+     50
+    ]
+   },
+   "formel": "2*(a+b)",
+   "antwort": "Der Zaun ist {erg} m lang.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-032",
+   "stufen": [
+    3,
+    5
+   ],
+   "text": "Für ein Fest werden {p} Würstchen gekauft. In einer Packung sind {k} Würstchen. Wie viele Packungen sind das?",
+   "vars": {
+    "k": [
+     4,
+     10
+    ],
+    "m": [
+     5,
+     12
+    ]
+   },
+   "formel": "m",
+   "antwort": "Das sind {erg} Packungen.",
+   "format": "zahl",
+   "abgeleitet": {
+    "p": "k*m"
+   }
+  },
+  {
+   "id": "sa-033",
+   "stufen": [
+    3,
+    5
+   ],
+   "text": "{name} ist {a} Jahre alt. {name2} ist {b} Jahre älter. Wie alt sind beide zusammen?",
+   "vars": {
+    "a": [
+     7,
+     12
+    ],
+    "b": [
+     2,
+     6
+    ]
+   },
+   "formel": "a+a+b",
+   "antwort": "Beide sind zusammen {erg} Jahre alt.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-034",
+   "stufen": [
+    3,
+    5
+   ],
+   "text": "Eine Familie fährt in den Urlaub. Die Strecke ist {a} km lang. Nach der ersten Pause sind schon {b} km geschafft. Wie weit ist es noch?",
+   "vars": {
+    "a": [
+     400,
+     900
+    ],
+    "b": [
+     120,
+     350
+    ]
+   },
+   "formel": "a-b",
+   "antwort": "Es sind noch {erg} km.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-035",
+   "stufen": [
+    3,
+    5
+   ],
+   "text": "Ein Bus hat {a} Sitzplätze. Für einen Ausflug fahren {b} Kinder mit. Wie viele Busse braucht man mindestens?",
+   "vars": {
+    "a": [
+     40,
+     50
+    ],
+    "b": [
+     60,
+     140
+    ]
+   },
+   "formel": "b/a",
+   "antwort": "Man braucht mindestens {erg} Busse.",
+   "format": "aufrunden",
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-036",
+   "stufen": [
+    4,
+    5
+   ],
+   "text": "Ein Liter Milch kostet {cta}. {name} kauft {b} Liter. Wie viel kostet das?",
+   "vars": {
+    "cta": [
+     89,
+     129
+    ],
+    "b": [
+     2,
+     6
+    ]
+   },
+   "formel": "cta*b",
+   "antwort": "Das kostet {erg}.",
+   "format": "euro"
+  },
+  {
+   "id": "sa-037",
+   "stufen": [
+    4,
+    5
+   ],
+   "text": "{name} kauft ein Heft für {cta} und einen Stift für {ctb}. {name} bezahlt mit einem 5-Euro-Schein. Wie viel Rückgeld gibt es?",
+   "vars": {
+    "cta": [
+     60,
+     190
+    ],
+    "ctb": [
+     50,
+     250
+    ]
+   },
+   "formel": "500-cta-ctb",
+   "antwort": "Es gibt {erg} Rückgeld.",
+   "format": "euro"
+  },
+  {
+   "id": "sa-038",
+   "stufen": [
+    4,
+    6
+   ],
+   "text": "Ein Radfahrer schafft in einer Stunde {a} km. Wie weit kommt er in {b} Stunden?",
+   "vars": {
+    "a": [
+     12,
+     22
+    ],
+    "b": [
+     2,
+     6
+    ]
+   },
+   "formel": "a*b",
+   "antwort": "Er kommt {erg} km weit.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-039",
+   "stufen": [
+    4,
+    6
+   ],
+   "text": "Ein Garten ist {a} m lang und {b} m breit. Wie groß ist seine Fläche?",
+   "vars": {
+    "a": [
+     8,
+     25
+    ],
+    "b": [
+     6,
+     20
+    ]
+   },
+   "formel": "a*b",
+   "antwort": "Der Garten hat eine Fläche von {erg} m².",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-040",
+   "stufen": [
+    4,
+    6
+   ],
+   "text": "Eine Packung mit {k} Joghurts kostet {ctp}. Wie viel kostet ein Joghurt?",
+   "vars": {
+    "k": [
+     4,
+     6
+    ],
+    "cte": [
+     35,
+     79
+    ]
+   },
+   "formel": "cte",
+   "antwort": "Ein Joghurt kostet {erg}.",
+   "format": "euro",
+   "abgeleitet": {
+    "ctp": "k*cte"
+   }
+  },
+  {
+   "id": "sa-041",
+   "stufen": [
+    4,
+    6
+   ],
+   "text": "Ein Film dauert {a} Minuten. Wie viele Stunden und Minuten sind das?",
+   "vars": {
+    "a": [
+     75,
+     170
+    ]
+   },
+   "formel": "a",
+   "antwort": "Das sind {erg}.",
+   "format": "stundenminuten"
+  },
+  {
+   "id": "sa-042",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": "{name} fährt mit dem Rad {a} km pro Tag zur Schule und zurück. Wie viele Kilometer sind das in {b} Schultagen?",
+   "vars": {
+    "a": [
+     3,
+     12
+    ],
+    "b": [
+     5,
+     20
+    ]
+   },
+   "formel": "a*b",
+   "antwort": "Das sind {erg} km.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-043",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": "Ein Klassenausflug kostet {a} Euro für den Bus und {b} Euro Eintritt für alle zusammen. Es fahren {k} Kinder mit. Wie viel muss jedes Kind bezahlen?",
+   "vars": {
+    "k": [
+     20,
+     28
+    ],
+    "m": [
+     8,
+     15
+    ],
+    "q": [
+     3,
+     9
+    ]
+   },
+   "formel": "m+q",
+   "antwort": "Jedes Kind bezahlt {erg} Euro.",
+   "format": "zahl",
+   "abgeleitet": {
+    "a": "k*m",
+    "b": "k*q"
+   }
+  },
+  {
+   "id": "sa-044",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": "Ein Aquarium ist {a} cm lang, {b} cm breit und {c} cm hoch. Wie viele Kubikzentimeter Wasser passen hinein?",
+   "vars": {
+    "a": [
+     40,
+     80
+    ],
+    "b": [
+     20,
+     40
+    ],
+    "c": [
+     25,
+     50
+    ]
+   },
+   "formel": "a*b*c",
+   "antwort": "Es passen {erg} cm³ hinein.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-045",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": "{name} hat {a} Euro. {name} kauft {b} Comics zu je {c} Euro. Wie viel Geld bleibt übrig?",
+   "vars": {
+    "a": [
+     30,
+     60
+    ],
+    "b": [
+     2,
+     4
+    ],
+    "c": [
+     3,
+     7
+    ]
+   },
+   "formel": "a-b*c",
+   "antwort": "Es bleiben {erg} Euro übrig.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-046",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": "Eine Pizza wird in {n} gleiche Stücke geschnitten. {name} isst {a} Stücke. Welcher Bruchteil der Pizza ist das?",
+   "vars": {
+    "n": [
+     6,
+     12
+    ],
+    "a": [
+     1,
+     5
+    ]
+   },
+   "formel": "a/n",
+   "antwort": "{name} isst {erg} der Pizza.",
+   "format": "bruch",
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-047",
+   "stufen": [
+    5,
+    7
+   ],
+   "text": "Ein Schwimmbecken ist {a} m lang. {name} schwimmt {b} Bahnen. Wie viele Meter sind das?",
+   "vars": {
+    "a": [
+     25,
+     50
+    ],
+    "b": [
+     8,
+     40
+    ]
+   },
+   "formel": "a*b",
+   "antwort": "Das sind {erg} m.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-048",
+   "stufen": [
+    5,
+    7
+   ],
+   "text": "Ein Smartphone-Akku hält {a} Stunden. {name} hat das Handy schon {b} Stunden benutzt. Wie viele Minuten hält der Akku noch?",
+   "vars": {
+    "a": [
+     8,
+     14
+    ],
+    "b": [
+     2,
+     7
+    ]
+   },
+   "formel": "(a-b)*60",
+   "antwort": "Der Akku hält noch {erg} Minuten.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-049",
+   "stufen": [
+    5,
+    7
+   ],
+   "text": "Ein Sportverein hat {a} Mitglieder. Davon spielen {b} Fußball und {c} Handball. Der Rest macht Leichtathletik. Wie viele machen Leichtathletik?",
+   "vars": {
+    "a": [
+     200,
+     400
+    ],
+    "b": [
+     60,
+     120
+    ],
+    "c": [
+     40,
+     90
+    ]
+   },
+   "formel": "a-b-c",
+   "antwort": "{erg} Mitglieder machen Leichtathletik.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-050",
+   "stufen": [
+    5,
+    7
+   ],
+   "text": "Für das Schulfest werden {a} Waffeln gebacken. Eine Waffel kostet {ctp}. Alle Waffeln werden verkauft. Wie viel Geld kommt zusammen?",
+   "vars": {
+    "a": [
+     80,
+     200
+    ],
+    "ctp": [
+     50,
+     100
+    ]
+   },
+   "formel": "a*ctp",
+   "antwort": "Es kommen {erg} zusammen.",
+   "format": "euro"
+  },
+  {
+   "id": "sa-051",
+   "stufen": [
+    5,
+    7
+   ],
+   "text": "Ein Wanderweg ist {a} km lang. Die Gruppe wandert {b} km pro Stunde. Wie viele Stunden braucht sie?",
+   "vars": {
+    "b": [
+     3,
+     5
+    ],
+    "h": [
+     2,
+     6
+    ]
+   },
+   "formel": "h",
+   "antwort": "Sie braucht {erg} Stunden.",
+   "format": "zahl",
+   "abgeleitet": {
+    "a": "b*h"
+   }
+  },
+  {
+   "id": "sa-052",
+   "stufen": [
+    5,
+    7
+   ],
+   "text": "Ein Buch hat {a} Seiten. {name} liest jeden Tag {b} Seiten. Nach wie vielen Tagen ist {name} fertig?",
+   "vars": {
+    "b": [
+     10,
+     30
+    ],
+    "d": [
+     6,
+     15
+    ]
+   },
+   "formel": "d",
+   "antwort": "Nach {erg} Tagen.",
+   "format": "zahl",
+   "abgeleitet": {
+    "a": "b*d"
+   }
+  },
+  {
+   "id": "sa-053",
+   "stufen": [
+    5,
+    7
+   ],
+   "text": "Eine Kiste wiegt leer {a} kg. Es kommen {b} Flaschen zu je {c} kg hinein. Wie schwer ist die volle Kiste?",
+   "vars": {
+    "a": [
+     1,
+     3
+    ],
+    "b": [
+     6,
+     12
+    ],
+    "c": [
+     1,
+     2
+    ]
+   },
+   "formel": "a+b*c",
+   "antwort": "Die volle Kiste wiegt {erg} kg.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-054",
+   "stufen": [
+    6,
+    8
+   ],
+   "text": "{name} bekommt {a} Euro Taschengeld im Monat und gibt {b} Euro davon aus. Wie viel spart {name} in einem Jahr?",
+   "vars": {
+    "a": [
+     15,
+     40
+    ],
+    "b": [
+     5,
+     14
+    ]
+   },
+   "formel": "(a-b)*12",
+   "antwort": "{name} spart {erg} Euro im Jahr.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-055",
+   "stufen": [
+    6,
+    8
+   ],
+   "text": "Drei Freunde gewinnen zusammen {p} Euro und teilen gerecht. Wie viel bekommt jeder?",
+   "vars": {
+    "m": [
+     20,
+     90
+    ]
+   },
+   "formel": "m",
+   "antwort": "Jeder bekommt {erg} Euro.",
+   "format": "zahl",
+   "abgeleitet": {
+    "p": "3*m"
+   }
+  },
+  {
+   "id": "sa-056",
+   "stufen": [
+    6,
+    8
+   ],
+   "text": "Ein Auto verbraucht {a} Liter Benzin auf 100 km. Wie viele Liter braucht es für {b} km?",
+   "vars": {
+    "a": [
+     5,
+     8
+    ],
+    "h": [
+     2,
+     9
+    ]
+   },
+   "formel": "a*h",
+   "antwort": "Es braucht {erg} Liter.",
+   "format": "zahl",
+   "abgeleitet": {
+    "b": "100*h"
+   }
+  },
+  {
+   "id": "sa-057",
+   "stufen": [
+    6,
+    8
+   ],
+   "text": "Die Temperatur am Morgen ist {a} °C. Bis zum Mittag steigt sie um {b} °C, bis zum Abend fällt sie um {c} °C. Wie warm ist es am Abend?",
+   "vars": {
+    "a": [
+     -8,
+     4
+    ],
+    "b": [
+     3,
+     10
+    ],
+    "c": [
+     4,
+     14
+    ]
+   },
+   "formel": "a+b-c",
+   "antwort": "Am Abend sind es {erg} °C.",
+   "format": "zahl",
+   "ergMin": -30
+  },
+  {
+   "id": "sa-058",
+   "stufen": [
+    6,
+    8
+   ],
+   "text": "Ein Rechteck ist {a} cm lang. Sein Umfang beträgt {u} cm. Wie breit ist es?",
+   "vars": {
+    "a": [
+     8,
+     20
+    ],
+    "b": [
+     3,
+     15
+    ]
+   },
+   "formel": "b",
+   "antwort": "Es ist {erg} cm breit.",
+   "format": "zahl",
+   "abgeleitet": {
+    "u": "2*(a+b)"
+   }
+  },
+  {
+   "id": "sa-059",
+   "stufen": [
+    6,
+    8
+   ],
+   "text": "In einer Klasse sind {a} Kinder. {b} davon kommen mit dem Bus. Wie viel Prozent sind das?",
+   "vars": {
+    "a": [
+     20,
+     25
+    ],
+    "b": [
+     1,
+     20
+    ]
+   },
+   "formel": "b*100/a",
+   "antwort": "Das sind {erg} %.",
+   "format": "prozent",
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-060",
+   "stufen": [
+    6,
+    9
+   ],
+   "text": "Ein Konzert beginnt um 19:30 Uhr und dauert {a} Minuten mit einer Pause von {b} Minuten. Wann ist es zu Ende? (Gib die Minuten nach 19:30 Uhr an.)",
+   "vars": {
+    "a": [
+     90,
+     140
+    ],
+    "b": [
+     15,
+     25
+    ]
+   },
+   "formel": "a+b",
+   "antwort": "Es endet {erg} Minuten nach 19:30 Uhr.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-061",
+   "stufen": [
+    6,
+    9
+   ],
+   "text": "Für eine Party werden {a} Liter Saft gekauft. Ein Glas fasst 0,2 Liter. Wie viele Gläser kann man füllen?",
+   "vars": {
+    "a": [
+     3,
+     12
+    ]
+   },
+   "formel": "a*5",
+   "antwort": "Man kann {erg} Gläser füllen.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-062",
+   "stufen": [
+    6,
+    9
+   ],
+   "text": "Ein Handyvertrag kostet {a} Euro im Monat und einmalig {b} Euro Anschlussgebühr. Wie viel kostet er in 2 Jahren?",
+   "vars": {
+    "a": [
+     8,
+     25
+    ],
+    "b": [
+     20,
+     40
+    ]
+   },
+   "formel": "24*a+b",
+   "antwort": "Er kostet {erg} Euro.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-063",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "Ein Fahrrad kostet {a} Euro. Im Angebot gibt es {p} % Rabatt. Wie viel kostet es im Angebot?",
+   "vars": {
+    "z": [
+     30,
+     80
+    ],
+    "p": [
+     10,
+     30
+    ]
+   },
+   "formel": "a-a*p/100",
+   "antwort": "Es kostet {erg}.",
+   "format": "euro2",
+   "abgeleitet": {
+    "a": "z*10"
+   },
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-064",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "Ein Paar Schuhe kostet nach einer Preiserhöhung um 10 % jetzt {b} Euro. Wie viel hat es vorher gekostet?",
+   "vars": {
+    "a": [
+     4,
+     15
+    ]
+   },
+   "formel": "a*10",
+   "antwort": "Vorher kostete es {erg} Euro.",
+   "format": "zahl",
+   "abgeleitet": {
+    "b": "a*11"
+   }
+  },
+  {
+   "id": "sa-065",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "{name} legt {k} Euro auf ein Sparkonto mit {p} % Zinsen pro Jahr. Wie viele Euro Zinsen gibt es nach einem Jahr?",
+   "vars": {
+    "h": [
+     2,
+     30
+    ],
+    "p": [
+     1,
+     4
+    ]
+   },
+   "formel": "h*p",
+   "antwort": "Es gibt {erg} Euro Zinsen.",
+   "format": "zahl",
+   "abgeleitet": {
+    "k": "h*100"
+   }
+  },
+  {
+   "id": "sa-066",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "Ein Zug fährt mit {v} km/h. Wie weit kommt er in {m} Minuten?",
+   "vars": {
+    "v": [
+     60,
+     180
+    ],
+    "m": [
+     10,
+     50
+    ]
+   },
+   "formel": "v*m/60",
+   "antwort": "Er kommt {erg} km weit.",
+   "format": "zahl",
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-067",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "Ein Auto fährt {s} km in {h} Stunden. Wie hoch ist die Durchschnittsgeschwindigkeit?",
+   "vars": {
+    "v": [
+     50,
+     110
+    ],
+    "h": [
+     2,
+     5
+    ]
+   },
+   "formel": "v",
+   "antwort": "Die Geschwindigkeit beträgt {erg} km/h.",
+   "format": "zahl",
+   "abgeleitet": {
+    "s": "v*h"
+   }
+  },
+  {
+   "id": "sa-068",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "Bei einer Umfrage unter {a} Jugendlichen sagen {p} %, dass sie gerne lesen. Wie viele Jugendliche sind das?",
+   "vars": {
+    "z": [
+     2,
+     12
+    ],
+    "p": [
+     10,
+     90
+    ]
+   },
+   "formel": "a*p/100",
+   "antwort": "Das sind {erg} Jugendliche.",
+   "format": "zahl",
+   "abgeleitet": {
+    "a": "z*50"
+   },
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-069",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "{n} Maler brauchen für eine Wand {t} Stunden. Wie lange brauchen {m} Maler bei gleichem Tempo?",
+   "vars": {
+    "n": [
+     2,
+     4
+    ],
+    "m": [
+     1,
+     8
+    ],
+    "x": [
+     1,
+     6
+    ]
+   },
+   "formel": "n*t/m",
+   "antwort": "Sie brauchen {erg} Stunden.",
+   "format": "zahl",
+   "abgeleitet": {
+    "t": "x*m"
+   },
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-070",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "Ein Rezept für {n} Personen braucht {g} g Mehl. Wie viel Mehl braucht man für {m} Personen?",
+   "vars": {
+    "n": [
+     2,
+     4
+    ],
+    "m": [
+     3,
+     10
+    ],
+    "x": [
+     50,
+     150
+    ]
+   },
+   "formel": "g/n*m",
+   "antwort": "Man braucht {erg} g Mehl.",
+   "format": "zahl",
+   "abgeleitet": {
+    "g": "x*n"
+   }
+  },
+  {
+   "id": "sa-071",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "Eine Leiter ist {c} m lang und lehnt an einer Wand. Ihr Fuß steht {a} m von der Wand weg. Wie hoch reicht sie? (Tipp: 3-4-5-Dreieck)",
+   "vars": {
+    "k": [
+     1,
+     3
+    ]
+   },
+   "formel": "4*k",
+   "antwort": "Sie reicht {erg} m hoch.",
+   "format": "zahl",
+   "abgeleitet": {
+    "c": "5*k",
+    "a": "3*k"
+   }
+  },
+  {
+   "id": "sa-072",
+   "stufen": [
+    7,
+    10
+   ],
+   "text": "Ein Tablet kostet ohne Mehrwertsteuer {a} Euro. Dazu kommen 19 % Mehrwertsteuer. Wie viel kostet es mit Mehrwertsteuer?",
+   "vars": {
+    "z": [
+     2,
+     9
+    ]
+   },
+   "formel": "a*1.19",
+   "antwort": "Es kostet {erg}.",
+   "format": "euro2",
+   "abgeleitet": {
+    "a": "z*100"
+   },
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-073",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": "Ein kreisförmiges Beet hat einen Durchmesser von {d} m. Wie lang ist der Rand? (π ≈ 3,14)",
+   "vars": {
+    "d": [
+     2,
+     10
+    ]
+   },
+   "formel": "3.14*d",
+   "antwort": "Der Rand ist {erg} m lang.",
+   "format": "zahl",
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-074",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": "Ein Handytarif kostet {a} Euro Grundgebühr im Monat plus {ctm} pro Gigabyte (GB). {name} braucht in einem Monat {g} GB. Wie viel kostet der Monat?",
+   "vars": {
+    "a": [
+     5,
+     10
+    ],
+    "ctm": [
+     100,
+     300
+    ],
+    "g": [
+     3,
+     10
+    ]
+   },
+   "formel": "a*100+ctm*g",
+   "antwort": "Der Monat kostet {erg}.",
+   "format": "euro"
+  },
+  {
+   "id": "sa-075",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": "Eine Stadt hat {a} Einwohner. Die Zahl wächst jedes Jahr um 2 %. Wie viele Einwohner sind es nach einem Jahr?",
+   "vars": {
+    "z": [
+     10,
+     90
+    ]
+   },
+   "formel": "a*1.02",
+   "antwort": "Es sind {erg} Einwohner.",
+   "format": "zahl",
+   "abgeleitet": {
+    "a": "z*1000"
+   }
+  },
+  {
+   "id": "sa-076",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": "Ein Kredit über {k} Euro wird mit {p} % pro Jahr verzinst. Wie viele Zinsen fallen in {j} Jahren an (ohne Zinseszins)?",
+   "vars": {
+    "h": [
+     10,
+     50
+    ],
+    "p": [
+     2,
+     8
+    ],
+    "j": [
+     2,
+     5
+    ]
+   },
+   "formel": "h*p*j",
+   "antwort": "Es fallen {erg} Zinsen an.",
+   "format": "euro2",
+   "abgeleitet": {
+    "k": "h*100"
+   }
+  },
+  {
+   "id": "sa-077",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": "Ein Würfel hat eine Kantenlänge von {a} cm. Berechne sein Volumen und gib das Ergebnis in cm³ an.",
+   "vars": {
+    "a": [
+     2,
+     12
+    ]
+   },
+   "formel": "a^3",
+   "antwort": "Das Volumen ist {erg} cm³.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-078",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": "Ein Laden senkt den Preis einer Jacke von {a} Euro auf {b} Euro. Um wie viel Prozent wurde der Preis gesenkt?",
+   "vars": {
+    "z": [
+     4,
+     12
+    ],
+    "p": [
+     1,
+     5
+    ]
+   },
+   "formel": "p*10",
+   "antwort": "Der Preis wurde um {erg} % gesenkt.",
+   "format": "zahl",
+   "abgeleitet": {
+    "a": "z*50",
+    "b": "z*50-z*5*p"
+   }
+  },
+  {
+   "id": "sa-079",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": "Ein Kapital von {k} Euro wird 2 Jahre lang mit {p} % verzinst, mit Zinseszins. Wie hoch ist das Kapital am Ende?",
+   "vars": {
+    "h": [
+     10,
+     50
+    ],
+    "p": [
+     1,
+     5
+    ]
+   },
+   "formel": "h*100*(1+p/100)^2",
+   "antwort": "Das Kapital beträgt {erg}.",
+   "format": "euro2",
+   "abgeleitet": {
+    "k": "h*100"
+   },
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-080",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": "Ein Zylinder-Glas hat einen Radius von {r} cm und ist {h} cm hoch. Wie viel cm³ passen hinein? (π ≈ 3,14)",
+   "vars": {
+    "r": [
+     2,
+     5
+    ],
+    "h": [
+     8,
+     15
+    ]
+   },
+   "formel": "3.14*r^2*h",
+   "antwort": "Es passen {erg} cm³ hinein.",
+   "format": "zahl",
+   "ganzzahlig": false
+  },
+  {
+   "id": "sa-081",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": "Ein Fahrradschloss hat einen Code mit {n} Ziffern (0 bis 9). Wie viele verschiedene Codes gibt es?",
+   "vars": {
+    "n": [
+     3,
+     5
+    ]
+   },
+   "formel": "10^n",
+   "antwort": "Es gibt {erg} Codes.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-082",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": "Ein Rechteck hat die Seiten {a} cm und {b} cm. Wie lang ist die Diagonale? (Tipp: 3-4-5)",
+   "vars": {
+    "k": [
+     2,
+     6
+    ]
+   },
+   "abgeleitet": {
+    "a": "3*k",
+    "b": "4*k"
+   },
+   "formel": "5*k",
+   "antwort": "Die Diagonale ist {erg} cm lang.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-083",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": "Ein Sportgeschäft verkauft im Januar {a} Paar Ski. Im Februar sind es 25 % mehr. Wie viele Paar Ski sind es im Februar?",
+   "vars": {
+    "z": [
+     8,
+     40
+    ]
+   },
+   "abgeleitet": {
+    "a": "z*4"
+   },
+   "formel": "a*1.25",
+   "antwort": "Im Februar sind es {erg} Paar.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-084",
+   "stufen": [
+    10,
+    10
+   ],
+   "text": "Eine Bakterienkultur verdoppelt sich jede Stunde. Am Anfang sind es {a} Bakterien. Wie viele sind es nach {n} Stunden?",
+   "vars": {
+    "a": [
+     10,
+     90
+    ],
+    "n": [
+     3,
+     8
+    ]
+   },
+   "formel": "a*2^n",
+   "antwort": "Es sind {erg} Bakterien.",
+   "format": "zahl"
+  },
+  {
+   "id": "sa-085",
+   "stufen": [
+    10,
+    10
+   ],
+   "text": "Ein Auto verliert jedes Jahr 20 % seines Wertes. Neu kostet es {a} Euro. Was ist es nach einem Jahr wert?",
+   "vars": {
+    "z": [
+     10,
+     40
+    ]
+   },
+   "abgeleitet": {
+    "a": "z*1000"
+   },
+   "formel": "a*0.8",
+   "antwort": "Es ist {erg} Euro wert.",
+   "format": "zahl"
+  }
+ ]
+}

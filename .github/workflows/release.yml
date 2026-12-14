@@ -1,0 +1,36 @@
+# Bei einem Tag v* (z. B. v1.0.0): Tests, Build und ZIP des dist/-Ordners als Release-Asset.
+# Das ZIP ist die Variante für Schulserver und Offline-Betrieb.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npx tsx scripts/e2e.ts
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+      - name: ZIP erstellen
+        run: cd dist && zip -r "../notfallpool-${GITHUB_REF_NAME}.zip" .
+      - name: Release anlegen und ZIP anhängen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "notfallpool-${GITHUB_REF_NAME}.zip" \
+            --title "Notfallpool $GITHUB_REF_NAME" \
+            --notes "ZIP herunterladen, entpacken und index.html öffnen – oder den Inhalt auf den Schulwebserver hochladen." \
+            || gh release upload "$GITHUB_REF_NAME" "notfallpool-${GITHUB_REF_NAME}.zip" --clobber

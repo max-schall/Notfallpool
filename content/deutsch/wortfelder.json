@@ -1,0 +1,741 @@
+{
+ "id": "deutsch.wortfelder",
+ "titel": "Wörter mit ähnlicher und gegenteiliger Bedeutung",
+ "fach": "deutsch",
+ "stufen": [
+  3,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "wf-001",
+   "wort": "groß",
+   "synonyme": [
+    "riesig",
+    "gewaltig"
+   ],
+   "gegenteil": "klein",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-002",
+   "wort": "klein",
+   "synonyme": [
+    "winzig",
+    "gering"
+   ],
+   "gegenteil": "groß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-003",
+   "wort": "schnell",
+   "synonyme": [
+    "flink",
+    "rasch"
+   ],
+   "gegenteil": "langsam",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-004",
+   "wort": "schön",
+   "synonyme": [
+    "hübsch",
+    "herrlich"
+   ],
+   "gegenteil": "hässlich",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-005",
+   "wort": "laut",
+   "synonyme": [
+    "lärmend",
+    "dröhnend"
+   ],
+   "gegenteil": "leise",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-006",
+   "wort": "mutig",
+   "synonyme": [
+    "tapfer",
+    "furchtlos"
+   ],
+   "gegenteil": "ängstlich",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-007",
+   "wort": "fröhlich",
+   "synonyme": [
+    "heiter",
+    "lustig"
+   ],
+   "gegenteil": "traurig",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-008",
+   "wort": "alt",
+   "synonyme": [
+    "betagt",
+    "bejahrt"
+   ],
+   "gegenteil": "jung",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-009",
+   "wort": "hell",
+   "synonyme": [
+    "leuchtend",
+    "strahlend"
+   ],
+   "gegenteil": "dunkel",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-010",
+   "wort": "reich",
+   "synonyme": [
+    "wohlhabend",
+    "vermögend"
+   ],
+   "gegenteil": "arm",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-011",
+   "wort": "klug",
+   "synonyme": [
+    "schlau",
+    "gescheit"
+   ],
+   "gegenteil": "dumm",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-012",
+   "wort": "nass",
+   "synonyme": [
+    "feucht",
+    "durchnässt"
+   ],
+   "gegenteil": "trocken",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-013",
+   "wort": "ruhig",
+   "synonyme": [
+    "still",
+    "gelassen"
+   ],
+   "gegenteil": "unruhig",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-014",
+   "wort": "sauber",
+   "synonyme": [
+    "rein",
+    "gepflegt"
+   ],
+   "gegenteil": "schmutzig",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-015",
+   "wort": "schwierig",
+   "synonyme": [
+    "schwer",
+    "kompliziert"
+   ],
+   "gegenteil": "einfach",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-016",
+   "wort": "freundlich",
+   "synonyme": [
+    "nett",
+    "höflich"
+   ],
+   "gegenteil": "unfreundlich",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-017",
+   "wort": "voll",
+   "synonyme": [
+    "gefüllt",
+    "überfüllt"
+   ],
+   "gegenteil": "leer",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-018",
+   "wort": "warm",
+   "synonyme": [
+    "heiß",
+    "mild"
+   ],
+   "gegenteil": "kalt",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-019",
+   "wort": "ehrlich",
+   "synonyme": [
+    "aufrichtig",
+    "offen"
+   ],
+   "gegenteil": "unehrlich",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-020",
+   "wort": "fleißig",
+   "synonyme": [
+    "eifrig",
+    "emsig"
+   ],
+   "gegenteil": "faul",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-021",
+   "wort": "gehen",
+   "synonyme": [
+    "laufen",
+    "schreiten"
+   ],
+   "gegenteil": "stehen bleiben",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-022",
+   "wort": "sagen",
+   "synonyme": [
+    "sprechen",
+    "äußern"
+   ],
+   "gegenteil": "schweigen",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-023",
+   "wort": "lachen",
+   "synonyme": [
+    "kichern",
+    "grinsen"
+   ],
+   "gegenteil": "weinen",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-024",
+   "wort": "beginnen",
+   "synonyme": [
+    "anfangen",
+    "starten"
+   ],
+   "gegenteil": "aufhören",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-025",
+   "wort": "kaufen",
+   "synonyme": [
+    "erwerben",
+    "besorgen"
+   ],
+   "gegenteil": "verkaufen",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-026",
+   "wort": "geben",
+   "synonyme": [
+    "schenken",
+    "reichen"
+   ],
+   "gegenteil": "nehmen",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-027",
+   "wort": "öffnen",
+   "synonyme": [
+    "aufmachen",
+    "aufschließen"
+   ],
+   "gegenteil": "schließen",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-028",
+   "wort": "gewinnen",
+   "synonyme": [
+    "siegen",
+    "triumphieren"
+   ],
+   "gegenteil": "verlieren",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-029",
+   "wort": "schauen",
+   "synonyme": [
+    "blicken",
+    "betrachten"
+   ],
+   "gegenteil": "wegsehen",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-030",
+   "wort": "fragen",
+   "synonyme": [
+    "erkundigen",
+    "nachfragen"
+   ],
+   "gegenteil": "antworten",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-031",
+   "wort": "nehmen",
+   "synonyme": [
+    "greifen",
+    "packen"
+   ],
+   "gegenteil": "geben",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-032",
+   "wort": "kommen",
+   "synonyme": [
+    "ankommen",
+    "eintreffen"
+   ],
+   "gegenteil": "gehen",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "wf-033",
+   "wort": "erlauben",
+   "synonyme": [
+    "gestatten",
+    "zulassen"
+   ],
+   "gegenteil": "verbieten",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-034",
+   "wort": "loben",
+   "synonyme": [
+    "rühmen",
+    "anerkennen"
+   ],
+   "gegenteil": "tadeln",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-035",
+   "wort": "zustimmen",
+   "synonyme": [
+    "bejahen",
+    "einwilligen"
+   ],
+   "gegenteil": "ablehnen",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-036",
+   "wort": "Anfang",
+   "synonyme": [
+    "Beginn",
+    "Start"
+   ],
+   "gegenteil": "Ende",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-037",
+   "wort": "Freund",
+   "synonyme": [
+    "Kumpel",
+    "Gefährte"
+   ],
+   "gegenteil": "Feind",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-038",
+   "wort": "Lärm",
+   "synonyme": [
+    "Krach",
+    "Getöse"
+   ],
+   "gegenteil": "Stille",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-039",
+   "wort": "Mut",
+   "synonyme": [
+    "Tapferkeit",
+    "Kühnheit"
+   ],
+   "gegenteil": "Angst",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-040",
+   "wort": "Frage",
+   "synonyme": [
+    "Erkundigung",
+    "Anfrage"
+   ],
+   "gegenteil": "Antwort",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-041",
+   "wort": "Erfolg",
+   "synonyme": [
+    "Gewinn",
+    "Sieg"
+   ],
+   "gegenteil": "Misserfolg",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-042",
+   "wort": "Sieg",
+   "synonyme": [
+    "Erfolg",
+    "Triumph"
+   ],
+   "gegenteil": "Niederlage",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-043",
+   "wort": "Streit",
+   "synonyme": [
+    "Zank",
+    "Auseinandersetzung"
+   ],
+   "gegenteil": "Frieden",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-044",
+   "wort": "Vorteil",
+   "synonyme": [
+    "Nutzen",
+    "Gewinn"
+   ],
+   "gegenteil": "Nachteil",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-045",
+   "wort": "billig",
+   "synonyme": [
+    "günstig",
+    "preiswert"
+   ],
+   "gegenteil": "teuer",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-046",
+   "wort": "wichtig",
+   "synonyme": [
+    "bedeutend",
+    "wesentlich"
+   ],
+   "gegenteil": "unwichtig",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-047",
+   "wort": "selten",
+   "synonyme": [
+    "rar",
+    "vereinzelt"
+   ],
+   "gegenteil": "häufig",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-048",
+   "wort": "höflich",
+   "synonyme": [
+    "freundlich",
+    "zuvorkommend"
+   ],
+   "gegenteil": "unhöflich",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-049",
+   "wort": "interessant",
+   "synonyme": [
+    "spannend",
+    "fesselnd"
+   ],
+   "gegenteil": "langweilig",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-050",
+   "wort": "sicher",
+   "synonyme": [
+    "ungefährlich",
+    "geschützt"
+   ],
+   "gegenteil": "gefährlich",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-051",
+   "wort": "genau",
+   "synonyme": [
+    "exakt",
+    "präzise"
+   ],
+   "gegenteil": "ungenau",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-052",
+   "wort": "modern",
+   "synonyme": [
+    "zeitgemäß",
+    "aktuell"
+   ],
+   "gegenteil": "altmodisch",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-053",
+   "wort": "großzügig",
+   "synonyme": [
+    "freigebig",
+    "spendabel"
+   ],
+   "gegenteil": "geizig",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "wf-054",
+   "wort": "bekannt",
+   "synonyme": [
+    "berühmt",
+    "vertraut"
+   ],
+   "gegenteil": "unbekannt",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "wf-055",
+   "wort": "richtig",
+   "synonyme": [
+    "korrekt",
+    "zutreffend"
+   ],
+   "gegenteil": "falsch",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "wf-056",
+   "wort": "fern",
+   "synonyme": [
+    "weit weg",
+    "entfernt"
+   ],
+   "gegenteil": "nah",
+   "stufen": [
+    4,
+    10
+   ]
+  }
+ ]
+}

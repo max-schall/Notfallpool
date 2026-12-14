@@ -1,0 +1,258 @@
+{
+  "entwurf": true,
+  "hinweis": "ENTWURF – bitte prüfen. Englisch in der Grundschule BW beginnt seit 2018/19 meist erst ab Klasse 3; Chemie, Geschichte, Gemeinschaftskunde und Ethik je nach Schulart später; Technik, AES, Informatik sind Wahlpflicht-/Profilfächer.",
+  "faecher": {
+    "deutsch": {
+      "name": "Deutsch",
+      "farbe": "#c0392b",
+      "kurz": "D"
+    },
+    "mathe": {
+      "name": "Mathematik",
+      "farbe": "#1f5fbf",
+      "kurz": "M"
+    },
+    "englisch": {
+      "name": "Englisch",
+      "farbe": "#7a3db8",
+      "kurz": "E"
+    },
+    "sachunterricht": {
+      "name": "Sachunterricht",
+      "farbe": "#2e8b57",
+      "kurz": "SU"
+    },
+    "franzoesisch": {
+      "name": "Französisch",
+      "farbe": "#b03a7a",
+      "kurz": "F"
+    },
+    "bnt": {
+      "name": "BNT",
+      "farbe": "#2e8b57",
+      "kurz": "BNT"
+    },
+    "geographie": {
+      "name": "Geographie",
+      "farbe": "#3c8d2f",
+      "kurz": "Geo"
+    },
+    "geschichte": {
+      "name": "Geschichte",
+      "farbe": "#8b5a2b",
+      "kurz": "G"
+    },
+    "biologie": {
+      "name": "Biologie",
+      "farbe": "#2f8f4e",
+      "kurz": "Bio"
+    },
+    "chemie": {
+      "name": "Chemie",
+      "farbe": "#0e7c86",
+      "kurz": "Ch"
+    },
+    "physik": {
+      "name": "Physik",
+      "farbe": "#1c6f9c",
+      "kurz": "Ph"
+    },
+    "gemeinschaftskunde": {
+      "name": "Gemeinschaftskunde",
+      "farbe": "#a0522d",
+      "kurz": "GK"
+    },
+    "wbs": {
+      "name": "Wirtschaft / BO",
+      "farbe": "#6b6b1f",
+      "kurz": "WBS"
+    },
+    "technik": {
+      "name": "Technik",
+      "farbe": "#555f6e",
+      "kurz": "Te"
+    },
+    "aes": {
+      "name": "AES",
+      "farbe": "#b5651d",
+      "kurz": "AES"
+    },
+    "informatik": {
+      "name": "Informatik",
+      "farbe": "#3f51b5",
+      "kurz": "Inf"
+    },
+    "musik": {
+      "name": "Musik",
+      "farbe": "#c2185b",
+      "kurz": "Mu"
+    },
+    "kunst_werken": {
+      "name": "Kunst/Werken",
+      "farbe": "#d35400",
+      "kurz": "Ku"
+    },
+    "bildende_kunst": {
+      "name": "Bildende Kunst",
+      "farbe": "#d35400",
+      "kurz": "BK"
+    },
+    "sport": {
+      "name": "Sport",
+      "farbe": "#00897b",
+      "kurz": "Sp"
+    },
+    "religion_ethik": {
+      "name": "Religion/Ethik",
+      "farbe": "#6d4c41",
+      "kurz": "R/E"
+    }
+  },
+  "stufen": {
+    "1": [
+      "deutsch",
+      "mathe",
+      "sachunterricht",
+      "englisch",
+      "musik",
+      "kunst_werken",
+      "sport",
+      "religion_ethik"
+    ],
+    "2": [
+      "deutsch",
+      "mathe",
+      "sachunterricht",
+      "englisch",
+      "musik",
+      "kunst_werken",
+      "sport",
+      "religion_ethik"
+    ],
+    "3": [
+      "deutsch",
+      "mathe",
+      "sachunterricht",
+      "englisch",
+      "musik",
+      "kunst_werken",
+      "sport",
+      "religion_ethik"
+    ],
+    "4": [
+      "deutsch",
+      "mathe",
+      "sachunterricht",
+      "englisch",
+      "musik",
+      "kunst_werken",
+      "sport",
+      "religion_ethik"
+    ],
+    "5": [
+      "deutsch",
+      "mathe",
+      "englisch",
+      "bnt",
+      "geographie",
+      "geschichte",
+      "musik",
+      "bildende_kunst",
+      "sport",
+      "religion_ethik"
+    ],
+    "6": [
+      "deutsch",
+      "mathe",
+      "englisch",
+      "franzoesisch",
+      "bnt",
+      "geographie",
+      "geschichte",
+      "musik",
+      "bildende_kunst",
+      "sport",
+      "religion_ethik"
+    ],
+    "7": [
+      "deutsch",
+      "mathe",
+      "englisch",
+      "franzoesisch",
+      "biologie",
+      "chemie",
+      "physik",
+      "geographie",
+      "geschichte",
+      "gemeinschaftskunde",
+      "wbs",
+      "technik",
+      "aes",
+      "informatik",
+      "musik",
+      "bildende_kunst",
+      "sport",
+      "religion_ethik"
+    ],
+    "8": [
+      "deutsch",
+      "mathe",
+      "englisch",
+      "franzoesisch",
+      "biologie",
+      "chemie",
+      "physik",
+      "geographie",
+      "geschichte",
+      "gemeinschaftskunde",
+      "wbs",
+      "technik",
+      "aes",
+      "informatik",
+      "musik",
+      "bildende_kunst",
+      "sport",
+      "religion_ethik"
+    ],
+    "9": [
+      "deutsch",
+      "mathe",
+      "englisch",
+      "franzoesisch",
+      "biologie",
+      "chemie",
+      "physik",
+      "geographie",
+      "geschichte",
+      "gemeinschaftskunde",
+      "wbs",
+      "technik",
+      "aes",
+      "informatik",
+      "musik",
+      "bildende_kunst",
+      "sport",
+      "religion_ethik"
+    ],
+    "10": [
+      "deutsch",
+      "mathe",
+      "englisch",
+      "franzoesisch",
+      "biologie",
+      "chemie",
+      "physik",
+      "geographie",
+      "geschichte",
+      "gemeinschaftskunde",
+      "wbs",
+      "technik",
+      "aes",
+      "informatik",
+      "musik",
+      "bildende_kunst",
+      "sport",
+      "religion_ethik"
+    ]
+  }
+}

@@ -1,0 +1,680 @@
+{
+ "id": "deutsch.kommasaetze",
+ "titel": "Sätze zur Kommasetzung",
+ "fach": "deutsch",
+ "stufen": [
+  5,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "satz enthält die richtigen Kommas; der Generator entfernt sie für die Aufgabe. Sätze ohne Komma (sowohl … als auch, weder … noch) sind Absicht.",
+ "items": [
+  {
+   "id": "km-001",
+   "satz": "Ich kaufe Äpfel, Birnen, Bananen und Trauben.",
+   "regel": "Aufzählung",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-002",
+   "satz": "Wir spielen Fußball, Basketball oder Volleyball.",
+   "regel": "Aufzählung",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-003",
+   "satz": "Der Hund bellt, die Katze faucht und die Vögel fliegen weg.",
+   "regel": "Aufzählung von Sätzen",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-004",
+   "satz": "{name}, kannst du mir bitte helfen?",
+   "regel": "Anrede",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-005",
+   "satz": "Hallo, {name}, wie geht es dir?",
+   "regel": "Anrede",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-006",
+   "satz": "„Komm schnell her“, ruft {name}.",
+   "regel": "wörtliche Rede",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-007",
+   "satz": "{name} fragt: „Hast du meinen Schlüssel gesehen?“",
+   "regel": "wörtliche Rede",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-008",
+   "satz": "Ich bleibe zu Hause, weil ich krank bin.",
+   "regel": "Nebensatz mit weil",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-009",
+   "satz": "Wir gehen raus, wenn es aufhört zu regnen.",
+   "regel": "Nebensatz mit wenn",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-010",
+   "satz": "Ich weiß, dass du recht hast.",
+   "regel": "Nebensatz mit dass",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-011",
+   "satz": "Es regnet, aber wir gehen trotzdem spazieren.",
+   "regel": "Gegensatz mit aber",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-012",
+   "satz": "Als wir am Bahnhof ankamen, war der Zug schon weg.",
+   "regel": "Nebensatz mit als",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-013",
+   "satz": "Obwohl es kalt war, gingen wir baden.",
+   "regel": "Nebensatz mit obwohl",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-014",
+   "satz": "Ich glaube, dass morgen die Sonne scheint.",
+   "regel": "Nebensatz mit dass",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-015",
+   "satz": "Wenn du Hunger hast, kannst du ein Brot essen.",
+   "regel": "Nebensatz mit wenn",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-016",
+   "satz": "{name} ist müde, denn die Nacht war kurz.",
+   "regel": "Hauptsätze mit denn",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-017",
+   "satz": "Ja, ich komme gerne mit.",
+   "regel": "Ausruf/Antwort",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-018",
+   "satz": "Nein, das habe ich nicht gesagt.",
+   "regel": "Ausruf/Antwort",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-019",
+   "satz": "Oh, das ist aber eine Überraschung!",
+   "regel": "Ausruf",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-020",
+   "satz": "Das Buch, das auf dem Tisch liegt, gehört mir.",
+   "regel": "Relativsatz",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-021",
+   "satz": "Der Junge, der dort steht, ist mein Cousin.",
+   "regel": "Relativsatz",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-022",
+   "satz": "Die Stadt, in der ich wohne, hat einen Hafen.",
+   "regel": "Relativsatz",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-023",
+   "satz": "Das Fahrrad, das ich mir gewünscht habe, ist rot.",
+   "regel": "Relativsatz",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-024",
+   "satz": "Die Lehrerin, die neu an der Schule ist, unterrichtet Musik.",
+   "regel": "Relativsatz",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-025",
+   "satz": "Der Film, den wir gestern gesehen haben, war spannend.",
+   "regel": "Relativsatz",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-026",
+   "satz": "Sie hat keine Lust, heute aufzuräumen.",
+   "regel": "Infinitivgruppe",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-027",
+   "satz": "Um pünktlich zu sein, nahm er den früheren Bus.",
+   "regel": "Infinitivgruppe mit um … zu",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-028",
+   "satz": "Statt zu lernen, spielte sie am Computer.",
+   "regel": "Infinitivgruppe mit statt … zu",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-029",
+   "satz": "Ohne zu fragen, nahm er das Fahrrad.",
+   "regel": "Infinitivgruppe mit ohne … zu",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-030",
+   "satz": "Herr Weber, unser Hausmeister, repariert die Heizung.",
+   "regel": "Apposition",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-031",
+   "satz": "Berlin, die Hauptstadt Deutschlands, hat viele Museen.",
+   "regel": "Apposition",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-032",
+   "satz": "Am Montag, dem 3. Mai, beginnt das Projekt.",
+   "regel": "Apposition (Datum; das zweite Komma darf auch fehlen)",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-033",
+   "satz": "Ich fahre nach Hamburg, und zwar mit dem Zug.",
+   "regel": "Zusatz mit und zwar",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "km-034",
+   "satz": "Einige Tiere, zum Beispiel Igel und Siebenschläfer, halten Winterschlaf.",
+   "regel": "Einschub mit zum Beispiel",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-035",
+   "satz": "Je länger ich übe, desto besser spiele ich.",
+   "regel": "je … desto",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-036",
+   "satz": "Sowohl {name} als auch {name2} spielen Schach.",
+   "regel": "kein Komma bei sowohl … als auch",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-037",
+   "satz": "Weder die Katze noch der Hund wollten hinaus.",
+   "regel": "kein Komma bei weder … noch",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-038",
+   "satz": "Ich frage mich, ob das stimmt.",
+   "regel": "Nebensatz mit ob",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-039",
+   "satz": "Weil der Bus Verspätung hatte, kam ich zu spät.",
+   "regel": "Nebensatz mit weil",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-040",
+   "satz": "Nachdem wir gegessen hatten, spielten wir ein Spiel.",
+   "regel": "Nebensatz mit nachdem",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-041",
+   "satz": "Damit alle etwas sehen können, setzen wir uns in einen Kreis.",
+   "regel": "Nebensatz mit damit",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-042",
+   "satz": "Sie lachte, sodass alle mitlachen mussten.",
+   "regel": "Nebensatz mit sodass",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-043",
+   "satz": "Wer zuerst kommt, mahlt zuerst.",
+   "regel": "Nebensatz mit wer",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "km-044",
+   "satz": "Was du heute kannst besorgen, das verschiebe nicht auf morgen.",
+   "regel": "Nebensatz mit was",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-045",
+   "satz": "Ich habe heute Mathe, Deutsch, Englisch und Sport.",
+   "regel": "Aufzählung",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-046",
+   "satz": "Der Himmel war grau, der Wind war kalt und es begann zu schneien.",
+   "regel": "Aufzählung von Sätzen",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-047",
+   "satz": "„Ich bin gleich wieder da“, sagte die Lehrerin.",
+   "regel": "wörtliche Rede",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-048",
+   "satz": "„Wo ist mein Turnbeutel?“, fragt {name}.",
+   "regel": "wörtliche Rede",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-049",
+   "satz": "Bevor du gehst, mach bitte das Licht aus.",
+   "regel": "Nebensatz mit bevor",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "km-050",
+   "satz": "Seitdem es den neuen Spielplatz gibt, sind viele Kinder draußen.",
+   "regel": "Nebensatz mit seitdem",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-051",
+   "satz": "Das Mädchen, dessen Fahrrad gestohlen wurde, ging zur Polizei.",
+   "regel": "Relativsatz mit dessen",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "km-052",
+   "satz": "Die Kinder, denen der Ausflug gefallen hat, schreiben einen Bericht.",
+   "regel": "Relativsatz",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-053",
+   "satz": "Es ist wichtig, genug Wasser zu trinken.",
+   "regel": "Infinitivgruppe mit Verweiswort",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "km-054",
+   "satz": "Ich freue mich darauf, dich zu treffen.",
+   "regel": "Infinitivgruppe mit Verweiswort",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "km-055",
+   "satz": "Er rannte los, als hätte er einen Geist gesehen.",
+   "regel": "Vergleichssatz mit als",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "km-056",
+   "satz": "Je mehr man liest, desto größer wird der Wortschatz.",
+   "regel": "je … desto",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "km-057",
+   "satz": "Sie ist nicht nur klug, sondern auch hilfsbereit.",
+   "regel": "Gegensatz mit sondern",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "km-058",
+   "satz": "Wir hatten wenig Zeit, trotzdem schafften wir alles.",
+   "regel": "Hauptsätze",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "satz": "Im Garten wachsen Tomaten, Gurken, Möhren und Kräuter.",
+   "regel": "Aufzählung",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-059"
+  },
+  {
+   "satz": "Zum Frühstück gibt es Brot, Käse, Obst und Tee.",
+   "regel": "Aufzählung",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-060"
+  },
+  {
+   "satz": "{name} packt Turnschuhe, ein Handtuch und eine Trinkflasche ein.",
+   "regel": "Aufzählung",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-061"
+  },
+  {
+   "satz": "Liebe {name}, vielen Dank für deinen Brief!",
+   "regel": "Anrede",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-062"
+  },
+  {
+   "satz": "Kommst du mit ins Kino, {name}?",
+   "regel": "Anrede",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-063"
+  },
+  {
+   "satz": "„Heute ist schönes Wetter“, sagt {name}.",
+   "regel": "wörtliche Rede",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-064"
+  },
+  {
+   "satz": "{name} ruft: „Pass auf, der Ball kommt!“",
+   "regel": "wörtliche Rede",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-065"
+  },
+  {
+   "satz": "Ich freue mich, weil morgen Ferien sind.",
+   "regel": "Nebensatz mit weil",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-066"
+  },
+  {
+   "satz": "Wir können Eis essen, wenn du möchtest.",
+   "regel": "Nebensatz mit wenn",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-067"
+  },
+  {
+   "satz": "{name} hofft, dass das Wetter schön bleibt.",
+   "regel": "Nebensatz mit dass",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-068"
+  },
+  {
+   "satz": "Ich wollte schwimmen gehen, aber das Bad war geschlossen.",
+   "regel": "Gegensatz mit aber",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-069"
+  },
+  {
+   "satz": "Das Spiel war spannend, doch am Ende haben wir verloren.",
+   "regel": "Gegensatz mit doch",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-070"
+  },
+  {
+   "satz": "Wenn die Glocke klingelt, ist die Pause vorbei.",
+   "regel": "Nebensatz mit wenn",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-071"
+  },
+  {
+   "satz": "Weil es so heiß war, gingen alle ins Freibad.",
+   "regel": "Nebensatz mit weil",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-072"
+  },
+  {
+   "satz": "Der Kuchen ist fertig, aber er ist noch zu heiß.",
+   "regel": "Gegensatz mit aber",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-073"
+  },
+  {
+   "satz": "Ich sehe, dass du ein neues Fahrrad hast.",
+   "regel": "Nebensatz mit dass",
+   "stufen": [
+    5,
+    10
+   ],
+   "id": "km-074"
+  }
+ ]
+}

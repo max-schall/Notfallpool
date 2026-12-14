@@ -1,0 +1,293 @@
+{
+ "id": "deutsch.indirekte_rede",
+ "titel": "Direkte und indirekte Rede (Konjunktiv I)",
+ "fach": "deutsch",
+ "stufen": [
+  8,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Wenn der Konjunktiv I wie der Indikativ aussieht, nimmt man den Konjunktiv II (z. B. „sie hätten“, „sie könnten“) oder die Umschreibung mit „würde“.",
+ "items": [
+  {
+   "id": "ir-001",
+   "direkt": "Der Trainer sagt: „Das Spiel beginnt um drei Uhr.“",
+   "indirekt": "Der Trainer sagt, das Spiel beginne um drei Uhr.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-002",
+   "direkt": "Der Schüler sagt: „Ich habe keine Zeit.“",
+   "indirekt": "Der Schüler sagt, er habe keine Zeit.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-003",
+   "direkt": "Die Ärztin sagt: „Der Patient muss im Bett bleiben.“",
+   "indirekt": "Die Ärztin sagt, der Patient müsse im Bett bleiben.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-004",
+   "direkt": "Der Wetterbericht meldet: „Morgen wird es regnen.“",
+   "indirekt": "Der Wetterbericht meldet, morgen werde es regnen.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-005",
+   "direkt": "Die Lehrerin erklärt: „Die Arbeit ist nächste Woche.“",
+   "indirekt": "Die Lehrerin erklärt, die Arbeit sei nächste Woche.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-006",
+   "direkt": "Der Bürgermeister verspricht: „Die Brücke wird repariert.“",
+   "indirekt": "Der Bürgermeister verspricht, die Brücke werde repariert.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-007",
+   "direkt": "Die Forscherin berichtet: „Wir haben eine neue Art entdeckt.“",
+   "indirekt": "Die Forscherin berichtet, sie hätten eine neue Art entdeckt.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-008",
+   "direkt": "Der Zeuge sagt aus: „Ich habe einen Mann gesehen.“",
+   "indirekt": "Der Zeuge sagt aus, er habe einen Mann gesehen.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-009",
+   "direkt": "Die Schulleiterin teilt mit: „Der Unterricht fällt aus.“",
+   "indirekt": "Die Schulleiterin teilt mit, der Unterricht falle aus.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-010",
+   "direkt": "Der Koch sagt: „Die Suppe ist noch zu heiß.“",
+   "indirekt": "Der Koch sagt, die Suppe sei noch zu heiß.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-011",
+   "direkt": "Die Trainerin ruft: „Wir können gewinnen!“",
+   "indirekt": "Die Trainerin ruft, sie könnten gewinnen.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-012",
+   "direkt": "Der Reiseleiter erklärt: „Der Bus fährt um acht Uhr ab.“",
+   "indirekt": "Der Reiseleiter erklärt, der Bus fahre um acht Uhr ab.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-013",
+   "direkt": "Die Sprecherin sagt: „Das Museum ist montags geschlossen.“",
+   "indirekt": "Die Sprecherin sagt, das Museum sei montags geschlossen.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-014",
+   "direkt": "Der Hausmeister sagt: „Die Heizung funktioniert wieder.“",
+   "indirekt": "Der Hausmeister sagt, die Heizung funktioniere wieder.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-015",
+   "direkt": "Die Polizei meldet: „Die Straße ist gesperrt.“",
+   "indirekt": "Die Polizei meldet, die Straße sei gesperrt.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-016",
+   "direkt": "Der Schüler behauptet: „Ich habe die Hausaufgaben gemacht.“",
+   "indirekt": "Der Schüler behauptet, er habe die Hausaufgaben gemacht.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-017",
+   "direkt": "Die Mutter sagt: „Das Essen ist fertig.“",
+   "indirekt": "Die Mutter sagt, das Essen sei fertig.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-018",
+   "direkt": "Der Kapitän meldet: „Das Schiff hat Verspätung.“",
+   "indirekt": "Der Kapitän meldet, das Schiff habe Verspätung.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-019",
+   "direkt": "Die Zeitung schreibt: „Viele Menschen kamen zum Fest.“",
+   "indirekt": "Die Zeitung schreibt, viele Menschen seien zum Fest gekommen.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-020",
+   "direkt": "Der Verkäufer sagt: „Das Angebot gilt nur heute.“",
+   "indirekt": "Der Verkäufer sagt, das Angebot gelte nur heute.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-021",
+   "direkt": "Die Ärztin rät: „Der Patient soll mehr Wasser trinken.“",
+   "indirekt": "Die Ärztin rät, der Patient solle mehr Wasser trinken.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-022",
+   "direkt": "Der Pilot sagt: „Wir landen in zehn Minuten.“",
+   "indirekt": "Der Pilot sagt, sie würden in zehn Minuten landen.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-023",
+   "direkt": "Die Bibliothekarin sagt: „Das Buch ist ausgeliehen.“",
+   "indirekt": "Die Bibliothekarin sagt, das Buch sei ausgeliehen.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-024",
+   "direkt": "Der Trainer meint: „Die Mannschaft spielt gut.“",
+   "indirekt": "Der Trainer meint, die Mannschaft spiele gut.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-025",
+   "direkt": "Die Biologin erklärt: „Bienen sind wichtig für die Natur.“",
+   "indirekt": "Die Biologin erklärt, Bienen seien wichtig für die Natur.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-026",
+   "direkt": "Der Nachbar sagt: „Ich komme später vorbei.“",
+   "indirekt": "Der Nachbar sagt, er komme später vorbei.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-027",
+   "direkt": "Die Moderatorin kündigt an: „Gleich beginnt die Show.“",
+   "indirekt": "Die Moderatorin kündigt an, gleich beginne die Show.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-028",
+   "direkt": "Der Lehrer sagt: „Ihr dürft heute früher gehen.“",
+   "indirekt": "Der Lehrer sagt, sie dürften heute früher gehen.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-029",
+   "direkt": "Die Wissenschaftlerin sagt: „Das Eis schmilzt schneller als erwartet.“",
+   "indirekt": "Die Wissenschaftlerin sagt, das Eis schmelze schneller als erwartet.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-030",
+   "direkt": "Der Fahrer sagt: „Der Motor ist kaputt.“",
+   "indirekt": "Der Fahrer sagt, der Motor sei kaputt.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ir-031",
+   "direkt": "Die Kassiererin sagt: „Die Kasse ist geschlossen.“",
+   "indirekt": "Die Kassiererin sagt, die Kasse sei geschlossen.",
+   "stufen": [
+    8,
+    10
+   ]
+  }
+ ]
+}

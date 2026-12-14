@@ -1,0 +1,293 @@
+{
+ "id": "deutsch.liesundmale",
+ "titel": "Lese-Mal-Sätze",
+ "fach": "deutsch",
+ "stufen": [
+  1,
+  2
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "lm-001",
+   "satz": "Ein roter Ball liegt unter dem Tisch.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-002",
+   "satz": "Die Sonne lacht am blauen Himmel.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-003",
+   "satz": "Eine Katze sitzt auf dem Dach.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-004",
+   "satz": "Im Baum hängen drei Äpfel.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-005",
+   "satz": "Ein Hund spielt mit einem Ball.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-006",
+   "satz": "Auf der Wiese stehen zwei Blumen.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-007",
+   "satz": "Ein Fisch schwimmt im Wasser.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-008",
+   "satz": "Das Haus hat eine rote Tür.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-009",
+   "satz": "Ein Vogel sitzt im Nest.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-010",
+   "satz": "Am Himmel ist ein Regenbogen.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-011",
+   "satz": "Die Maus frisst ein Stück Käse.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-012",
+   "satz": "Ein Kind fährt Fahrrad.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-013",
+   "satz": "Auf dem Tisch steht ein Kuchen mit Kerzen.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-014",
+   "satz": "Der Schneemann hat eine Möhre als Nase.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-015",
+   "satz": "Ein Boot fährt auf dem See.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-016",
+   "satz": "Eine Schnecke kriecht über ein Blatt.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-017",
+   "satz": "Der Mond scheint über dem Haus.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-018",
+   "satz": "Ein Drache fliegt am Himmel.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-019",
+   "satz": "Zwei Kinder spielen im Sand.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-020",
+   "satz": "Im Glas sind vier Murmeln.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-021",
+   "satz": "Ein Igel schläft unter dem Laub.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-022",
+   "satz": "Die Ente schwimmt mit ihren Küken.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-023",
+   "satz": "Ein Bus hält an der Haltestelle.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-024",
+   "satz": "Auf dem Teller liegt eine Banane.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-025",
+   "satz": "Ein Pferd steht auf der Weide.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-026",
+   "satz": "Eine Schildkröte trägt ein Haus auf dem Rücken.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-027",
+   "satz": "Der Elefant hat große Ohren.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-028",
+   "satz": "Am Baum hängt eine Schaukel.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-029",
+   "satz": "Ein Zug fährt über die Brücke.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-030",
+   "satz": "Die Kerze brennt auf dem Tisch.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-031",
+   "satz": "Fünf Sterne leuchten am Himmel.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-032",
+   "satz": "Ein Frosch sitzt auf einem Stein.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-033",
+   "satz": "Der Clown hat eine rote Nase.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-034",
+   "satz": "Ein Schiff fährt auf dem Meer.",
+   "stufen": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lm-035",
+   "satz": "Eine Biene fliegt zur Blume.",
+   "stufen": [
+    1,
+    2
+   ]
+  }
+ ]
+}

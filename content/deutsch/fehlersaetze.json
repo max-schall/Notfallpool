@@ -1,0 +1,334 @@
+{
+ "id": "deutsch.fehlersaetze",
+ "titel": "Sätze für Fehlertexte",
+ "fach": "deutsch",
+ "stufen": [
+  4,
+  9
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "[richtig|falsch]: Der Generator zeigt bei einer Klammer die falsche Schreibung.",
+ "items": [
+  {
+   "id": "fs-001",
+   "satz": "Am [Montag|montag] fahren wir mit dem Fahrrad zum See.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-002",
+   "satz": "Der [Hund|Hunt] bellt den Briefträger an.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-003",
+   "satz": "Im Winter ist es draußen sehr [kalt|kald].",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-004",
+   "satz": "Meine Oma backt einen leckeren [Kuchen|Kuchn].",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-005",
+   "satz": "Wir [spielen|Spielen] in der Pause Fangen.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-006",
+   "satz": "Die Kinder [lesen|lesn] ein spannendes Buch.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-007",
+   "satz": "Das [Wasser|Waser] im See ist ganz klar.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-008",
+   "satz": "Morgen [fängt|fengt] die Schule wieder an.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-009",
+   "satz": "Ich [esse|Esse] gern Nudeln mit Tomatensoße.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-010",
+   "satz": "Der [Vogel|Fogel] baut ein Nest im Baum.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-011",
+   "satz": "Wir haben im [Garten|garten] Tomaten gepflanzt.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-012",
+   "satz": "Kannst du mir [bitte|bite] helfen?",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-013",
+   "satz": "Die [Straße|Strasse] ist nach dem Regen nass.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-014",
+   "satz": "Der Zug hat heute zehn Minuten [Verspätung|Verspätunk].",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-015",
+   "satz": "Im [Herbst|Herpst] fallen die Blätter von den Bäumen.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-016",
+   "satz": "Ich habe meinen [Schlüssel|Schlüsel] verloren.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-017",
+   "satz": "Die [Katze|Kaze] schläft auf dem Sofa.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-018",
+   "satz": "Wir [fahren|faren] in den Ferien ans Meer.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-019",
+   "satz": "Mein Bruder [spielt|spilt] gern Fußball.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-020",
+   "satz": "Am Abend [schauen|Schauen] wir einen Film.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-021",
+   "satz": "Der [Bäcker|Becker] verkauft frische Brötchen.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-022",
+   "satz": "Ich [weiß|weis] die Antwort.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-023",
+   "satz": "Die Sonne scheint [heute|heude] den ganzen Tag.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-024",
+   "satz": "Auf der [Wiese|Wise] blühen viele Blumen.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-025",
+   "satz": "Wir [müssen|müßen] noch die Hausaufgaben machen.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-026",
+   "satz": "Die Feuerwehr kommt mit [Blaulicht|blaulicht].",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-027",
+   "satz": "Im [Zoo|Zo] gibt es Elefanten und Giraffen.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-028",
+   "satz": "Die [Ferien|Färien] beginnen nächste Woche.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-029",
+   "satz": "Ich glaube, [dass|das] es morgen regnet.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-030",
+   "satz": "Die Lehrerin [erklärt|erklährt] die Aufgabe.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-031",
+   "satz": "Der [Igel|Iegel] sucht ein Versteck für den Winter.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-032",
+   "satz": "Mein [Fahrrad|Farrad] hat einen Platten.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-033",
+   "satz": "Die Kinder [lachen|Lachen] über den Witz.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-034",
+   "satz": "Im [Sommer|Somer] gehen wir oft schwimmen.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-035",
+   "satz": "Wir treffen uns um drei [Uhr|Ur] am Spielplatz.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-036",
+   "satz": "Das [Gewitter|Gewiter] war sehr laut.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-037",
+   "satz": "Die [Brücke|Brüke] führt über den Fluss.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-038",
+   "satz": "Er hat das [Spiel|Spil] gewonnen.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-039",
+   "satz": "Sie [rennt|rent] schnell nach Hause.",
+   "stufen": [
+    4,
+    9
+   ]
+  },
+  {
+   "id": "fs-040",
+   "satz": "Ich [freue|Freue] mich auf das Wochenende.",
+   "stufen": [
+    4,
+    9
+   ]
+  }
+ ]
+}

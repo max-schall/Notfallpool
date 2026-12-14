@@ -1,0 +1,283 @@
+{
+ "id": "englisch.kommandos",
+ "titel": "Classroom commands (Simon says)",
+ "fach": "englisch",
+ "stufen": [
+  1,
+  4
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "items": [
+  {
+   "id": "tpr-001",
+   "en": "Stand up!",
+   "de": "Steht auf!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-002",
+   "en": "Sit down!",
+   "de": "Setzt euch!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-003",
+   "en": "Clap your hands!",
+   "de": "Klatscht in die Hände!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-004",
+   "en": "Touch your nose!",
+   "de": "Berührt eure Nase!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-005",
+   "en": "Touch your toes!",
+   "de": "Berührt eure Zehen!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-006",
+   "en": "Jump!",
+   "de": "Springt!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-007",
+   "en": "Turn around!",
+   "de": "Dreht euch um!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-008",
+   "en": "Hands up!",
+   "de": "Hände hoch!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-009",
+   "en": "Hands down!",
+   "de": "Hände runter!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-010",
+   "en": "Stamp your feet!",
+   "de": "Stampft mit den Füßen!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-011",
+   "en": "Wave your hands!",
+   "de": "Winkt!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-012",
+   "en": "Close your eyes!",
+   "de": "Schließt die Augen!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-013",
+   "en": "Open your eyes!",
+   "de": "Öffnet die Augen!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-014",
+   "en": "Hop on one leg!",
+   "de": "Hüpft auf einem Bein!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-015",
+   "en": "Touch your head!",
+   "de": "Berührt euren Kopf!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-016",
+   "en": "Shake your arms!",
+   "de": "Schüttelt die Arme!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-017",
+   "en": "Nod your head!",
+   "de": "Nickt mit dem Kopf!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-018",
+   "en": "Swim like a fish!",
+   "de": "Schwimmt wie ein Fisch!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-019",
+   "en": "Fly like a bird!",
+   "de": "Fliegt wie ein Vogel!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-020",
+   "en": "Walk like an elephant!",
+   "de": "Lauft wie ein Elefant!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-021",
+   "en": "Jump like a frog!",
+   "de": "Springt wie ein Frosch!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-022",
+   "en": "Be quiet like a mouse!",
+   "de": "Seid leise wie eine Maus!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-023",
+   "en": "Touch your ears!",
+   "de": "Berührt eure Ohren!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-024",
+   "en": "Point to the door!",
+   "de": "Zeigt auf die Tür!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-025",
+   "en": "Point to the window!",
+   "de": "Zeigt auf das Fenster!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-026",
+   "en": "Touch something red!",
+   "de": "Berührt etwas Rotes!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-027",
+   "en": "Touch something blue!",
+   "de": "Berührt etwas Blaues!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-028",
+   "en": "Count to five!",
+   "de": "Zählt bis fünf!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-029",
+   "en": "Smile!",
+   "de": "Lächelt!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tpr-030",
+   "en": "Stretch up high!",
+   "de": "Streckt euch ganz hoch!",
+   "stufen": [
+    1,
+    4
+   ]
+  }
+ ]
+}

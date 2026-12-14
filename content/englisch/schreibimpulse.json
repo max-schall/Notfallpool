@@ -1,0 +1,434 @@
+{
+ "id": "englisch.schreibimpulse",
+ "titel": "Writing prompts",
+ "fach": "englisch",
+ "stufen": [
+  3,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "hinweis": "hilfen = Satzanfänge, die auf der Folie stehen.",
+ "items": [
+  {
+   "id": "es-001",
+   "auftrag": "Write about you. Draw a picture of yourself.",
+   "hilfen": [
+    "My name is …",
+    "I am … years old.",
+    "I live in …",
+    "I like …"
+   ],
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "es-002",
+   "auftrag": "Write about your family.",
+   "hilfen": [
+    "I have got …",
+    "My mum / dad is …",
+    "My brother / sister likes …"
+   ],
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "es-003",
+   "auftrag": "Write about your favourite animal.",
+   "hilfen": [
+    "My favourite animal is …",
+    "It is … (colour)",
+    "It can …",
+    "It can't …"
+   ],
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "es-004",
+   "auftrag": "Write about your best friend.",
+   "hilfen": [
+    "My best friend is …",
+    "… is … years old.",
+    "We like to …"
+   ],
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "es-005",
+   "auftrag": "Write about your favourite food.",
+   "hilfen": [
+    "I like …",
+    "I don't like …",
+    "My favourite food is …",
+    "It is yummy!"
+   ],
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "es-006",
+   "auftrag": "Write about your room. Draw it, too.",
+   "hilfen": [
+    "In my room there is …",
+    "There are …",
+    "My bed is …",
+    "I like my room because …"
+   ],
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "es-007",
+   "auftrag": "Write about the weather today.",
+   "hilfen": [
+    "Today it is …",
+    "I can see …",
+    "I am wearing …"
+   ],
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "es-008",
+   "auftrag": "Write an email to a new pen friend in England.",
+   "hilfen": [
+    "Hi …,",
+    "My name is … and I'm …",
+    "I live in …",
+    "My hobbies are …",
+    "Write soon! / Best wishes,"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "es-009",
+   "auftrag": "Describe your daily routine.",
+   "hilfen": [
+    "I get up at …",
+    "Then I …",
+    "After school I usually …",
+    "In the evening I …",
+    "I go to bed at …"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "es-010",
+   "auftrag": "Write about your last weekend.",
+   "hilfen": [
+    "On Saturday I …",
+    "Then I …",
+    "On Sunday …",
+    "It was great / boring because …"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "es-011",
+   "auftrag": "Write a postcard from your holiday.",
+   "hilfen": [
+    "Dear …,",
+    "I'm in … with …",
+    "The weather is …",
+    "Every day we …",
+    "See you soon,"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "es-012",
+   "auftrag": "Describe your dream house.",
+   "hilfen": [
+    "My dream house is in …",
+    "It has got …",
+    "There is a … in the garden.",
+    "I love it because …"
+   ],
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "es-013",
+   "auftrag": "Write about your favourite day of the year.",
+   "hilfen": [
+    "My favourite day is …",
+    "On this day I …",
+    "We always …",
+    "I like it because …"
+   ],
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "es-014",
+   "auftrag": "Write a short story: “The day my pet could talk”.",
+   "hilfen": [
+    "One morning …",
+    "Suddenly …",
+    "My pet said: “…”",
+    "In the end …"
+   ],
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "es-015",
+   "auftrag": "Write about your plans for the next holidays.",
+   "hilfen": [
+    "In the holidays I'm going to …",
+    "I'm also going to …",
+    "I hope …"
+   ],
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "es-016",
+   "auftrag": "Compare two animals.",
+   "hilfen": [
+    "A … is bigger / faster / more … than a …",
+    "Both animals …",
+    "But …"
+   ],
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "es-017",
+   "auftrag": "Write a story: “Lost in the city”.",
+   "hilfen": [
+    "It was a … day.",
+    "I was walking … when …",
+    "I didn't know …",
+    "Finally …"
+   ],
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "es-018",
+   "auftrag": "Write a blog post about a place you like.",
+   "hilfen": [
+    "If you visit …, you should …",
+    "My favourite place there is …",
+    "You can …",
+    "Don't forget to …"
+   ],
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "es-019",
+   "auftrag": "Write an email to a friend: you have just come back from a trip.",
+   "hilfen": [
+    "Hi …,",
+    "I've just come back from …",
+    "The best thing was …",
+    "We also …",
+    "What about you?"
+   ],
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "es-020",
+   "auftrag": "Describe a person you admire.",
+   "hilfen": [
+    "The person I admire most is …",
+    "He / She / They …",
+    "I admire … because …"
+   ],
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "es-021",
+   "auftrag": "Write a story that begins: “I opened the door and couldn't believe my eyes …”",
+   "hilfen": [
+    "At first …",
+    "Then …",
+    "Suddenly …",
+    "In the end …"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "es-022",
+   "auftrag": "Write about your future: What will your life be like in 15 years?",
+   "hilfen": [
+    "In 15 years I will …",
+    "I think I'll …",
+    "Maybe I'll …",
+    "I hope that …"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "es-023",
+   "auftrag": "Write a letter of complaint: the new headphones you ordered online do not work.",
+   "hilfen": [
+    "Dear Sir or Madam,",
+    "I am writing to complain about …",
+    "Unfortunately …",
+    "I would like …",
+    "Yours faithfully,"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "es-024",
+   "auftrag": "Should mobile phones be allowed in school? Write your opinion.",
+   "hilfen": [
+    "In my opinion …",
+    "First of all …",
+    "Another reason is …",
+    "On the other hand …",
+    "To sum up …"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "es-025",
+   "auftrag": "Write an application for a summer job at a youth camp.",
+   "hilfen": [
+    "Dear …,",
+    "I saw your advert …",
+    "I would like to apply for …",
+    "I have experience in …",
+    "I look forward to hearing from you."
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "es-026",
+   "auftrag": "Is it better to live in a big city or in the countryside? Discuss.",
+   "hilfen": [
+    "Living in a city has the advantage that …",
+    "However, …",
+    "In the countryside …",
+    "All in all, I think …"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "es-027",
+   "auftrag": "Write an article for the school magazine: “How our school could become greener”.",
+   "hilfen": [
+    "Our school could …",
+    "One idea is to …",
+    "Another idea …",
+    "If everyone …, we will …"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "es-028",
+   "auftrag": "Social media – good or bad for teenagers? Write a balanced essay.",
+   "hilfen": [
+    "Social media is a big part of …",
+    "On the one hand …",
+    "On the other hand …",
+    "In conclusion …"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "es-029",
+   "auftrag": "Write a story that ends with: “… and that was the last time I ever trusted a map.”",
+   "hilfen": [
+    "It all started when …",
+    "We decided to …",
+    "But …"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "es-030",
+   "auftrag": "Describe a problem in your town and suggest a solution.",
+   "hilfen": [
+    "One problem in my town is …",
+    "This is a problem because …",
+    "I suggest that …",
+    "This would …"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  }
+ ]
+}

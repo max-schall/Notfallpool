@@ -1,0 +1,340 @@
+{
+ "id": "englisch.rollenspiele",
+ "titel": "Role plays",
+ "fach": "englisch",
+ "stufen": [
+  5,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "items": [
+  {
+   "id": "rp-001",
+   "situation": "At the snack bar: buy something to eat and drink.",
+   "rollen": [
+    "customer",
+    "shop assistant"
+   ],
+   "redemittel": [
+    "Can I have …, please?",
+    "How much is it?",
+    "Here you are.",
+    "That's … pounds, please.",
+    "Anything else?"
+   ],
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "rp-002",
+   "situation": "Meet a new student at school and find out about them.",
+   "rollen": [
+    "student A",
+    "new student"
+   ],
+   "redemittel": [
+    "Hi, I'm …",
+    "Where are you from?",
+    "Do you like …?",
+    "Have you got …?"
+   ],
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "rp-003",
+   "situation": "Ask the way to the station.",
+   "rollen": [
+    "tourist",
+    "local person"
+   ],
+   "redemittel": [
+    "Excuse me, how do I get to …?",
+    "Go straight on.",
+    "Turn left / right.",
+    "It's next to / opposite …"
+   ],
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "rp-004",
+   "situation": "Plan a birthday party together.",
+   "rollen": [
+    "friend A",
+    "friend B"
+   ],
+   "redemittel": [
+    "Let's …",
+    "What about …?",
+    "Good idea!",
+    "I'm not sure. Why don't we …?"
+   ],
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "rp-005",
+   "situation": "In a clothes shop: you want to buy a new jumper.",
+   "rollen": [
+    "customer",
+    "shop assistant"
+   ],
+   "redemittel": [
+    "Can I help you?",
+    "I'm looking for …",
+    "What size are you?",
+    "Can I try it on?",
+    "I'll take it."
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "rp-006",
+   "situation": "Phone a friend and arrange to meet.",
+   "rollen": [
+    "caller",
+    "friend"
+   ],
+   "redemittel": [
+    "Hi, it's …",
+    "Are you free on …?",
+    "Shall we meet at …?",
+    "See you then!"
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "rp-007",
+   "situation": "At the doctor's: you don't feel well.",
+   "rollen": [
+    "patient",
+    "doctor"
+   ],
+   "redemittel": [
+    "What's the matter?",
+    "I've got a headache / a sore throat.",
+    "Since when …?",
+    "You should …"
+   ],
+   "stufen": [
+    6,
+    9
+   ]
+  },
+  {
+   "id": "rp-008",
+   "situation": "At the train station: buy a ticket to London.",
+   "rollen": [
+    "traveller",
+    "ticket seller"
+   ],
+   "redemittel": [
+    "A single / return ticket to …, please.",
+    "When does the next train leave?",
+    "Which platform?",
+    "Do I have to change?"
+   ],
+   "stufen": [
+    6,
+    9
+   ]
+  },
+  {
+   "id": "rp-009",
+   "situation": "At the tourist information: ask for things to do.",
+   "rollen": [
+    "tourist",
+    "assistant"
+   ],
+   "redemittel": [
+    "What can I do in …?",
+    "Is it expensive?",
+    "When does it open?",
+    "Have you got a map?"
+   ],
+   "stufen": [
+    6,
+    9
+   ]
+  },
+  {
+   "id": "rp-010",
+   "situation": "You have broken your friend's phone by accident. Tell them.",
+   "rollen": [
+    "you",
+    "friend"
+   ],
+   "redemittel": [
+    "I'm really sorry, but …",
+    "It was an accident.",
+    "I'll pay for …",
+    "Don't worry, …"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "rp-011",
+   "situation": "Your parents don't want you to go to a concert. Convince them.",
+   "rollen": [
+    "teenager",
+    "parent"
+   ],
+   "redemittel": [
+    "I really want to go because …",
+    "I promise I'll …",
+    "But what about …?",
+    "OK, but only if …"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "rp-012",
+   "situation": "Complain in a restaurant: your food is cold.",
+   "rollen": [
+    "guest",
+    "waiter / waitress"
+   ],
+   "redemittel": [
+    "Excuse me, …",
+    "I'm afraid my … is cold.",
+    "I'm sorry about that.",
+    "I'll bring you a new one."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "rp-013",
+   "situation": "Job interview for a summer job in a café.",
+   "rollen": [
+    "interviewer",
+    "applicant"
+   ],
+   "redemittel": [
+    "Tell me about yourself.",
+    "Why do you want this job?",
+    "I'm good at …",
+    "I have experience in …",
+    "When can you start?"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "rp-014",
+   "situation": "Discuss: should your class go on a trip to the city or to the mountains?",
+   "rollen": [
+    "student A (city)",
+    "student B (mountains)"
+   ],
+   "redemittel": [
+    "I think we should …",
+    "The advantage is …",
+    "I see your point, but …",
+    "Let's agree on …"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "rp-015",
+   "situation": "Hotel reception: there is a problem with your room.",
+   "rollen": [
+    "guest",
+    "receptionist"
+   ],
+   "redemittel": [
+    "I'm in room …",
+    "There's a problem with …",
+    "Could you …?",
+    "I'll send someone right away."
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "rp-016",
+   "situation": "A TV interview with a young climate activist.",
+   "rollen": [
+    "reporter",
+    "activist"
+   ],
+   "redemittel": [
+    "What made you start …?",
+    "What do you want to achieve?",
+    "What can young people do?",
+    "Thank you for the interview."
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "rp-017",
+   "situation": "Two friends disagree: one wants to go to university, the other wants to start an apprenticeship.",
+   "rollen": [
+    "friend A",
+    "friend B"
+   ],
+   "redemittel": [
+    "In my opinion …",
+    "The advantage of … is …",
+    "But don't you think …?",
+    "That's true, but …"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "rp-018",
+   "situation": "Convince your town council to build a skate park.",
+   "rollen": [
+    "student",
+    "council member"
+   ],
+   "redemittel": [
+    "We would like to suggest …",
+    "It would help young people to …",
+    "How much would it cost?",
+    "We could raise money by …"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  }
+ ]
+}

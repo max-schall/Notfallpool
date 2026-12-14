@@ -1,0 +1,31 @@
+{
+  "name": "notfallpool",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Vertretungs-Notfallpool: sofort einsetzbare Aufgaben für den Beamer",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && tsx scripts/check-dist.ts",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "npm run build && tsx scripts/e2e.ts",
+    "review": "tsx scripts/review.ts",
+    "screenshots": "tsx scripts/screenshots.ts"
+  },
+  "devDependencies": {
+    "@fontsource/andika": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "playwright-core": "^1.66.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "workbox-window": "^7.4.1",
+    "zod": "^4.6.7"
+  }
+}

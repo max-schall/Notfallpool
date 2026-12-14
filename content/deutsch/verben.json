@@ -1,0 +1,664 @@
+{
+ "id": "deutsch.verben",
+ "titel": "Verben mit Zeitformen (3. Person Singular)",
+ "fach": "deutsch",
+ "stufen": [
+  3,
+  8
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "ergaenzung steht im Satz nach dem Verb: „{Name} schreibt einen Brief.“ hilfsverb: hat/ist für das Perfekt.",
+ "items": [
+  {
+   "id": "vb-001",
+   "infinitiv": "schreiben",
+   "praesens": "schreibt",
+   "praeteritum": "schrieb",
+   "partizip": "geschrieben",
+   "hilfsverb": "hat",
+   "ergaenzung": "einen Brief",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-002",
+   "infinitiv": "lesen",
+   "praesens": "liest",
+   "praeteritum": "las",
+   "partizip": "gelesen",
+   "hilfsverb": "hat",
+   "ergaenzung": "ein Buch",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-003",
+   "infinitiv": "backen",
+   "praesens": "backt",
+   "praeteritum": "backte",
+   "partizip": "gebacken",
+   "hilfsverb": "hat",
+   "ergaenzung": "einen Kuchen",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-004",
+   "infinitiv": "spielen",
+   "praesens": "spielt",
+   "praeteritum": "spielte",
+   "partizip": "gespielt",
+   "hilfsverb": "hat",
+   "ergaenzung": "Fußball",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-005",
+   "infinitiv": "singen",
+   "praesens": "singt",
+   "praeteritum": "sang",
+   "partizip": "gesungen",
+   "hilfsverb": "hat",
+   "ergaenzung": "ein Lied",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-006",
+   "infinitiv": "malen",
+   "praesens": "malt",
+   "praeteritum": "malte",
+   "partizip": "gemalt",
+   "hilfsverb": "hat",
+   "ergaenzung": "ein Bild",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-007",
+   "infinitiv": "essen",
+   "praesens": "isst",
+   "praeteritum": "aß",
+   "partizip": "gegessen",
+   "hilfsverb": "hat",
+   "ergaenzung": "einen Apfel",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-008",
+   "infinitiv": "trinken",
+   "praesens": "trinkt",
+   "praeteritum": "trank",
+   "partizip": "getrunken",
+   "hilfsverb": "hat",
+   "ergaenzung": "einen Saft",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-009",
+   "infinitiv": "laufen",
+   "praesens": "läuft",
+   "praeteritum": "lief",
+   "partizip": "gelaufen",
+   "hilfsverb": "ist",
+   "ergaenzung": "zur Schule",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-010",
+   "infinitiv": "fahren",
+   "praesens": "fährt",
+   "praeteritum": "fuhr",
+   "partizip": "gefahren",
+   "hilfsverb": "ist",
+   "ergaenzung": "mit dem Rad nach Hause",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-011",
+   "infinitiv": "schwimmen",
+   "praesens": "schwimmt",
+   "praeteritum": "schwamm",
+   "partizip": "geschwommen",
+   "hilfsverb": "ist",
+   "ergaenzung": "im See",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-012",
+   "infinitiv": "springen",
+   "praesens": "springt",
+   "praeteritum": "sprang",
+   "partizip": "gesprungen",
+   "hilfsverb": "ist",
+   "ergaenzung": "über den Bach",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-013",
+   "infinitiv": "gehen",
+   "praesens": "geht",
+   "praeteritum": "ging",
+   "partizip": "gegangen",
+   "hilfsverb": "ist",
+   "ergaenzung": "in den Park",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-014",
+   "infinitiv": "kommen",
+   "praesens": "kommt",
+   "praeteritum": "kam",
+   "partizip": "gekommen",
+   "hilfsverb": "ist",
+   "ergaenzung": "zu spät",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-015",
+   "infinitiv": "fliegen",
+   "praesens": "fliegt",
+   "praeteritum": "flog",
+   "partizip": "geflogen",
+   "hilfsverb": "ist",
+   "ergaenzung": "nach Spanien",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-016",
+   "infinitiv": "finden",
+   "praesens": "findet",
+   "praeteritum": "fand",
+   "partizip": "gefunden",
+   "hilfsverb": "hat",
+   "ergaenzung": "einen Schlüssel",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-017",
+   "infinitiv": "helfen",
+   "praesens": "hilft",
+   "praeteritum": "half",
+   "partizip": "geholfen",
+   "hilfsverb": "hat",
+   "ergaenzung": "der Nachbarin",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-018",
+   "infinitiv": "sehen",
+   "praesens": "sieht",
+   "praeteritum": "sah",
+   "partizip": "gesehen",
+   "hilfsverb": "hat",
+   "ergaenzung": "einen Regenbogen",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-019",
+   "infinitiv": "nehmen",
+   "praesens": "nimmt",
+   "praeteritum": "nahm",
+   "partizip": "genommen",
+   "hilfsverb": "hat",
+   "ergaenzung": "den Bus",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-020",
+   "infinitiv": "geben",
+   "praesens": "gibt",
+   "praeteritum": "gab",
+   "partizip": "gegeben",
+   "hilfsverb": "hat",
+   "ergaenzung": "dem Hund Wasser",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-021",
+   "infinitiv": "bauen",
+   "praesens": "baut",
+   "praeteritum": "baute",
+   "partizip": "gebaut",
+   "hilfsverb": "hat",
+   "ergaenzung": "eine Sandburg",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-022",
+   "infinitiv": "kochen",
+   "praesens": "kocht",
+   "praeteritum": "kochte",
+   "partizip": "gekocht",
+   "hilfsverb": "hat",
+   "ergaenzung": "eine Suppe",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-023",
+   "infinitiv": "suchen",
+   "praesens": "sucht",
+   "praeteritum": "suchte",
+   "partizip": "gesucht",
+   "hilfsverb": "hat",
+   "ergaenzung": "den Ball",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-024",
+   "infinitiv": "fragen",
+   "praesens": "fragt",
+   "praeteritum": "fragte",
+   "partizip": "gefragt",
+   "hilfsverb": "hat",
+   "ergaenzung": "die Lehrerin",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-025",
+   "infinitiv": "lachen",
+   "praesens": "lacht",
+   "praeteritum": "lachte",
+   "partizip": "gelacht",
+   "hilfsverb": "hat",
+   "ergaenzung": "über den Witz",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-026",
+   "infinitiv": "rufen",
+   "praesens": "ruft",
+   "praeteritum": "rief",
+   "partizip": "gerufen",
+   "hilfsverb": "hat",
+   "ergaenzung": "nach der Katze",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-027",
+   "infinitiv": "schlafen",
+   "praesens": "schläft",
+   "praeteritum": "schlief",
+   "partizip": "geschlafen",
+   "hilfsverb": "hat",
+   "ergaenzung": "im Zelt",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-028",
+   "infinitiv": "denken",
+   "praesens": "denkt",
+   "praeteritum": "dachte",
+   "partizip": "gedacht",
+   "hilfsverb": "hat",
+   "ergaenzung": "an die Ferien",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-029",
+   "infinitiv": "bringen",
+   "praesens": "bringt",
+   "praeteritum": "brachte",
+   "partizip": "gebracht",
+   "hilfsverb": "hat",
+   "ergaenzung": "die Post",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-030",
+   "infinitiv": "werfen",
+   "praesens": "wirft",
+   "praeteritum": "warf",
+   "partizip": "geworfen",
+   "hilfsverb": "hat",
+   "ergaenzung": "den Ball",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-031",
+   "infinitiv": "fallen",
+   "praesens": "fällt",
+   "praeteritum": "fiel",
+   "partizip": "gefallen",
+   "hilfsverb": "ist",
+   "ergaenzung": "vom Fahrrad",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-032",
+   "infinitiv": "bleiben",
+   "praesens": "bleibt",
+   "praeteritum": "blieb",
+   "partizip": "geblieben",
+   "hilfsverb": "ist",
+   "ergaenzung": "zu Hause",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-033",
+   "infinitiv": "klettern",
+   "praesens": "klettert",
+   "praeteritum": "kletterte",
+   "partizip": "geklettert",
+   "hilfsverb": "ist",
+   "ergaenzung": "auf den Baum",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-034",
+   "infinitiv": "tanzen",
+   "praesens": "tanzt",
+   "praeteritum": "tanzte",
+   "partizip": "getanzt",
+   "hilfsverb": "hat",
+   "ergaenzung": "auf der Party",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-035",
+   "infinitiv": "erzählen",
+   "praesens": "erzählt",
+   "praeteritum": "erzählte",
+   "partizip": "erzählt",
+   "hilfsverb": "hat",
+   "ergaenzung": "eine Geschichte",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-036",
+   "infinitiv": "vergessen",
+   "praesens": "vergisst",
+   "praeteritum": "vergaß",
+   "partizip": "vergessen",
+   "hilfsverb": "hat",
+   "ergaenzung": "die Hausaufgaben",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-037",
+   "infinitiv": "gewinnen",
+   "praesens": "gewinnt",
+   "praeteritum": "gewann",
+   "partizip": "gewonnen",
+   "hilfsverb": "hat",
+   "ergaenzung": "das Spiel",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-038",
+   "infinitiv": "verlieren",
+   "praesens": "verliert",
+   "praeteritum": "verlor",
+   "partizip": "verloren",
+   "hilfsverb": "hat",
+   "ergaenzung": "den Schal",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-039",
+   "infinitiv": "beginnen",
+   "praesens": "beginnt",
+   "praeteritum": "begann",
+   "partizip": "begonnen",
+   "hilfsverb": "hat",
+   "ergaenzung": "mit dem Training",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-040",
+   "infinitiv": "schneiden",
+   "praesens": "schneidet",
+   "praeteritum": "schnitt",
+   "partizip": "geschnitten",
+   "hilfsverb": "hat",
+   "ergaenzung": "das Brot",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-041",
+   "infinitiv": "tragen",
+   "praesens": "trägt",
+   "praeteritum": "trug",
+   "partizip": "getragen",
+   "hilfsverb": "hat",
+   "ergaenzung": "die Tasche",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-042",
+   "infinitiv": "sprechen",
+   "praesens": "spricht",
+   "praeteritum": "sprach",
+   "partizip": "gesprochen",
+   "hilfsverb": "hat",
+   "ergaenzung": "mit dem Trainer",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-043",
+   "infinitiv": "treffen",
+   "praesens": "trifft",
+   "praeteritum": "traf",
+   "partizip": "getroffen",
+   "hilfsverb": "hat",
+   "ergaenzung": "eine Freundin",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-044",
+   "infinitiv": "wachsen",
+   "praesens": "wächst",
+   "praeteritum": "wuchs",
+   "partizip": "gewachsen",
+   "hilfsverb": "ist",
+   "ergaenzung": "einen Zentimeter",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-045",
+   "infinitiv": "reiten",
+   "praesens": "reitet",
+   "praeteritum": "ritt",
+   "partizip": "geritten",
+   "hilfsverb": "ist",
+   "ergaenzung": "durch den Wald",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-046",
+   "infinitiv": "pflanzen",
+   "praesens": "pflanzt",
+   "praeteritum": "pflanzte",
+   "partizip": "gepflanzt",
+   "hilfsverb": "hat",
+   "ergaenzung": "einen Baum",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-047",
+   "infinitiv": "waschen",
+   "praesens": "wäscht",
+   "praeteritum": "wusch",
+   "partizip": "gewaschen",
+   "hilfsverb": "hat",
+   "ergaenzung": "das Auto",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-048",
+   "infinitiv": "wissen",
+   "praesens": "weiß",
+   "praeteritum": "wusste",
+   "partizip": "gewusst",
+   "hilfsverb": "hat",
+   "ergaenzung": "die Antwort",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-049",
+   "infinitiv": "ziehen",
+   "praesens": "zieht",
+   "praeteritum": "zog",
+   "partizip": "gezogen",
+   "hilfsverb": "hat",
+   "ergaenzung": "den Schlitten",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "vb-050",
+   "infinitiv": "holen",
+   "praesens": "holt",
+   "praeteritum": "holte",
+   "partizip": "geholt",
+   "hilfsverb": "hat",
+   "ergaenzung": "Brötchen",
+   "stufen": [
+    3,
+    8
+   ]
+  }
+ ]
+}

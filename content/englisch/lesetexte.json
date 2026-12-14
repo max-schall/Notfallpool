@@ -1,0 +1,763 @@
+{
+ "id": "englisch.lesetexte",
+ "titel": "Reading texts with questions",
+ "fach": "englisch",
+ "stufen": [
+  5,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Texte (für diese Sammlung neu geschrieben, britisches Englisch)",
+ "hinweis": "Absätze als Liste. {name}/{name2} werden durch zufällige Vornamen ersetzt. vokabeln = Worthilfen, die unter dem Text stehen.",
+ "items": [
+  {
+   "id": "elt-001",
+   "titel": "My New School",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Hi! My name is {name}. I'm eleven years old and I live in a small town with my mum, my dad and my little brother. We have got a dog. His name is Biscuit.",
+    "Last month I started at a new school. On my first day I was very nervous. I didn't know anybody. But then somebody in my class came over and said hello: {name2}. Now we are best friends.",
+    "My favourite subject is art because I love drawing. I don't like Maths very much, but my Maths teacher is really funny. After school I often play football in the park."
+   ],
+   "fragen": [
+    {
+     "frage": "How old is {name}?",
+     "antwort": "{name} is eleven years old."
+    },
+    {
+     "frage": "What is the dog's name?",
+     "antwort": "His name is Biscuit."
+    },
+    {
+     "frage": "How did {name} feel on the first day?",
+     "antwort": "{name} was very nervous."
+    },
+    {
+     "frage": "Who is {name}'s best friend?",
+     "antwort": "{name2} is {name}'s best friend."
+    },
+    {
+     "frage": "What is {name}'s favourite subject? Why?",
+     "antwort": "Art, because {name} loves drawing."
+    }
+   ],
+   "vokabeln": [
+    "nervous = nervös",
+    "anybody = irgendjemand",
+    "subject = Schulfach"
+   ]
+  },
+  {
+   "id": "elt-002",
+   "titel": "A Day at the Seaside",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "It is a hot day in July. The Taylor family are at the seaside. Mr Taylor is reading a newspaper under a big umbrella. Mrs Taylor is swimming in the sea.",
+    "The twins, Amy and Josh, are building a sandcastle. Amy is getting water in a bucket. Josh is looking for shells to put on the castle.",
+    "Suddenly a big wave comes and destroys the sandcastle! Josh is angry, but Amy laughs. “Let's build a bigger one,” she says. In the afternoon the family eat ice cream and watch the boats."
+   ],
+   "fragen": [
+    {
+     "frage": "Where are the Taylors?",
+     "antwort": "They are at the seaside."
+    },
+    {
+     "frage": "What is Mr Taylor doing?",
+     "antwort": "He is reading a newspaper under a big umbrella."
+    },
+    {
+     "frage": "What are the twins building?",
+     "antwort": "They are building a sandcastle."
+    },
+    {
+     "frage": "What happens to the sandcastle?",
+     "antwort": "A big wave destroys it."
+    },
+    {
+     "frage": "What does the family do in the afternoon?",
+     "antwort": "They eat ice cream and watch the boats."
+    }
+   ],
+   "vokabeln": [
+    "seaside = Meer, Küste",
+    "bucket = Eimer",
+    "shell = Muschel",
+    "wave = Welle"
+   ]
+  },
+  {
+   "id": "elt-003",
+   "titel": "Pets in Britain",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Many families in Britain have got a pet. The most popular pets are dogs and cats. But some people have got rabbits, guinea pigs, birds or fish.",
+    "A pet needs a lot of care. You must give it food and fresh water every day. Dogs need long walks, and cats like to play. Rabbits and guinea pigs need a big cage and some time outside.",
+    "Pets are good friends. They can make people happy. But before you buy a pet, think about it carefully: Have you got enough time? Who looks after the pet when you are on holiday?"
+   ],
+   "fragen": [
+    {
+     "frage": "What are the most popular pets in Britain?",
+     "antwort": "Dogs and cats."
+    },
+    {
+     "frage": "What must you give your pet every day?",
+     "antwort": "Food and fresh water."
+    },
+    {
+     "frage": "What do dogs need?",
+     "antwort": "They need long walks."
+    },
+    {
+     "frage": "Why are pets good friends?",
+     "antwort": "They can make people happy."
+    },
+    {
+     "frage": "Which questions should you think about before you buy a pet?",
+     "antwort": "Have you got enough time? Who looks after the pet when you are on holiday?"
+    }
+   ],
+   "vokabeln": [
+    "pet = Haustier",
+    "care = Pflege",
+    "cage = Käfig",
+    "to look after = sich kümmern um"
+   ]
+  },
+  {
+   "id": "elt-004",
+   "titel": "The Lost Phone",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "On Saturday morning {name} went to the market with Grandma. They bought apples, cheese and flowers. Then they sat in a café and had hot chocolate.",
+    "When they got home, {name} wanted to send a message to a friend. But where was the phone? It wasn't in the bag and it wasn't in the jacket. {name} looked everywhere.",
+    "“Let's go back to the café,” said Grandma. The waiter smiled when they came in. “Are you looking for this?” he asked and held up the phone. {name} was very happy and said thank you three times."
+   ],
+   "fragen": [
+    {
+     "frage": "Where did {name} go on Saturday morning?",
+     "antwort": "{name} went to the market with Grandma."
+    },
+    {
+     "frage": "What did they buy?",
+     "antwort": "Apples, cheese and flowers."
+    },
+    {
+     "frage": "What did they drink in the café?",
+     "antwort": "Hot chocolate."
+    },
+    {
+     "frage": "What was the problem?",
+     "antwort": "{name} couldn't find the phone."
+    },
+    {
+     "frage": "Who had the phone?",
+     "antwort": "The waiter in the café."
+    }
+   ],
+   "vokabeln": [
+    "market = Markt",
+    "waiter = Kellner",
+    "everywhere = überall"
+   ]
+  },
+  {
+   "id": "elt-005",
+   "titel": "London",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "London is the capital of the United Kingdom. About nine million people live there. It is one of the biggest cities in Europe.",
+    "The River Thames flows through the city. There are many famous bridges, for example Tower Bridge. Big Ben is the name of the large bell in the clock tower next to the Houses of Parliament.",
+    "Tourists love the red double-decker buses and the black cabs. You can also travel on the Underground. Londoners call it “the Tube”. In London there are many museums, and a lot of them are free."
+   ],
+   "fragen": [
+    {
+     "frage": "What is London?",
+     "antwort": "It is the capital of the United Kingdom."
+    },
+    {
+     "frage": "How many people live in London?",
+     "antwort": "About nine million."
+    },
+    {
+     "frage": "What is the name of the river?",
+     "antwort": "The River Thames."
+    },
+    {
+     "frage": "What is Big Ben?",
+     "antwort": "The large bell in the clock tower next to the Houses of Parliament."
+    },
+    {
+     "frage": "What do Londoners call the Underground?",
+     "antwort": "“The Tube”."
+    }
+   ],
+   "vokabeln": [
+    "capital = Hauptstadt",
+    "to flow = fließen",
+    "bell = Glocke",
+    "double-decker = Doppeldecker"
+   ]
+  },
+  {
+   "id": "elt-006",
+   "titel": "A Birthday Surprise",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Next Friday is Dad's birthday. {name} and {name2} want to make a surprise for him. They are going to bake a chocolate cake. Mum is going to help them.",
+    "{name2} is going to make a birthday card. {name} is going to buy balloons with pocket money. They are going to hide everything in the garage.",
+    "On Friday evening Dad comes home from work. The living room is dark. Suddenly the light goes on and everybody shouts “Happy birthday!”. Dad is very surprised. “This is the best birthday ever,” he says."
+   ],
+   "fragen": [
+    {
+     "frage": "When is Dad's birthday?",
+     "antwort": "Next Friday."
+    },
+    {
+     "frage": "What are they going to bake?",
+     "antwort": "A chocolate cake."
+    },
+    {
+     "frage": "What is {name2} going to make?",
+     "antwort": "A birthday card."
+    },
+    {
+     "frage": "Where are they going to hide everything?",
+     "antwort": "In the garage."
+    },
+    {
+     "frage": "What does Dad say?",
+     "antwort": "“This is the best birthday ever.”"
+    }
+   ],
+   "vokabeln": [
+    "surprise = Überraschung",
+    "pocket money = Taschengeld",
+    "to hide = verstecken"
+   ]
+  },
+  {
+   "id": "elt-007",
+   "titel": "The School Trip to York",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "Last spring our class went on a school trip to York, a historic city in the north of England. We travelled by train, and the journey took about two hours.",
+    "York has a long history. The Romans built a fort there almost 2,000 years ago, and later the Vikings lived in the town. Today you can still walk on the old city walls. From the top you have a great view of York Minster, the city's huge cathedral.",
+    "The highlight for most of us was a museum about the Vikings. We learned how people lived, what they ate and how they built their houses. There were even smells from the past – some of them were not very nice!",
+    "In the evening we stayed in a youth hostel. Nobody wanted to sleep, of course. On the train back home everybody agreed: it was the best trip we had ever had."
+   ],
+   "fragen": [
+    {
+     "frage": "Where is York?",
+     "antwort": "In the north of England."
+    },
+    {
+     "frage": "Who lived in York in the past?",
+     "antwort": "The Romans and later the Vikings."
+    },
+    {
+     "frage": "What can you see from the city walls?",
+     "antwort": "York Minster, the city's huge cathedral."
+    },
+    {
+     "frage": "What was the highlight of the trip for most students?",
+     "antwort": "The museum about the Vikings."
+    },
+    {
+     "frage": "Find the word in the text that means “Jugendherberge”.",
+     "antwort": "youth hostel"
+    }
+   ],
+   "vokabeln": [
+    "historic = historisch",
+    "fort = Festung",
+    "cathedral = Kathedrale, Münster",
+    "highlight = Höhepunkt"
+   ]
+  },
+  {
+   "id": "elt-008",
+   "titel": "Too Much Screen Time?",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "Many teenagers spend several hours a day in front of a screen. They chat with friends, watch videos, play games or do research for school. Smartphones have become a normal part of life.",
+    "Screens can be very useful. You can stay in contact with friends who live far away, learn new things and be creative. But there are also problems. People who look at a screen late in the evening often sleep badly. Some teenagers feel stressed when they get lots of messages, and others compare themselves with people on social media.",
+    "Experts give some simple tips: Put your phone away an hour before you go to bed. Turn off notifications when you do your homework. And plan some time every day without a screen – for sport, music or meeting friends in real life."
+   ],
+   "fragen": [
+    {
+     "frage": "What do teenagers do on screens? Name three things.",
+     "antwort": "They chat, watch videos, play games, do research for school."
+    },
+    {
+     "frage": "Name two advantages of screens from the text.",
+     "antwort": "Stay in contact with friends far away, learn new things, be creative."
+    },
+    {
+     "frage": "Why can screens be bad in the evening?",
+     "antwort": "People who look at a screen late often sleep badly."
+    },
+    {
+     "frage": "What tips do experts give?",
+     "antwort": "Put the phone away an hour before bed, turn off notifications during homework, plan time without a screen."
+    },
+    {
+     "frage": "How much screen time do you think is OK? Give a reason.",
+     "antwort": "Eigene Meinung mit Begründung."
+    }
+   ],
+   "vokabeln": [
+    "several = mehrere",
+    "to compare = vergleichen",
+    "notification = Benachrichtigung"
+   ]
+  },
+  {
+   "id": "elt-009",
+   "titel": "The New Neighbour",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "When {name} looked out of the window on Sunday morning, a removal van was parked in front of the house next door. Two men were carrying boxes, and a girl of about thirteen was standing in the garden with a cat basket.",
+    "“We've got new neighbours,” {name} told Mum. “Why don't you go and say hello?” Mum suggested. {name} wasn't sure. What if the girl wasn't friendly?",
+    "In the afternoon {name} finally went over. The girl's name was Amira. Her family had moved from Manchester, and she didn't know anybody in the town yet. She was a bit shy at first, but when she found out that {name} also loved skateboarding, she smiled.",
+    "Since that day they have met almost every afternoon at the skate park. Amira has already taught {name} two new tricks."
+   ],
+   "fragen": [
+    {
+     "frage": "What did {name} see on Sunday morning?",
+     "antwort": "A removal van in front of the house next door, men carrying boxes and a girl with a cat basket."
+    },
+    {
+     "frage": "Why wasn't {name} sure about saying hello?",
+     "antwort": "{name} was worried that the girl wasn't friendly."
+    },
+    {
+     "frage": "Where did Amira's family come from?",
+     "antwort": "From Manchester."
+    },
+    {
+     "frage": "What do {name} and Amira have in common?",
+     "antwort": "They both love skateboarding."
+    },
+    {
+     "frage": "Which tense is used in the last paragraph? Why?",
+     "antwort": "Present perfect – the action started in the past and continues until now."
+    }
+   ],
+   "vokabeln": [
+    "removal van = Umzugswagen",
+    "to suggest = vorschlagen",
+    "shy = schüchtern"
+   ]
+  },
+  {
+   "id": "elt-010",
+   "titel": "Wildlife in the City",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "When we think of wild animals, we usually imagine forests, mountains or the sea. But many wild animals have discovered that cities can be a good place to live.",
+    "Foxes are a common sight in many British and German cities. They find food in rubbish bins and can hide in gardens, parks and under sheds. Birds like peregrine falcons nest on tall buildings and churches, because they look a bit like the cliffs where these birds normally live.",
+    "Cities are often warmer than the countryside, and there is food all year round. But city life is also dangerous: busy roads, noise and light at night can cause problems for animals.",
+    "You can help wildlife where you live. Plant flowers for bees, put up a bird box or leave a small hole in your fence so that hedgehogs can move from garden to garden."
+   ],
+   "fragen": [
+    {
+     "frage": "Why do some wild animals live in cities?",
+     "antwort": "Cities are warmer and there is food all year round."
+    },
+    {
+     "frage": "Where do foxes find food?",
+     "antwort": "In rubbish bins."
+    },
+    {
+     "frage": "Why do peregrine falcons nest on tall buildings?",
+     "antwort": "They look a bit like the cliffs where these birds normally live."
+    },
+    {
+     "frage": "What dangers are there for animals in cities?",
+     "antwort": "Busy roads, noise and light at night."
+    },
+    {
+     "frage": "How can you help wildlife? Name two ideas.",
+     "antwort": "Plant flowers for bees, put up a bird box, leave a hole in the fence for hedgehogs."
+    }
+   ],
+   "vokabeln": [
+    "to imagine = sich vorstellen",
+    "common = häufig",
+    "peregrine falcon = Wanderfalke",
+    "cliff = Klippe",
+    "hedgehog = Igel"
+   ]
+  },
+  {
+   "id": "elt-011",
+   "titel": "A Rainy Day Adventure",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "It had been raining all week, and {name} was bored. There was nothing on TV, and {name2} was away at a football camp. So {name} decided to explore the attic.",
+    "The attic was dark and dusty. Old boxes stood in every corner. In one of them {name} found a pile of letters tied together with a red ribbon. They were written by Great-grandma, who had come to England from Jamaica in the 1950s.",
+    "The letters told the story of her long journey by ship, her first cold winter and her job as a nurse in a big hospital. She described how strange everything felt at first – and how she slowly made friends.",
+    "That evening {name} showed the letters to Dad. They read them together for hours. “I never knew all this,” Dad said quietly. It turned out to be the most interesting rainy day ever."
+   ],
+   "fragen": [
+    {
+     "frage": "Why was {name} bored?",
+     "antwort": "It had been raining all week, there was nothing on TV and {name2} was away."
+    },
+    {
+     "frage": "What did {name} find in the attic?",
+     "antwort": "A pile of old letters tied with a red ribbon."
+    },
+    {
+     "frage": "Who wrote the letters?",
+     "antwort": "Great-grandma, who came to England from Jamaica in the 1950s."
+    },
+    {
+     "frage": "What did the letters tell about? Name two things.",
+     "antwort": "Her journey by ship, her first cold winter, her job as a nurse, making friends."
+    },
+    {
+     "frage": "How did Dad react?",
+     "antwort": "He read the letters with {name} for hours and said he never knew all this."
+    }
+   ],
+   "vokabeln": [
+    "attic = Dachboden",
+    "dusty = staubig",
+    "ribbon = Band, Schleife",
+    "to turn out = sich herausstellen"
+   ]
+  },
+  {
+   "id": "elt-012",
+   "titel": "Teen Jobs",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "In Britain, many teenagers earn some pocket money with a part-time job. Popular jobs are delivering newspapers, babysitting, walking dogs or helping in a café at the weekend.",
+    "There are rules to protect young people. Children under 13 are generally not allowed to work. Teenagers who are 13 or older may only work a few hours a week, and never during school hours or late at night.",
+    "A part-time job can teach you a lot: you learn to be on time, to be responsible and to deal with money. Some teenagers also find out what they want to do later in life.",
+    "However, school should always come first. If a job makes you too tired to do your homework, it might be time to work fewer hours."
+   ],
+   "fragen": [
+    {
+     "frage": "Name three popular part-time jobs for teenagers.",
+     "antwort": "Delivering newspapers, babysitting, walking dogs, helping in a café."
+    },
+    {
+     "frage": "What is the rule for children under 13?",
+     "antwort": "They are generally not allowed to work."
+    },
+    {
+     "frage": "When are teenagers not allowed to work?",
+     "antwort": "During school hours or late at night."
+    },
+    {
+     "frage": "What can teenagers learn from a job?",
+     "antwort": "To be on time, to be responsible, to deal with money."
+    },
+    {
+     "frage": "What should you do if a job makes you too tired?",
+     "antwort": "Work fewer hours."
+    }
+   ],
+   "vokabeln": [
+    "part-time job = Nebenjob",
+    "to deliver = liefern, austragen",
+    "responsible = verantwortungsbewusst",
+    "however = jedoch"
+   ]
+  },
+  {
+   "id": "elt-013",
+   "titel": "The Plastic Problem",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "Plastic is everywhere: in our packaging, our clothes, our phones and even our toothbrushes. It is cheap, light and strong – and that is exactly the problem. Most plastic does not break down naturally. A plastic bottle that ends up in the sea may stay there for hundreds of years.",
+    "Every year, millions of tonnes of plastic waste end up in rivers and oceans. Sea animals often mistake plastic for food, and many of them die. Over time, larger pieces break into tiny particles called microplastics, which have been found almost everywhere, from deep oceans to Arctic ice.",
+    "Many countries have taken action. Single-use plastic bags, straws and cutlery have been banned or taxed in several places, including the European Union. Some supermarkets now sell food without packaging, and deposit systems encourage people to return bottles.",
+    "But laws alone are not enough. Each of us can make a difference by refusing unnecessary packaging, reusing what we can and recycling correctly."
+   ],
+   "fragen": [
+    {
+     "frage": "Why is plastic so popular?",
+     "antwort": "It is cheap, light and strong."
+    },
+    {
+     "frage": "Why is plastic a problem in the sea?",
+     "antwort": "It does not break down naturally and stays for hundreds of years; animals mistake it for food."
+    },
+    {
+     "frage": "What are microplastics?",
+     "antwort": "Tiny particles that larger pieces of plastic break into."
+    },
+    {
+     "frage": "What actions have countries taken?",
+     "antwort": "Banning or taxing single-use plastic bags, straws and cutlery; deposit systems."
+    },
+    {
+     "frage": "What can individuals do? Do you agree that laws are not enough? Explain.",
+     "antwort": "Refuse unnecessary packaging, reuse, recycle – plus own opinion."
+    }
+   ],
+   "vokabeln": [
+    "packaging = Verpackung",
+    "to break down = sich zersetzen",
+    "to mistake for = verwechseln mit",
+    "single-use = Einweg-",
+    "to ban = verbieten",
+    "deposit = Pfand"
+   ]
+  },
+  {
+   "id": "elt-014",
+   "titel": "Should School Start Later?",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "In many countries, school starts at around eight o'clock. For a lot of teenagers this is a real struggle. Scientists have found that during puberty the body clock changes: teenagers naturally feel tired later in the evening and find it harder to get up early.",
+    "Some schools have experimented with a later start, for example at nine o'clock. Supporters say that students are more awake, concentrate better and are in a better mood. Some studies also suggest that grades can improve when students get more sleep.",
+    "Critics point out that a later start also means a later end. This could make it difficult for students to do sports, have part-time jobs or help their families in the afternoon. Parents who work might also have problems if their children leave the house later.",
+    "There is no simple answer. But many experts agree that teenagers need eight to ten hours of sleep – and most of them get far less."
+   ],
+   "fragen": [
+    {
+     "frage": "Why is an early start difficult for teenagers?",
+     "antwort": "During puberty the body clock changes; teenagers feel tired later and find it harder to get up early."
+    },
+    {
+     "frage": "What are the arguments for a later start?",
+     "antwort": "Students are more awake, concentrate better, are in a better mood; grades can improve."
+    },
+    {
+     "frage": "What are the arguments against it?",
+     "antwort": "School ends later – problems with sports, jobs, helping families; problems for working parents."
+    },
+    {
+     "frage": "How much sleep do teenagers need according to experts?",
+     "antwort": "Eight to ten hours."
+    },
+    {
+     "frage": "What is your opinion? Write two sentences with reasons.",
+     "antwort": "Eigene Meinung."
+    }
+   ],
+   "vokabeln": [
+    "struggle = Kampf, Mühe",
+    "body clock = innere Uhr",
+    "supporter = Befürworter",
+    "critic = Kritiker"
+   ]
+  },
+  {
+   "id": "elt-015",
+   "titel": "The Interview",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "{name} checked the time again: 3:55 pm. In five minutes the interview for the summer job at the outdoor centre would begin. {name} had prepared for days, practised answers with a friend and even ironed a shirt.",
+    "The manager, a tall woman with a friendly smile, led {name} into a small office. “So, why do you want to work with us?” she asked. For a terrible second {name}'s mind went blank. Then {name} remembered the advice of a teacher: be honest and give an example.",
+    "{name} talked about the weekends spent helping at the local sports club, about organising games for younger children and about staying calm when a boy once got lost in the woods during a club trip. The manager listened carefully and made notes.",
+    "Two days later the phone rang. “We were impressed by your experience,” the manager said. “When can you start?”"
+   ],
+   "fragen": [
+    {
+     "frage": "What had {name} done to prepare for the interview?",
+     "antwort": "Prepared for days, practised answers with a friend and ironed a shirt."
+    },
+    {
+     "frage": "What happened when the manager asked the first question?",
+     "antwort": "{name}'s mind went blank for a second."
+    },
+    {
+     "frage": "What advice did {name} remember?",
+     "antwort": "Be honest and give an example."
+    },
+    {
+     "frage": "Which experiences did {name} talk about?",
+     "antwort": "Helping at the sports club, organising games for children, staying calm when a boy got lost."
+    },
+    {
+     "frage": "What can you learn from this story for your own job interviews?",
+     "antwort": "For example: prepare well, stay calm, give real examples."
+    }
+   ],
+   "vokabeln": [
+    "to iron = bügeln",
+    "mind went blank = hatte ein Blackout",
+    "advice = Rat(schlag)",
+    "impressed = beeindruckt"
+   ]
+  },
+  {
+   "id": "elt-016",
+   "titel": "Fast Fashion",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "A T-shirt for five euros, a pair of jeans for fifteen: clothes have never been cheaper. Many fashion companies bring out new collections every few weeks. This business model is called “fast fashion”.",
+    "But cheap clothes have hidden costs. Producing a single pair of jeans can use thousands of litres of water, much of it for growing cotton. Many garments are made in countries where factory workers earn very low wages and sometimes work in unsafe conditions.",
+    "Because clothes are so cheap, people buy more and wear them less. Huge amounts of textiles are thrown away every year, and only a small part of them is recycled into new clothes.",
+    "What can consumers do? Buying fewer but better clothes, shopping second-hand, swapping with friends and repairing things instead of throwing them away are good starting points. Some people also look for labels that promise fair wages and more environmentally friendly production."
+   ],
+   "fragen": [
+    {
+     "frage": "What is “fast fashion”?",
+     "antwort": "A business model in which companies bring out new collections every few weeks and sell cheap clothes."
+    },
+    {
+     "frage": "Why does producing jeans use a lot of water?",
+     "antwort": "Much of the water is needed to grow cotton."
+    },
+    {
+     "frage": "What problems do factory workers sometimes have?",
+     "antwort": "Very low wages and unsafe working conditions."
+    },
+    {
+     "frage": "What happens to many old clothes?",
+     "antwort": "They are thrown away; only a small part is recycled."
+    },
+    {
+     "frage": "Which of the ideas in the last paragraph could you try? Explain.",
+     "antwort": "Eigene Antwort."
+    }
+   ],
+   "vokabeln": [
+    "hidden = versteckt",
+    "garment = Kleidungsstück",
+    "wage = Lohn",
+    "consumer = Verbraucher/in",
+    "to swap = tauschen"
+   ]
+  },
+  {
+   "id": "elt-017",
+   "titel": "Volunteering",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "Every Saturday morning, sixteen-year-old {name} spends three hours at the local food bank. Together with other volunteers, {name} sorts donated food, packs boxes and hands them out to families who need support.",
+    "“At first I did it because I needed volunteering hours for a school project,” {name} explains. “But now I really enjoy it. You meet so many different people, and you see that small things can make a big difference.”",
+    "Volunteering is popular among young people in Britain and Germany. Teenagers help in animal shelters, coach children's sports teams, read to elderly people or take part in clean-up campaigns in parks and on beaches.",
+    "Studies suggest that volunteering is good not only for the community but also for the volunteers themselves. They gain confidence, learn to work in a team and develop skills that are useful in their future careers. Many employers also value this kind of experience."
+   ],
+   "fragen": [
+    {
+     "frage": "What does {name} do at the food bank?",
+     "antwort": "Sorts donated food, packs boxes and hands them out to families."
+    },
+    {
+     "frage": "Why did {name} start volunteering?",
+     "antwort": "{name} needed volunteering hours for a school project."
+    },
+    {
+     "frage": "Why does {name} enjoy it now?",
+     "antwort": "You meet many different people and see that small things make a big difference."
+    },
+    {
+     "frage": "Name three other ways young people volunteer.",
+     "antwort": "Animal shelters, coaching sports teams, reading to elderly people, clean-up campaigns."
+    },
+    {
+     "frage": "How do volunteers themselves benefit?",
+     "antwort": "They gain confidence, learn teamwork and develop useful skills."
+    }
+   ],
+   "vokabeln": [
+    "food bank = Tafel",
+    "volunteer = Freiwillige/r",
+    "donated = gespendet",
+    "elderly = ältere",
+    "confidence = Selbstvertrauen"
+   ]
+  },
+  {
+   "id": "elt-018",
+   "titel": "Digital Footprints",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "Everything you do online leaves a trace: the photos you post, the comments you write, the videos you like and the websites you visit. Together, these traces form your “digital footprint”.",
+    "Some of this information is visible to everyone. A funny photo from a party might seem harmless today, but it could still be found years later – for example by a future employer. Other data is collected in the background by apps and websites, often to show you personalised adverts.",
+    "The good news is that you can control a large part of your footprint. Check the privacy settings of your accounts regularly. Think before you post: would you be happy if your teacher, your grandparents or a future boss saw this? Use strong passwords and don't share personal information such as your address or phone number publicly.",
+    "A digital footprint is not only a risk. It can also be positive: a blog about your hobby, a school project you published or voluntary work you share can show others what you are good at."
+   ],
+   "fragen": [
+    {
+     "frage": "What is a digital footprint?",
+     "antwort": "The traces you leave online – photos, comments, likes, websites you visit."
+    },
+    {
+     "frage": "Why can an old party photo be a problem?",
+     "antwort": "It could be found years later, for example by a future employer."
+    },
+    {
+     "frage": "Why do apps and websites collect data?",
+     "antwort": "Often to show personalised adverts."
+    },
+    {
+     "frage": "Name three tips to control your footprint.",
+     "antwort": "Check privacy settings, think before you post, use strong passwords, don't share personal information publicly."
+    },
+    {
+     "frage": "How can a digital footprint be positive?",
+     "antwort": "A blog, a published school project or shared voluntary work can show what you are good at."
+    }
+   ],
+   "vokabeln": [
+    "trace = Spur",
+    "harmless = harmlos",
+    "privacy settings = Datenschutzeinstellungen",
+    "publicly = öffentlich"
+   ]
+  }
+ ]
+}

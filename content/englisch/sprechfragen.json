@@ -1,0 +1,301 @@
+{
+ "id": "englisch.sprechfragen",
+ "titel": "Speaking questions",
+ "fach": "englisch",
+ "stufen": [
+  3,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "items": [
+  {
+   "id": "sq-001",
+   "frage": "What's your name?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-002",
+   "frage": "How old are you?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-003",
+   "frage": "What's your favourite colour?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-004",
+   "frage": "Have you got a pet?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-005",
+   "frage": "What's your favourite animal?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-006",
+   "frage": "Can you swim?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-007",
+   "frage": "What's your favourite food?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-008",
+   "frage": "Where do you live?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-009",
+   "frage": "When is your birthday?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-010",
+   "frage": "Have you got any brothers or sisters?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-011",
+   "frage": "What's your favourite day of the week?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-012",
+   "frage": "What colour are your shoes?",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "sq-013",
+   "frage": "What do you usually do after school?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-014",
+   "frage": "What's your favourite subject? Why?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-015",
+   "frage": "What did you do last weekend?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-016",
+   "frage": "What are you going to do in the holidays?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-017",
+   "frage": "What's your favourite film or series?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-018",
+   "frage": "Who is your favourite singer or band?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-019",
+   "frage": "What time do you get up on school days?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-020",
+   "frage": "What do you have for breakfast?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-021",
+   "frage": "Which sport do you like?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-022",
+   "frage": "What's the best present you've ever got?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-023",
+   "frage": "Where would you like to go on holiday?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-024",
+   "frage": "What do you like about your town?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "sq-025",
+   "frage": "Have you ever been abroad? Where?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-026",
+   "frage": "What would you do with a million euros?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-027",
+   "frage": "What job would you like to do in the future?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-028",
+   "frage": "What is the most interesting place you have ever visited?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-029",
+   "frage": "How much time do you spend online every day?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-030",
+   "frage": "What makes a good friend?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-031",
+   "frage": "If you could meet a famous person, who would it be?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-032",
+   "frage": "What is something you are proud of?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-033",
+   "frage": "Which three things would you take to a desert island?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-034",
+   "frage": "What's the best advice you have ever got?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-035",
+   "frage": "Should students wear school uniforms? Why or why not?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sq-036",
+   "frage": "What would you change about your school?",
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

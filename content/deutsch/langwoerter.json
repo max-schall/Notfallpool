@@ -1,0 +1,253 @@
+{
+ "id": "deutsch.langwoerter",
+ "titel": "Lange Wörter für Wortspiele",
+ "fach": "deutsch",
+ "stufen": [
+  2,
+  7
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "lw-001",
+   "wort": "Fußballweltmeisterschaft",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-002",
+   "wort": "Schokoladenkuchen",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-003",
+   "wort": "Weihnachtsmarkt",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-004",
+   "wort": "Sonnenblumenfeld",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-005",
+   "wort": "Feuerwehrauto",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-006",
+   "wort": "Regenbogenfarben",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-007",
+   "wort": "Geburtstagsgeschenk",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-008",
+   "wort": "Klassenzimmertür",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-009",
+   "wort": "Kinderspielplatz",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-010",
+   "wort": "Schmetterlingsflügel",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-011",
+   "wort": "Erdbeermarmelade",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-012",
+   "wort": "Taschenlampenbatterie",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-013",
+   "wort": "Wassermelone",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-014",
+   "wort": "Abenteuerspielplatz",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-015",
+   "wort": "Straßenbahnhaltestelle",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-016",
+   "wort": "Sommerferien",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-017",
+   "wort": "Zahnbürste",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-018",
+   "wort": "Kartoffelsalat",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-019",
+   "wort": "Apfelbaumplantage",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-020",
+   "wort": "Bananenschale",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-021",
+   "wort": "Fahrradklingel",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-022",
+   "wort": "Gummibärchen",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-023",
+   "wort": "Hausaufgabenheft",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-024",
+   "wort": "Kuscheltier",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-025",
+   "wort": "Lieblingsbuch",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-026",
+   "wort": "Mittagessen",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-027",
+   "wort": "Nachmittagspause",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-028",
+   "wort": "Ostereiersuche",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-029",
+   "wort": "Pausenbrot",
+   "stufen": [
+    2,
+    7
+   ]
+  },
+  {
+   "id": "lw-030",
+   "wort": "Riesenradfahrt",
+   "stufen": [
+    2,
+    7
+   ]
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "deutsch.aktivpassiv",
+ "titel": "Aktiv- und Passivsätze",
+ "fach": "deutsch",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "ap-001",
+   "aktiv": "Der Hausmeister repariert die Heizung.",
+   "passiv": "Die Heizung wird vom Hausmeister repariert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-002",
+   "aktiv": "Die Lehrerin korrigiert die Arbeiten.",
+   "passiv": "Die Arbeiten werden von der Lehrerin korrigiert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-003",
+   "aktiv": "Der Bäcker backt das Brot.",
+   "passiv": "Das Brot wird vom Bäcker gebacken.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-004",
+   "aktiv": "Die Feuerwehr löscht den Brand.",
+   "passiv": "Der Brand wird von der Feuerwehr gelöscht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-005",
+   "aktiv": "Die Kinder schmücken den Klassenraum.",
+   "passiv": "Der Klassenraum wird von den Kindern geschmückt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-006",
+   "aktiv": "Der Postbote bringt die Briefe.",
+   "passiv": "Die Briefe werden vom Postboten gebracht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-007",
+   "aktiv": "Die Gärtnerin pflanzt die Bäume.",
+   "passiv": "Die Bäume werden von der Gärtnerin gepflanzt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-008",
+   "aktiv": "Der Koch schneidet das Gemüse.",
+   "passiv": "Das Gemüse wird vom Koch geschnitten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-009",
+   "aktiv": "Die Polizei sucht den Dieb.",
+   "passiv": "Der Dieb wird von der Polizei gesucht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-010",
+   "aktiv": "Der Arzt untersucht die Patientin.",
+   "passiv": "Die Patientin wird vom Arzt untersucht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-011",
+   "aktiv": "Viele Menschen lesen diese Zeitung.",
+   "passiv": "Diese Zeitung wird von vielen Menschen gelesen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-012",
+   "aktiv": "Die Schülerin hält einen Vortrag.",
+   "passiv": "Ein Vortrag wird von der Schülerin gehalten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-013",
+   "aktiv": "Die Mechanikerin wechselt die Reifen.",
+   "passiv": "Die Reifen werden von der Mechanikerin gewechselt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-014",
+   "aktiv": "Der Sturm zerstörte das Dach.",
+   "passiv": "Das Dach wurde vom Sturm zerstört.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-015",
+   "aktiv": "Die Klasse pflanzte einen Baum.",
+   "passiv": "Ein Baum wurde von der Klasse gepflanzt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-016",
+   "aktiv": "Der Trainer lobte die Mannschaft.",
+   "passiv": "Die Mannschaft wurde vom Trainer gelobt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-017",
+   "aktiv": "Die Forscherin entdeckte eine neue Pflanze.",
+   "passiv": "Eine neue Pflanze wurde von der Forscherin entdeckt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-018",
+   "aktiv": "Der Hund bewachte das Haus.",
+   "passiv": "Das Haus wurde vom Hund bewacht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-019",
+   "aktiv": "Die Stadt baute eine neue Brücke.",
+   "passiv": "Eine neue Brücke wurde von der Stadt gebaut.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-020",
+   "aktiv": "Ein Kind fand den Schlüssel.",
+   "passiv": "Der Schlüssel wurde von einem Kind gefunden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-021",
+   "aktiv": "Die Band spielte ein neues Lied.",
+   "passiv": "Ein neues Lied wurde von der Band gespielt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-022",
+   "aktiv": "Der Wind trieb das Boot ans Ufer.",
+   "passiv": "Das Boot wurde vom Wind ans Ufer getrieben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-023",
+   "aktiv": "Die Schulleiterin begrüßt die Eltern.",
+   "passiv": "Die Eltern werden von der Schulleiterin begrüßt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-024",
+   "aktiv": "Die Tierärztin impft die Katze.",
+   "passiv": "Die Katze wird von der Tierärztin geimpft.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-025",
+   "aktiv": "Die Bibliothek verleiht viele Bücher.",
+   "passiv": "Viele Bücher werden von der Bibliothek verliehen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-026",
+   "aktiv": "Der Schiedsrichter pfiff das Spiel ab.",
+   "passiv": "Das Spiel wurde vom Schiedsrichter abgepfiffen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-027",
+   "aktiv": "Die Firma stellt Fahrräder her.",
+   "passiv": "Fahrräder werden von der Firma hergestellt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-028",
+   "aktiv": "Der Regen überschwemmte die Straßen.",
+   "passiv": "Die Straßen wurden vom Regen überschwemmt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-029",
+   "aktiv": "Die Jury wählte den besten Film.",
+   "passiv": "Der beste Film wurde von der Jury gewählt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-030",
+   "aktiv": "Die Kinder sammeln den Müll auf dem Schulhof.",
+   "passiv": "Der Müll auf dem Schulhof wird von den Kindern gesammelt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-031",
+   "aktiv": "Der Maler streicht die Wand.",
+   "passiv": "Die Wand wird vom Maler gestrichen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-032",
+   "aktiv": "Die Bäuerin melkt die Kühe.",
+   "passiv": "Die Kühe werden von der Bäuerin gemolken.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-033",
+   "aktiv": "Der Fotograf machte ein Foto.",
+   "passiv": "Ein Foto wurde vom Fotografen gemacht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-034",
+   "aktiv": "Die Erfinderin baute einen Roboter.",
+   "passiv": "Ein Roboter wurde von der Erfinderin gebaut.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ap-035",
+   "aktiv": "Die Schüler organisierten ein Fest.",
+   "passiv": "Ein Fest wurde von den Schülern organisiert.",
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

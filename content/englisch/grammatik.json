@@ -1,0 +1,2781 @@
+{
+ "id": "englisch.grammatik",
+ "titel": "Grammatik-Übungssätze Englisch",
+ "fach": "englisch",
+ "stufen": [
+  3,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "hinweis": "satz enthält ___ und ggf. den Grundform-Hinweis in Klammern; bei zwei Lücken-Teilen steht „…“ in der Lösung. themen = Regelkästen je Thema.",
+ "themen": [
+  {
+   "id": "to_be",
+   "titel": "to be: am, is, are",
+   "regel": "I **am** · you/we/they **are** · he/she/it **is**",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "plural",
+   "titel": "Plural",
+   "regel": "meist **-s** · nach s, sh, ch, x: **-es** · Ausnahmen merken!",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "can",
+   "titel": "can / can't",
+   "regel": "I **can** swim. · I **can't** fly.",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "a_an",
+   "titel": "a oder an",
+   "regel": "**a** vor Konsonant-Laut · **an** vor Vokal-Laut (a, e, i, o, u)",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "prepositions",
+   "titel": "in, on, under, next to, behind",
+   "regel": "**in** · **on** · **under** · **next to** · **behind**",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "have_got",
+   "titel": "have got / has got",
+   "regel": "I/you/we/they **have got** · he/she/it **has got**",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "question_words",
+   "titel": "Fragewörter",
+   "regel": "**What** · **Where** · **When** · **Who** · **How old** · **How many** · **Why**",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "simple_present",
+   "titel": "Simple Present",
+   "regel": "he/she/it – das **s** muss mit! · Verneinung: don't / doesn't",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "present_progressive",
+   "titel": "Present Progressive",
+   "regel": "am/is/are + Verb**-ing** – passiert gerade jetzt",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "possessive",
+   "titel": "my, your, his, her, our, their",
+   "regel": "I → **my** · you → **your** · he → **his** · she → **her** · we → **our** · they → **their**",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "simple_past",
+   "titel": "Simple Past",
+   "regel": "regelmäßig: **-ed** · unregelmäßige Verben auswendig lernen!",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "going_to",
+   "titel": "going to-Future",
+   "regel": "am/is/are + **going to** + Verb – Pläne",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "comparatives",
+   "titel": "Steigerung",
+   "regel": "kurz: **-er / -est** · lang: **more / most** · good – better – best",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "some_any",
+   "titel": "some / any",
+   "regel": "**some** in Aussagen · **any** in Fragen und Verneinungen",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "adverbs",
+   "titel": "Adjektiv oder Adverb?",
+   "regel": "Adverb = Adjektiv + **-ly** (quick → quickly) · good → **well**",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "present_perfect",
+   "titel": "Present Perfect",
+   "regel": "have/has + 3. Form · Signalwörter: ever, never, already, just, yet, since, for",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "will_future",
+   "titel": "will-Future",
+   "regel": "**will** + Verb – Vermutungen, spontane Entscheidungen, Versprechen",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "past_progressive",
+   "titel": "Past Progressive",
+   "regel": "was/were + Verb**-ing** – gerade dabei, als …",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "passive",
+   "titel": "Passive",
+   "regel": "Form von **be** + 3. Form (past participle)",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "if1",
+   "titel": "if-Sätze Typ 1",
+   "regel": "**If** + Simple Present, … **will** + Verb",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "if2",
+   "titel": "if-Sätze Typ 2",
+   "regel": "**If** + Simple Past, … **would** + Verb",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "relative",
+   "titel": "Relativsätze: who, which, that",
+   "regel": "**who** für Personen · **which** für Dinge und Tiere · **that** für beides",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "reported",
+   "titel": "Reported Speech",
+   "regel": "Zeit eine Stufe zurück: is → was · will → would · can → could · Pronomen anpassen",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "gerund",
+   "titel": "Gerund oder Infinitiv?",
+   "regel": "nach enjoy, finish, avoid, mind: **-ing** · nach want, decide, hope, plan: **to** + Verb",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "pp_sp",
+   "titel": "Present Perfect oder Simple Past?",
+   "regel": "Zeitpunkt in der Vergangenheit (yesterday, last…, ago) → **Simple Past** · bis jetzt (ever, never, since, yet) → **Present Perfect**",
+   "stufen": [
+    8,
+    10
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "g-to_be-01",
+   "thema": "to_be",
+   "satz": "I ___ ten years old.",
+   "loesung": "am",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-02",
+   "thema": "to_be",
+   "satz": "My sister ___ six.",
+   "loesung": "is",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-03",
+   "thema": "to_be",
+   "satz": "We ___ in the classroom.",
+   "loesung": "are",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-04",
+   "thema": "to_be",
+   "satz": "The cat ___ black and white.",
+   "loesung": "is",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-05",
+   "thema": "to_be",
+   "satz": "You ___ my best friend.",
+   "loesung": "are",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-06",
+   "thema": "to_be",
+   "satz": "They ___ at the park.",
+   "loesung": "are",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-07",
+   "thema": "to_be",
+   "satz": "It ___ cold today.",
+   "loesung": "is",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-08",
+   "thema": "to_be",
+   "satz": "Mr Brown ___ our teacher.",
+   "loesung": "is",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-09",
+   "thema": "to_be",
+   "satz": "I ___ hungry.",
+   "loesung": "am",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-to_be-10",
+   "thema": "to_be",
+   "satz": "The apples ___ red.",
+   "loesung": "are",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-01",
+   "thema": "plural",
+   "satz": "one cat – two ___",
+   "loesung": "cats",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-02",
+   "thema": "plural",
+   "satz": "one box – three ___",
+   "loesung": "boxes",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-03",
+   "thema": "plural",
+   "satz": "one child – four ___",
+   "loesung": "children",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-04",
+   "thema": "plural",
+   "satz": "one man – two ___",
+   "loesung": "men",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-05",
+   "thema": "plural",
+   "satz": "one baby – five ___",
+   "loesung": "babies",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-06",
+   "thema": "plural",
+   "satz": "one bus – two ___",
+   "loesung": "buses",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-07",
+   "thema": "plural",
+   "satz": "one mouse – three ___",
+   "loesung": "mice",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-08",
+   "thema": "plural",
+   "satz": "one foot – two ___",
+   "loesung": "feet",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-09",
+   "thema": "plural",
+   "satz": "one tooth – ten ___",
+   "loesung": "teeth",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-10",
+   "thema": "plural",
+   "satz": "one woman – six ___",
+   "loesung": "women",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-11",
+   "thema": "plural",
+   "satz": "one dog – nine ___",
+   "loesung": "dogs",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-plural-12",
+   "thema": "plural",
+   "satz": "one dish – two ___",
+   "loesung": "dishes",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-01",
+   "thema": "can",
+   "satz": "A fish ___ swim. (✓)",
+   "loesung": "can",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-02",
+   "thema": "can",
+   "satz": "A dog ___ fly. (✗)",
+   "loesung": "can't",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-03",
+   "thema": "can",
+   "satz": "Birds ___ sing. (✓)",
+   "loesung": "can",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-04",
+   "thema": "can",
+   "satz": "A cat ___ read. (✗)",
+   "loesung": "can't",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-05",
+   "thema": "can",
+   "satz": "I ___ ride a bike. (✓)",
+   "loesung": "can",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-06",
+   "thema": "can",
+   "satz": "A baby ___ drive a car. (✗)",
+   "loesung": "can't",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-07",
+   "thema": "can",
+   "satz": "Monkeys ___ climb trees. (✓)",
+   "loesung": "can",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-08",
+   "thema": "can",
+   "satz": "An elephant ___ jump very high. (✗)",
+   "loesung": "can't",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-09",
+   "thema": "can",
+   "satz": "We ___ count to ten in English. (✓)",
+   "loesung": "can",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-can-10",
+   "thema": "can",
+   "satz": "A horse ___ run fast. (✓)",
+   "loesung": "can",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-01",
+   "thema": "a_an",
+   "satz": "___ apple",
+   "loesung": "an",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-02",
+   "thema": "a_an",
+   "satz": "___ banana",
+   "loesung": "a",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-03",
+   "thema": "a_an",
+   "satz": "___ elephant",
+   "loesung": "an",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-04",
+   "thema": "a_an",
+   "satz": "___ dog",
+   "loesung": "a",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-05",
+   "thema": "a_an",
+   "satz": "___ orange",
+   "loesung": "an",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-06",
+   "thema": "a_an",
+   "satz": "___ egg",
+   "loesung": "an",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-07",
+   "thema": "a_an",
+   "satz": "___ cat",
+   "loesung": "a",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-08",
+   "thema": "a_an",
+   "satz": "___ ice cream",
+   "loesung": "an",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-09",
+   "thema": "a_an",
+   "satz": "___ book",
+   "loesung": "a",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-10",
+   "thema": "a_an",
+   "satz": "___ umbrella",
+   "loesung": "an",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-11",
+   "thema": "a_an",
+   "satz": "___ hour",
+   "loesung": "an",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-a_an-12",
+   "thema": "a_an",
+   "satz": "___ house",
+   "loesung": "a",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-01",
+   "thema": "prepositions",
+   "satz": "The cat is ___ the box. (darin)",
+   "loesung": "in",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-02",
+   "thema": "prepositions",
+   "satz": "The book is ___ the table. (darauf)",
+   "loesung": "on",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-03",
+   "thema": "prepositions",
+   "satz": "The ball is ___ the bed. (darunter)",
+   "loesung": "under",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-04",
+   "thema": "prepositions",
+   "satz": "The dog is ___ the door. (dahinter)",
+   "loesung": "behind",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-05",
+   "thema": "prepositions",
+   "satz": "The lamp is ___ the sofa. (daneben)",
+   "loesung": "next to",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-06",
+   "thema": "prepositions",
+   "satz": "The fish are ___ the water. (darin)",
+   "loesung": "in",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-07",
+   "thema": "prepositions",
+   "satz": "The cup is ___ the shelf. (darauf)",
+   "loesung": "on",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-08",
+   "thema": "prepositions",
+   "satz": "The shoes are ___ the chair. (darunter)",
+   "loesung": "under",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-09",
+   "thema": "prepositions",
+   "satz": "The garden is ___ the house. (dahinter)",
+   "loesung": "behind",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-prepositions-10",
+   "thema": "prepositions",
+   "satz": "My desk is ___ the window. (daneben)",
+   "loesung": "next to",
+   "stufen": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "g-have_got-01",
+   "thema": "have_got",
+   "satz": "I ___ a little brother.",
+   "loesung": "have got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-02",
+   "thema": "have_got",
+   "satz": "She ___ long hair.",
+   "loesung": "has got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-03",
+   "thema": "have_got",
+   "satz": "We ___ a big garden.",
+   "loesung": "have got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-04",
+   "thema": "have_got",
+   "satz": "My dog ___ brown eyes.",
+   "loesung": "has got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-05",
+   "thema": "have_got",
+   "satz": "They ___ a new car.",
+   "loesung": "have got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-06",
+   "thema": "have_got",
+   "satz": "Tom ___ a bike.",
+   "loesung": "has got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-07",
+   "thema": "have_got",
+   "satz": "You ___ a nice jumper.",
+   "loesung": "have got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-08",
+   "thema": "have_got",
+   "satz": "The house ___ three bedrooms.",
+   "loesung": "has got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-09",
+   "thema": "have_got",
+   "satz": "My parents ___ two cats.",
+   "loesung": "have got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-have_got-10",
+   "thema": "have_got",
+   "satz": "Mia ___ a guitar.",
+   "loesung": "has got",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-01",
+   "thema": "question_words",
+   "satz": "___ is your name? – My name is Leon.",
+   "loesung": "What",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-02",
+   "thema": "question_words",
+   "satz": "___ do you live? – In Stuttgart.",
+   "loesung": "Where",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-03",
+   "thema": "question_words",
+   "satz": "___ are you? – I'm eleven.",
+   "loesung": "How old",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-04",
+   "thema": "question_words",
+   "satz": "___ is your birthday? – In May.",
+   "loesung": "When",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-05",
+   "thema": "question_words",
+   "satz": "___ is that girl? – She's my cousin.",
+   "loesung": "Who",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-06",
+   "thema": "question_words",
+   "satz": "___ pets have you got? – Two.",
+   "loesung": "How many",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-07",
+   "thema": "question_words",
+   "satz": "___ are you sad? – Because my team lost.",
+   "loesung": "Why",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-08",
+   "thema": "question_words",
+   "satz": "___ colour is your bike? – It's blue.",
+   "loesung": "What",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-09",
+   "thema": "question_words",
+   "satz": "___ is the toilet, please? – Over there.",
+   "loesung": "Where",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-question_words-10",
+   "thema": "question_words",
+   "satz": "___ is your English teacher? – Mrs Patel.",
+   "loesung": "Who",
+   "stufen": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-01",
+   "thema": "simple_present",
+   "satz": "My brother ___ (play) football every Saturday.",
+   "loesung": "plays",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-02",
+   "thema": "simple_present",
+   "satz": "I ___ (get up) at seven o'clock.",
+   "loesung": "get up",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-03",
+   "thema": "simple_present",
+   "satz": "She ___ (watch) TV in the evening.",
+   "loesung": "watches",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-04",
+   "thema": "simple_present",
+   "satz": "We ___ (not like) rainy days.",
+   "loesung": "don't like",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-05",
+   "thema": "simple_present",
+   "satz": "Ali ___ (go) to school by bus.",
+   "loesung": "goes",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-06",
+   "thema": "simple_present",
+   "satz": "My parents ___ (work) in a hospital.",
+   "loesung": "work",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-07",
+   "thema": "simple_present",
+   "satz": "The shop ___ (open) at nine.",
+   "loesung": "opens",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-08",
+   "thema": "simple_present",
+   "satz": "He ___ (not eat) meat.",
+   "loesung": "doesn't eat",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-09",
+   "thema": "simple_present",
+   "satz": "My cat ___ (sleep) a lot.",
+   "loesung": "sleeps",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_present-10",
+   "thema": "simple_present",
+   "satz": "Lena ___ (do) her homework after lunch.",
+   "loesung": "does",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-present_progressive-01",
+   "thema": "present_progressive",
+   "satz": "Look! The dog ___ (run) in the garden.",
+   "loesung": "is running",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-02",
+   "thema": "present_progressive",
+   "satz": "I ___ (read) a book at the moment.",
+   "loesung": "am reading",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-03",
+   "thema": "present_progressive",
+   "satz": "They ___ (play) cards right now.",
+   "loesung": "are playing",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-04",
+   "thema": "present_progressive",
+   "satz": "Listen! Sara ___ (sing).",
+   "loesung": "is singing",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-05",
+   "thema": "present_progressive",
+   "satz": "We ___ (wait) for the bus.",
+   "loesung": "are waiting",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-06",
+   "thema": "present_progressive",
+   "satz": "My dad ___ (cook) dinner now.",
+   "loesung": "is cooking",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-07",
+   "thema": "present_progressive",
+   "satz": "Be quiet! The baby ___ (sleep).",
+   "loesung": "is sleeping",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-08",
+   "thema": "present_progressive",
+   "satz": "The children ___ (swim) in the lake.",
+   "loesung": "are swimming",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-09",
+   "thema": "present_progressive",
+   "satz": "I ___ (not watch) TV now.",
+   "loesung": "am not watching",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-present_progressive-10",
+   "thema": "present_progressive",
+   "satz": "It ___ (rain) at the moment.",
+   "loesung": "is raining",
+   "stufen": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": "g-possessive-01",
+   "thema": "possessive",
+   "satz": "I have got a dog. ___ dog is called Max.",
+   "loesung": "My",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-02",
+   "thema": "possessive",
+   "satz": "She loves ___ new bike.",
+   "loesung": "her",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-03",
+   "thema": "possessive",
+   "satz": "He can't find ___ pencil case.",
+   "loesung": "his",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-04",
+   "thema": "possessive",
+   "satz": "We like ___ teacher.",
+   "loesung": "our",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-05",
+   "thema": "possessive",
+   "satz": "They are visiting ___ grandma.",
+   "loesung": "their",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-06",
+   "thema": "possessive",
+   "satz": "Is this ___ bag, Jonas?",
+   "loesung": "your",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-07",
+   "thema": "possessive",
+   "satz": "Lara and Ben clean ___ room.",
+   "loesung": "their",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-08",
+   "thema": "possessive",
+   "satz": "Mr Lee is washing ___ car.",
+   "loesung": "his",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-09",
+   "thema": "possessive",
+   "satz": "My mum and I bake a cake for ___ neighbours.",
+   "loesung": "our",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-possessive-10",
+   "thema": "possessive",
+   "satz": "Emma is playing with ___ cat.",
+   "loesung": "her",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "g-simple_past-01",
+   "thema": "simple_past",
+   "satz": "Yesterday I ___ (play) tennis.",
+   "loesung": "played",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-02",
+   "thema": "simple_past",
+   "satz": "Last week we ___ (go) to the zoo.",
+   "loesung": "went",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-03",
+   "thema": "simple_past",
+   "satz": "She ___ (buy) a new jacket.",
+   "loesung": "bought",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-04",
+   "thema": "simple_past",
+   "satz": "They ___ (see) a film on Saturday.",
+   "loesung": "saw",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-05",
+   "thema": "simple_past",
+   "satz": "He ___ (not come) to school yesterday.",
+   "loesung": "didn't come",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-06",
+   "thema": "simple_past",
+   "satz": "We ___ (have) pizza for dinner.",
+   "loesung": "had",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-07",
+   "thema": "simple_past",
+   "satz": "I ___ (visit) my aunt in July.",
+   "loesung": "visited",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-08",
+   "thema": "simple_past",
+   "satz": "The train ___ (leave) at six.",
+   "loesung": "left",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-09",
+   "thema": "simple_past",
+   "satz": "My brother ___ (write) a letter to his friend.",
+   "loesung": "wrote",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-simple_past-10",
+   "thema": "simple_past",
+   "satz": "___ you ___ (enjoy) the party? (Frage)",
+   "loesung": "Did … enjoy",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-going_to-01",
+   "thema": "going_to",
+   "satz": "I ___ (visit) my grandparents next weekend.",
+   "loesung": "am going to visit",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-02",
+   "thema": "going_to",
+   "satz": "We ___ (watch) a film tonight.",
+   "loesung": "are going to watch",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-03",
+   "thema": "going_to",
+   "satz": "She ___ (learn) Spanish next year.",
+   "loesung": "is going to learn",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-04",
+   "thema": "going_to",
+   "satz": "They ___ (paint) their room.",
+   "loesung": "are going to paint",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-05",
+   "thema": "going_to",
+   "satz": "Look at the clouds! It ___ (rain).",
+   "loesung": "is going to rain",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-06",
+   "thema": "going_to",
+   "satz": "He ___ (not play) football tomorrow.",
+   "loesung": "isn't going to play",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-07",
+   "thema": "going_to",
+   "satz": "My parents ___ (buy) a new car.",
+   "loesung": "are going to buy",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-08",
+   "thema": "going_to",
+   "satz": "I ___ (clean) my room after lunch.",
+   "loesung": "am going to clean",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-09",
+   "thema": "going_to",
+   "satz": "Ben ___ (bake) a cake for the party.",
+   "loesung": "is going to bake",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-going_to-10",
+   "thema": "going_to",
+   "satz": "We ___ (meet) at the station.",
+   "loesung": "are going to meet",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-comparatives-01",
+   "thema": "comparatives",
+   "satz": "An elephant is ___ (big) than a dog.",
+   "loesung": "bigger",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-02",
+   "thema": "comparatives",
+   "satz": "This is the ___ (good) pizza in town.",
+   "loesung": "best",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-03",
+   "thema": "comparatives",
+   "satz": "My bag is ___ (heavy) than yours.",
+   "loesung": "heavier",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-04",
+   "thema": "comparatives",
+   "satz": "Maths is ___ (difficult) than art for me.",
+   "loesung": "more difficult",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-05",
+   "thema": "comparatives",
+   "satz": "Mount Everest is the ___ (high) mountain in the world.",
+   "loesung": "highest",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-06",
+   "thema": "comparatives",
+   "satz": "Today is ___ (hot) than yesterday.",
+   "loesung": "hotter",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-07",
+   "thema": "comparatives",
+   "satz": "This film is ___ (interesting) than the book.",
+   "loesung": "more interesting",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-08",
+   "thema": "comparatives",
+   "satz": "My test was ___ (bad) than last time.",
+   "loesung": "worse",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-09",
+   "thema": "comparatives",
+   "satz": "She is the ___ (fast) runner in our class.",
+   "loesung": "fastest",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-comparatives-10",
+   "thema": "comparatives",
+   "satz": "A car is ___ (expensive) than a bike.",
+   "loesung": "more expensive",
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "g-some_any-01",
+   "thema": "some_any",
+   "satz": "There are ___ apples in the bowl.",
+   "loesung": "some",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-02",
+   "thema": "some_any",
+   "satz": "Have you got ___ brothers or sisters?",
+   "loesung": "any",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-03",
+   "thema": "some_any",
+   "satz": "We haven't got ___ milk.",
+   "loesung": "any",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-04",
+   "thema": "some_any",
+   "satz": "I'd like ___ water, please.",
+   "loesung": "some",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-05",
+   "thema": "some_any",
+   "satz": "Are there ___ shops near your house?",
+   "loesung": "any",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-06",
+   "thema": "some_any",
+   "satz": "She bought ___ new books.",
+   "loesung": "some",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-07",
+   "thema": "some_any",
+   "satz": "There isn't ___ bread left.",
+   "loesung": "any",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-08",
+   "thema": "some_any",
+   "satz": "Can I have ___ chips, please?",
+   "loesung": "some",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-09",
+   "thema": "some_any",
+   "satz": "They didn't see ___ animals in the forest.",
+   "loesung": "any",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-some_any-10",
+   "thema": "some_any",
+   "satz": "I've got ___ good news for you.",
+   "loesung": "some",
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "g-adverbs-01",
+   "thema": "adverbs",
+   "satz": "She sings ___ (beautiful).",
+   "loesung": "beautifully",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-02",
+   "thema": "adverbs",
+   "satz": "He is a ___ (careful) driver.",
+   "loesung": "careful",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-03",
+   "thema": "adverbs",
+   "satz": "He drives ___ (careful).",
+   "loesung": "carefully",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-04",
+   "thema": "adverbs",
+   "satz": "The test was ___ (easy).",
+   "loesung": "easy",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-05",
+   "thema": "adverbs",
+   "satz": "Please speak ___ (slow).",
+   "loesung": "slowly",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-06",
+   "thema": "adverbs",
+   "satz": "They played ___ (good) yesterday.",
+   "loesung": "well",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-07",
+   "thema": "adverbs",
+   "satz": "The dog barked ___ (loud).",
+   "loesung": "loudly",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-08",
+   "thema": "adverbs",
+   "satz": "Our teacher is very ___ (patient).",
+   "loesung": "patient",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-09",
+   "thema": "adverbs",
+   "satz": "She answered the question ___ (correct).",
+   "loesung": "correctly",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-adverbs-10",
+   "thema": "adverbs",
+   "satz": "I ___ (quick) ran home.",
+   "loesung": "quickly",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-present_perfect-01",
+   "thema": "present_perfect",
+   "satz": "I ___ (never / be) to London.",
+   "loesung": "have never been",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-02",
+   "thema": "present_perfect",
+   "satz": "She ___ (just / finish) her homework.",
+   "loesung": "has just finished",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-03",
+   "thema": "present_perfect",
+   "satz": "We ___ (already / see) this film.",
+   "loesung": "have already seen",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-04",
+   "thema": "present_perfect",
+   "satz": "___ you ever ___ (eat) sushi?",
+   "loesung": "Have … eaten",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-05",
+   "thema": "present_perfect",
+   "satz": "He ___ (live) here since 2015.",
+   "loesung": "has lived",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-06",
+   "thema": "present_perfect",
+   "satz": "They ___ (not / clean) the kitchen yet.",
+   "loesung": "haven't cleaned",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-07",
+   "thema": "present_perfect",
+   "satz": "I ___ (know) her for five years.",
+   "loesung": "have known",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-08",
+   "thema": "present_perfect",
+   "satz": "My mum ___ (lose) her keys.",
+   "loesung": "has lost",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-09",
+   "thema": "present_perfect",
+   "satz": "We ___ (be) friends since primary school.",
+   "loesung": "have been",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-present_perfect-10",
+   "thema": "present_perfect",
+   "satz": "___ she ___ (call) you yet?",
+   "loesung": "Has … called",
+   "stufen": [
+    7,
+    9
+   ]
+  },
+  {
+   "id": "g-will_future-01",
+   "thema": "will_future",
+   "satz": "I think it ___ (snow) tomorrow.",
+   "loesung": "will snow",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-02",
+   "thema": "will_future",
+   "satz": "I'm cold. – I ___ (close) the window.",
+   "loesung": "will close",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-03",
+   "thema": "will_future",
+   "satz": "Don't worry, I ___ (help) you.",
+   "loesung": "will help",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-04",
+   "thema": "will_future",
+   "satz": "In 2050, people ___ (live) on Mars, maybe.",
+   "loesung": "will live",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-05",
+   "thema": "will_future",
+   "satz": "She ___ (not / forget) your birthday.",
+   "loesung": "won't forget",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-06",
+   "thema": "will_future",
+   "satz": "Perhaps we ___ (win) the match.",
+   "loesung": "will win",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-07",
+   "thema": "will_future",
+   "satz": "I promise I ___ (call) you later.",
+   "loesung": "will call",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-08",
+   "thema": "will_future",
+   "satz": "They ___ (be) late, I'm sure.",
+   "loesung": "will be",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-09",
+   "thema": "will_future",
+   "satz": "The phone is ringing. – I ___ (answer) it.",
+   "loesung": "will answer",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-will_future-10",
+   "thema": "will_future",
+   "satz": "You ___ (love) this book!",
+   "loesung": "will love",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-01",
+   "thema": "past_progressive",
+   "satz": "I ___ (read) when the phone rang.",
+   "loesung": "was reading",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-02",
+   "thema": "past_progressive",
+   "satz": "They ___ (play) football when it started to rain.",
+   "loesung": "were playing",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-03",
+   "thema": "past_progressive",
+   "satz": "At 8 o'clock we ___ (have) dinner.",
+   "loesung": "were having",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-04",
+   "thema": "past_progressive",
+   "satz": "She ___ (walk) home when she saw the fox.",
+   "loesung": "was walking",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-05",
+   "thema": "past_progressive",
+   "satz": "What ___ you ___ (do) yesterday at six?",
+   "loesung": "were … doing",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-06",
+   "thema": "past_progressive",
+   "satz": "He ___ (sleep) when the alarm went off.",
+   "loesung": "was sleeping",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-07",
+   "thema": "past_progressive",
+   "satz": "The sun ___ (shine) when we left.",
+   "loesung": "was shining",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-08",
+   "thema": "past_progressive",
+   "satz": "We ___ (watch) a film when the lights went out.",
+   "loesung": "were watching",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-09",
+   "thema": "past_progressive",
+   "satz": "My dad ___ (cook) when I came home.",
+   "loesung": "was cooking",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-past_progressive-10",
+   "thema": "past_progressive",
+   "satz": "The children ___ (not listen) when the teacher explained the task.",
+   "loesung": "weren't listening",
+   "stufen": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "g-passive-01",
+   "thema": "passive",
+   "satz": "English ___ (speak) in many countries.",
+   "loesung": "is spoken",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-02",
+   "thema": "passive",
+   "satz": "This bridge ___ (build) in 1890.",
+   "loesung": "was built",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-03",
+   "thema": "passive",
+   "satz": "The letters ___ (deliver) every morning.",
+   "loesung": "are delivered",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-04",
+   "thema": "passive",
+   "satz": "The window ___ (break) yesterday.",
+   "loesung": "was broken",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-05",
+   "thema": "passive",
+   "satz": "Cars ___ (make) in this factory.",
+   "loesung": "are made",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-06",
+   "thema": "passive",
+   "satz": "The thief ___ (catch) by the police.",
+   "loesung": "was caught",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-07",
+   "thema": "passive",
+   "satz": "Our classroom ___ (clean) every day.",
+   "loesung": "is cleaned",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-08",
+   "thema": "passive",
+   "satz": "The book ___ (write) by a young author.",
+   "loesung": "was written",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-09",
+   "thema": "passive",
+   "satz": "Rice ___ (grow) in many Asian countries.",
+   "loesung": "is grown",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-passive-10",
+   "thema": "passive",
+   "satz": "The concert ___ (cancel) because of the storm.",
+   "loesung": "was cancelled",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-if1-01",
+   "thema": "if1",
+   "satz": "If it rains, we ___ (stay) at home.",
+   "loesung": "will stay",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-02",
+   "thema": "if1",
+   "satz": "If you ___ (study), you will pass the test.",
+   "loesung": "study",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-03",
+   "thema": "if1",
+   "satz": "If she ___ (miss) the bus, she will be late.",
+   "loesung": "misses",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-04",
+   "thema": "if1",
+   "satz": "We will go swimming if the weather ___ (be) nice.",
+   "loesung": "is",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-05",
+   "thema": "if1",
+   "satz": "If I see Tom, I ___ (tell) him.",
+   "loesung": "will tell",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-06",
+   "thema": "if1",
+   "satz": "If you don't hurry, you ___ (miss) the train.",
+   "loesung": "will miss",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-07",
+   "thema": "if1",
+   "satz": "If they ___ (win), they will be champions.",
+   "loesung": "win",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-08",
+   "thema": "if1",
+   "satz": "I ___ (help) you if you ask me.",
+   "loesung": "will help",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-09",
+   "thema": "if1",
+   "satz": "If he ___ (not / eat), he will be hungry.",
+   "loesung": "doesn't eat",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if1-10",
+   "thema": "if1",
+   "satz": "If we leave now, we ___ (be) on time.",
+   "loesung": "will be",
+   "stufen": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "g-if2-01",
+   "thema": "if2",
+   "satz": "If I ___ (have) more money, I would buy a new bike.",
+   "loesung": "had",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-02",
+   "thema": "if2",
+   "satz": "If she lived in London, she ___ (visit) the museums.",
+   "loesung": "would visit",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-03",
+   "thema": "if2",
+   "satz": "If I ___ (be) you, I would apologize.",
+   "loesung": "were",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-04",
+   "thema": "if2",
+   "satz": "We would go to the beach if it ___ (be) warmer.",
+   "loesung": "were",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-05",
+   "thema": "if2",
+   "satz": "If he ___ (know) the answer, he would tell us.",
+   "loesung": "knew",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-06",
+   "thema": "if2",
+   "satz": "What ___ you ___ (do) if you won a million euros?",
+   "loesung": "would … do",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-07",
+   "thema": "if2",
+   "satz": "If they ___ (practise) more, they would win.",
+   "loesung": "practised",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-08",
+   "thema": "if2",
+   "satz": "I ___ (not / do) that if I were you.",
+   "loesung": "wouldn't do",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-09",
+   "thema": "if2",
+   "satz": "If we had a car, we ___ (drive) to the mountains.",
+   "loesung": "would drive",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-if2-10",
+   "thema": "if2",
+   "satz": "If I ___ (can) fly, I would travel around the world.",
+   "loesung": "could",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-01",
+   "thema": "relative",
+   "satz": "The girl ___ sits next to me is from Turkey.",
+   "loesung": "who",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-02",
+   "thema": "relative",
+   "satz": "The book ___ I'm reading is exciting.",
+   "loesung": "which / that",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-03",
+   "thema": "relative",
+   "satz": "That's the man ___ helped me.",
+   "loesung": "who / that",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-04",
+   "thema": "relative",
+   "satz": "The dog ___ lives next door barks a lot.",
+   "loesung": "which / that",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-05",
+   "thema": "relative",
+   "satz": "I have a friend ___ speaks four languages.",
+   "loesung": "who / that",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-06",
+   "thema": "relative",
+   "satz": "The bike ___ I bought last year is broken.",
+   "loesung": "which / that",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-07",
+   "thema": "relative",
+   "satz": "The teacher ___ teaches us English is very nice.",
+   "loesung": "who / that",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-08",
+   "thema": "relative",
+   "satz": "This is the song ___ won the prize.",
+   "loesung": "which / that",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-09",
+   "thema": "relative",
+   "satz": "People ___ recycle help the environment.",
+   "loesung": "who",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-relative-10",
+   "thema": "relative",
+   "satz": "The town ___ we visited was very old.",
+   "loesung": "which / that",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-01",
+   "thema": "reported",
+   "satz": "Tom: “I am tired.” → Tom said that he ___ tired.",
+   "loesung": "was",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-02",
+   "thema": "reported",
+   "satz": "Anna: “I like pizza.” → Anna said that she ___ pizza.",
+   "loesung": "liked",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-03",
+   "thema": "reported",
+   "satz": "Ben: “I will help you.” → Ben said that he ___ help me.",
+   "loesung": "would",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-04",
+   "thema": "reported",
+   "satz": "Mia: “I can swim.” → Mia said that she ___ swim.",
+   "loesung": "could",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-05",
+   "thema": "reported",
+   "satz": "Dad: “We are going to the cinema.” → Dad said that they ___ going to the cinema.",
+   "loesung": "were",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-06",
+   "thema": "reported",
+   "satz": "Leo: “I have finished my homework.” → Leo said that he ___ finished his homework.",
+   "loesung": "had",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-07",
+   "thema": "reported",
+   "satz": "Sara: “I don't know the answer.” → Sara said that she ___ know the answer.",
+   "loesung": "didn't",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-08",
+   "thema": "reported",
+   "satz": "The teacher: “The test is easy.” → The teacher said that the test ___ easy.",
+   "loesung": "was",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-09",
+   "thema": "reported",
+   "satz": "Kim: “I saw a fox.” → Kim said that she ___ a fox.",
+   "loesung": "had seen",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-reported-10",
+   "thema": "reported",
+   "satz": "Max: “I must go home.” → Max said that he ___ to go home.",
+   "loesung": "had",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-01",
+   "thema": "gerund",
+   "satz": "I enjoy ___ (read) books.",
+   "loesung": "reading",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-02",
+   "thema": "gerund",
+   "satz": "She wants ___ (become) a doctor.",
+   "loesung": "to become",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-03",
+   "thema": "gerund",
+   "satz": "We decided ___ (stay) at home.",
+   "loesung": "to stay",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-04",
+   "thema": "gerund",
+   "satz": "He finished ___ (clean) his room.",
+   "loesung": "cleaning",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-05",
+   "thema": "gerund",
+   "satz": "They hope ___ (win) the match.",
+   "loesung": "to win",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-06",
+   "thema": "gerund",
+   "satz": "Do you mind ___ (open) the window?",
+   "loesung": "opening",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-07",
+   "thema": "gerund",
+   "satz": "I'm planning ___ (visit) Ireland.",
+   "loesung": "to visit",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-08",
+   "thema": "gerund",
+   "satz": "Try to avoid ___ (eat) too much sugar.",
+   "loesung": "eating",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-09",
+   "thema": "gerund",
+   "satz": "She is good at ___ (draw).",
+   "loesung": "drawing",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-gerund-10",
+   "thema": "gerund",
+   "satz": "I'd like ___ (learn) the guitar.",
+   "loesung": "to learn",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-01",
+   "thema": "pp_sp",
+   "satz": "I ___ (see) that film last week.",
+   "loesung": "saw",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-02",
+   "thema": "pp_sp",
+   "satz": "I ___ (never / see) such a beautiful sunset.",
+   "loesung": "have never seen",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-03",
+   "thema": "pp_sp",
+   "satz": "She ___ (move) to Berlin two years ago.",
+   "loesung": "moved",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-04",
+   "thema": "pp_sp",
+   "satz": "She ___ (live) in Berlin since 2022.",
+   "loesung": "has lived",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-05",
+   "thema": "pp_sp",
+   "satz": "___ you ever ___ (be) to Scotland?",
+   "loesung": "Have … been",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-06",
+   "thema": "pp_sp",
+   "satz": "We ___ (go) to Scotland in 2019.",
+   "loesung": "went",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-07",
+   "thema": "pp_sp",
+   "satz": "He ___ (break) his arm when he was six.",
+   "loesung": "broke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-08",
+   "thema": "pp_sp",
+   "satz": "Oh no! I ___ (forget) my keys.",
+   "loesung": "have forgotten",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-09",
+   "thema": "pp_sp",
+   "satz": "They ___ (arrive) yesterday evening.",
+   "loesung": "arrived",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "g-pp_sp-10",
+   "thema": "pp_sp",
+   "satz": "My sister ___ (not / call) yet.",
+   "loesung": "hasn't called",
+   "stufen": [
+    8,
+    10
+   ]
+  }
+ ]
+}

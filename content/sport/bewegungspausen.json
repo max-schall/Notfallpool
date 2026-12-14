@@ -1,0 +1,427 @@
+{
+ "id": "allgemein.bewegungspausen",
+ "titel": "Bewegungspausen ohne Material",
+ "fach": "allgemein",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Nur für das Klassenzimmer, ohne Material, ohne Gefahr.",
+ "items": [
+  {
+   "id": "bp-001",
+   "titel": "Simon sagt",
+   "schritte": [
+    "Alle stehen hinter dem Stuhl.",
+    "Die Lehrkraft sagt Bewegungen an, z. B. „Simon sagt: Hüpft auf einem Bein!“",
+    "Nur wenn „Simon sagt“ davor kommt, machen alle mit.",
+    "Wer sich vertut, macht trotzdem weiter."
+   ],
+   "stufen": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "bp-002",
+   "titel": "Obstsalat im Stehen",
+   "schritte": [
+    "Alle stehen neben dem Platz.",
+    "Bei „Apfel“ strecken sich alle nach oben.",
+    "Bei „Banane“ beugen sich alle zur Seite.",
+    "Bei „Kirsche“ gehen alle in die Hocke.",
+    "Die Lehrkraft ruft immer schneller."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "bp-003",
+   "titel": "Spiegelbild",
+   "schritte": [
+    "Immer zwei Kinder stehen sich gegenüber.",
+    "Ein Kind macht langsame Bewegungen vor.",
+    "Das andere Kind ist der Spiegel und macht alles gleichzeitig nach.",
+    "Nach einer Minute wird getauscht."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-004",
+   "titel": "Zahlen klatschen",
+   "schritte": [
+    "Alle stehen.",
+    "Die Lehrkraft sagt eine Zahl zwischen 1 und 10.",
+    "Alle klatschen genau so oft in die Hände.",
+    "Danach stampfen alle genau so oft mit den Füßen."
+   ],
+   "stufen": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "bp-005",
+   "titel": "Wetter-Reise",
+   "schritte": [
+    "Alle stehen.",
+    "Sonne: Arme weit nach oben strecken.",
+    "Regen: Mit den Fingern auf die Schultern trommeln.",
+    "Wind: Hin und her schwanken.",
+    "Gewitter: Leise auf der Stelle stampfen."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "bp-006",
+   "titel": "Tiere nachmachen",
+   "schritte": [
+    "Alle stehen neben dem Platz.",
+    "Die Lehrkraft nennt ein Tier, z. B. Storch, Frosch, Katze, Elefant.",
+    "Alle bewegen sich auf der Stelle wie dieses Tier – ohne Geräusche!"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "bp-007",
+   "titel": "Roboter",
+   "schritte": [
+    "Alle sind Roboter und dürfen sich nur eckig bewegen.",
+    "Die Lehrkraft gibt Befehle: Arm hoch, Kopf drehen, drei Schritte auf der Stelle.",
+    "Bei „Akku leer“ sinken alle langsam in die Hocke."
+   ],
+   "stufen": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "bp-008",
+   "titel": "Buchstaben mit dem Körper",
+   "schritte": [
+    "Alle stehen.",
+    "Die Lehrkraft nennt einen Buchstaben, z. B. T, Y, X oder I.",
+    "Alle formen den Buchstaben mit ihrem Körper.",
+    "Wer will, zeigt einen eigenen Buchstaben vor."
+   ],
+   "stufen": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "bp-009",
+   "titel": "Zeitlupe",
+   "schritte": [
+    "Alle stehen.",
+    "Alle machen ganz langsam eine Alltagsbewegung, z. B. Zähne putzen oder einen Ball werfen.",
+    "So langsam wie möglich!",
+    "Dann das Gleiche ganz schnell."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-010",
+   "titel": "Gerade – ungerade",
+   "schritte": [
+    "Alle stehen.",
+    "Die Lehrkraft nennt Zahlen.",
+    "Bei einer geraden Zahl hüpfen alle einmal.",
+    "Bei einer ungeraden Zahl gehen alle in die Hocke."
+   ],
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "bp-011",
+   "titel": "Ja-Nein-Strecken",
+   "schritte": [
+    "Alle stehen.",
+    "Die Lehrkraft stellt Ja-Nein-Fragen, z. B. „Ist ein Wal ein Fisch?“",
+    "Ja: Arme nach oben strecken. Nein: Hände auf die Knie."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-012",
+   "titel": "Hampelmann zählen",
+   "schritte": [
+    "Alle stehen neben dem Platz.",
+    "Alle machen 10 Hampelmänner und zählen laut mit.",
+    "Dann 10 Hampelmänner und zählen rückwärts.",
+    "Wer keinen Platz hat, macht nur die Arme mit."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-013",
+   "titel": "Schulterklopfen",
+   "schritte": [
+    "Alle stehen.",
+    "Mit der rechten Hand fünfmal auf die linke Schulter klopfen, dann umgekehrt.",
+    "Dann viermal, dreimal, zweimal, einmal.",
+    "Zum Schluss einmal tief durchatmen."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-014",
+   "titel": "Wolken schieben",
+   "schritte": [
+    "Alle stehen ruhig.",
+    "Beim Einatmen die Arme langsam nach oben heben.",
+    "Beim Ausatmen die Arme langsam zur Seite sinken lassen, als ob man Wolken schiebt.",
+    "Fünfmal wiederholen."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-015",
+   "titel": "Augen-Pause",
+   "schritte": [
+    "Alle sitzen gerade.",
+    "Augen schließen und bis 10 zählen.",
+    "Augen öffnen und weit in die Ferne schauen, dann auf die Nasenspitze.",
+    "Die Augen langsam im Kreis bewegen, links und rechts herum."
+   ],
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "bp-016",
+   "titel": "Gleichgewicht",
+   "schritte": [
+    "Alle stehen neben dem Platz.",
+    "Auf einem Bein stehen und bis 15 zählen.",
+    "Dann das andere Bein.",
+    "Wer es schafft: Dabei die Augen schließen."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-017",
+   "titel": "Stille Post mit Bewegung",
+   "schritte": [
+    "Alle stehen.",
+    "Ein Kind macht eine Bewegung vor.",
+    "Das nächste macht sie nach und fügt eine eigene hinzu.",
+    "So geht es durch die Reihe weiter."
+   ],
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "bp-018",
+   "titel": "Pizzabäcker",
+   "schritte": [
+    "Immer zwei Kinder: Eines sitzt, das andere steht dahinter.",
+    "Das stehende Kind „backt“ vorsichtig eine Pizza auf dem Rücken: Teig kneten, Tomaten verteilen, Käse streuen.",
+    "Nur sanft drücken! Dann tauschen."
+   ],
+   "stufen": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "bp-019",
+   "titel": "Fit mit dem Stuhl",
+   "schritte": [
+    "Alle sitzen vorne auf der Stuhlkante.",
+    "Beide Beine gestreckt anheben und bis 5 zählen.",
+    "Dann im Sitzen auf der Stelle „laufen“.",
+    "Zum Schluss dreimal aufstehen und wieder hinsetzen, ohne die Hände zu benutzen."
+   ],
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "bp-020",
+   "titel": "Rechnen mit dem Körper",
+   "schritte": [
+    "Alle stehen.",
+    "Die Lehrkraft nennt eine einfache Rechenaufgabe.",
+    "Alle hüpfen das Ergebnis, z. B. bei 2 + 3 fünfmal."
+   ],
+   "stufen": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "bp-021",
+   "titel": "Die Welle",
+   "schritte": [
+    "Alle sitzen.",
+    "Das erste Kind steht auf und reißt die Arme hoch, dann das nächste.",
+    "So läuft eine Welle durch die Klasse.",
+    "Danach die Welle rückwärts."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-022",
+   "titel": "Hände-Rhythmus",
+   "schritte": [
+    "Alle sitzen.",
+    "Zweimal auf die Oberschenkel klatschen, einmal in die Hände.",
+    "Alle machen den Rhythmus gemeinsam nach.",
+    "Dann wird er schneller – oder die Lehrkraft erfindet einen neuen."
+   ],
+   "stufen": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "bp-023",
+   "titel": "Ich packe meinen Koffer – mit Bewegung",
+   "schritte": [
+    "Alle stehen.",
+    "Das erste Kind sagt: „Ich packe meinen Koffer und nehme mit …“ und macht dazu eine Bewegung.",
+    "Das nächste Kind wiederholt alles und fügt etwas hinzu."
+   ],
+   "stufen": [
+    2,
+    8
+   ]
+  },
+  {
+   "id": "bp-024",
+   "titel": "Stopp-Tanz ohne Musik",
+   "schritte": [
+    "Alle stehen neben dem Platz.",
+    "Die Lehrkraft summt oder klatscht einen Rhythmus – alle tanzen auf der Stelle.",
+    "Bei Stille erstarren alle wie Statuen."
+   ],
+   "stufen": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "bp-025",
+   "titel": "Kopf, Schulter, Knie und Fuß",
+   "schritte": [
+    "Alle stehen.",
+    "Alle tippen nacheinander an: Kopf, Schultern, Knie, Füße.",
+    "Dazu sprechen alle mit.",
+    "Jede Runde wird schneller."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "bp-026",
+   "titel": "Gegensätze",
+   "schritte": [
+    "Alle stehen.",
+    "Die Lehrkraft nennt ein Wort, alle machen das Gegenteil:",
+    "„groß“ → ganz klein machen, „laut“ → leise auf der Stelle schleichen, „schnell“ → in Zeitlupe bewegen."
+   ],
+   "stufen": [
+    1,
+    6
+   ]
+  },
+  {
+   "id": "bp-027",
+   "titel": "Fingerspiel",
+   "schritte": [
+    "Alle sitzen.",
+    "Daumen und Zeigefinger beider Hände berühren sich abwechselnd mit den anderen Fingern.",
+    "Erst langsam, dann schneller.",
+    "Schwerer: rechte und linke Hand gegeneinander versetzt."
+   ],
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "bp-028",
+   "titel": "Rücken-Dehnen",
+   "schritte": [
+    "Alle stehen.",
+    "Hände über dem Kopf verschränken und sich groß machen.",
+    "Langsam nach links und rechts zur Seite neigen.",
+    "Dann die Arme hängen lassen und den Oberkörper locker nach vorne rollen."
+   ],
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "bp-029",
+   "titel": "Wörter-Hüpfen",
+   "schritte": [
+    "Alle stehen.",
+    "Die Lehrkraft nennt ein Wort.",
+    "Alle hüpfen für jede Silbe einmal: „Ba-na-ne“ = dreimal."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "bp-030",
+   "titel": "Pantomime-Berufe",
+   "schritte": [
+    "Alle stehen.",
+    "Ein Kind stellt einen Beruf ohne Worte dar.",
+    "Die anderen raten. Wer richtig rät, ist als Nächstes dran.",
+    "Höchstens 4 Runden."
+   ],
+   "stufen": [
+    2,
+    10
+   ]
+  }
+ ]
+}

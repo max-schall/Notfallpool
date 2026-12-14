@@ -1,0 +1,414 @@
+{
+ "id": "deutsch.wortfamilien",
+ "titel": "Wortfamilien",
+ "fach": "deutsch",
+ "stufen": [
+  3,
+  8
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "woerter gehören zur selben Wortfamilie (gemeinsamer Wortstamm).",
+ "items": [
+  {
+   "id": "fam-001",
+   "stamm": "fahr",
+   "woerter": [
+    "fahren",
+    "Fahrrad",
+    "Fahrer",
+    "Fahrt",
+    "abfahren",
+    "Fähre"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-002",
+   "stamm": "spiel",
+   "woerter": [
+    "spielen",
+    "Spieler",
+    "Spielplatz",
+    "Spielzeug",
+    "verspielt",
+    "Spielerin"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-003",
+   "stamm": "schreib",
+   "woerter": [
+    "schreiben",
+    "Schreibtisch",
+    "Schrift",
+    "Schreiber",
+    "beschreiben",
+    "Unterschrift"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-004",
+   "stamm": "les",
+   "woerter": [
+    "lesen",
+    "Leser",
+    "lesbar",
+    "Lesebuch",
+    "vorlesen",
+    "Lesung"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-005",
+   "stamm": "lern",
+   "woerter": [
+    "lernen",
+    "Lernende",
+    "gelernt",
+    "verlernen",
+    "Lernspiel",
+    "lernbar"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-006",
+   "stamm": "back",
+   "woerter": [
+    "backen",
+    "Bäcker",
+    "Bäckerei",
+    "Backofen",
+    "gebacken",
+    "Gebäck"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-007",
+   "stamm": "wohn",
+   "woerter": [
+    "wohnen",
+    "Wohnung",
+    "Bewohner",
+    "Wohnzimmer",
+    "bewohnt",
+    "Wohnort"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-008",
+   "stamm": "spring",
+   "woerter": [
+    "springen",
+    "Sprung",
+    "Springseil",
+    "Springer",
+    "gesprungen",
+    "Sprungbrett"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-009",
+   "stamm": "wasch",
+   "woerter": [
+    "waschen",
+    "Wäsche",
+    "Waschmaschine",
+    "Waschbecken",
+    "abwaschen",
+    "gewaschen"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-010",
+   "stamm": "kauf",
+   "woerter": [
+    "kaufen",
+    "Käufer",
+    "Kaufhaus",
+    "verkaufen",
+    "Einkauf",
+    "käuflich"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-011",
+   "stamm": "sing",
+   "woerter": [
+    "singen",
+    "Sänger",
+    "Gesang",
+    "Singvogel",
+    "gesungen",
+    "vorsingen"
+   ],
+   "stufen": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": "fam-012",
+   "stamm": "flieg",
+   "woerter": [
+    "fliegen",
+    "Flug",
+    "Flugzeug",
+    "Fliege",
+    "Flieger",
+    "geflogen"
+   ],
+   "stufen": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": "fam-013",
+   "stamm": "trink",
+   "woerter": [
+    "trinken",
+    "Getränk",
+    "Trinkflasche",
+    "getrunken",
+    "austrinken",
+    "Trank"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-014",
+   "stamm": "sitz",
+   "woerter": [
+    "sitzen",
+    "Sitz",
+    "Sitzplatz",
+    "besitzen",
+    "Sitzung",
+    "gesessen"
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "fam-015",
+   "stamm": "bau",
+   "woerter": [
+    "bauen",
+    "Bauer",
+    "Gebäude",
+    "Baustelle",
+    "Bauwerk",
+    "umbauen"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-016",
+   "stamm": "schlaf",
+   "woerter": [
+    "schlafen",
+    "Schlaf",
+    "schläfrig",
+    "Schlafzimmer",
+    "einschlafen",
+    "Schlafsack"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-017",
+   "stamm": "freu",
+   "woerter": [
+    "freuen",
+    "Freude",
+    "freudig",
+    "Vorfreude",
+    "erfreulich",
+    "erfreut"
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "fam-018",
+   "stamm": "sprech",
+   "woerter": [
+    "sprechen",
+    "Sprache",
+    "Spruch",
+    "Gespräch",
+    "versprechen",
+    "Sprecher"
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "fam-019",
+   "stamm": "helf",
+   "woerter": [
+    "helfen",
+    "Hilfe",
+    "Helfer",
+    "hilfsbereit",
+    "behilflich",
+    "hilflos"
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "fam-020",
+   "stamm": "seh",
+   "woerter": [
+    "sehen",
+    "Sicht",
+    "Fernseher",
+    "Aussicht",
+    "sichtbar",
+    "Gesicht"
+   ],
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "fam-021",
+   "stamm": "fang",
+   "woerter": [
+    "fangen",
+    "Fang",
+    "Anfang",
+    "Fänger",
+    "gefangen",
+    "Empfang"
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "fam-022",
+   "stamm": "geh",
+   "woerter": [
+    "gehen",
+    "Gang",
+    "Ausgang",
+    "Fußgänger",
+    "gegangen",
+    "vergehen"
+   ],
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "fam-023",
+   "stamm": "zieh",
+   "woerter": [
+    "ziehen",
+    "Zug",
+    "Anzug",
+    "Ziehung",
+    "umziehen",
+    "Erziehung"
+   ],
+   "stufen": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "fam-024",
+   "stamm": "mal",
+   "woerter": [
+    "malen",
+    "Maler",
+    "Malerei",
+    "Malkasten",
+    "bemalt",
+    "ausmalen"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "fam-025",
+   "stamm": "koch",
+   "woerter": [
+    "kochen",
+    "Koch",
+    "Köchin",
+    "Kochtopf",
+    "Küche",
+    "gekocht"
+   ],
+   "stufen": [
+    3,
+    8
+   ]
+  }
+ ]
+}

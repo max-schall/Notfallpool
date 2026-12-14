@@ -1,0 +1,283 @@
+{
+ "id": "deutsch.sprichwoerter",
+ "titel": "Sprichwörter mit Bedeutung",
+ "fach": "deutsch",
+ "stufen": [
+  5,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "sw-001",
+   "sprichwort": "Übung macht den Meister.",
+   "bedeutung": "Wer viel übt, wird gut.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-002",
+   "sprichwort": "Aller Anfang ist schwer.",
+   "bedeutung": "Am Anfang fällt einem etwas Neues oft schwer.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-003",
+   "sprichwort": "Wer zuletzt lacht, lacht am besten.",
+   "bedeutung": "Wer am Ende Erfolg hat, ist der eigentliche Gewinner.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-004",
+   "sprichwort": "Morgenstund hat Gold im Mund.",
+   "bedeutung": "Früh am Tag kann man gut arbeiten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-005",
+   "sprichwort": "Ohne Fleiß kein Preis.",
+   "bedeutung": "Erfolg bekommt man nur mit Anstrengung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-006",
+   "sprichwort": "Lügen haben kurze Beine.",
+   "bedeutung": "Lügen kommen schnell ans Licht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-007",
+   "sprichwort": "Viele Köche verderben den Brei.",
+   "bedeutung": "Wenn zu viele mitbestimmen, klappt es nicht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-008",
+   "sprichwort": "Der Apfel fällt nicht weit vom Stamm.",
+   "bedeutung": "Kinder sind ihren Eltern oft ähnlich.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-009",
+   "sprichwort": "Wer andern eine Grube gräbt, fällt selbst hinein.",
+   "bedeutung": "Wer anderen schaden will, schadet sich oft selbst.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-010",
+   "sprichwort": "Eile mit Weile.",
+   "bedeutung": "Wer sich zu sehr beeilt, macht Fehler.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-011",
+   "sprichwort": "Was Hänschen nicht lernt, lernt Hans nimmermehr.",
+   "bedeutung": "Was man als Kind lernt, fällt einem später leichter.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "sw-012",
+   "sprichwort": "Den Wald vor lauter Bäumen nicht sehen.",
+   "bedeutung": "Vor lauter Einzelheiten das Wichtige übersehen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sw-013",
+   "sprichwort": "Reden ist Silber, Schweigen ist Gold.",
+   "bedeutung": "Manchmal ist es klüger, nichts zu sagen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-014",
+   "sprichwort": "Kleider machen Leute.",
+   "bedeutung": "Wie man aussieht, beeinflusst, wie andere einen behandeln.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-015",
+   "sprichwort": "Steter Tropfen höhlt den Stein.",
+   "bedeutung": "Mit Ausdauer erreicht man auch Schwieriges.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-016",
+   "sprichwort": "Wo ein Wille ist, ist auch ein Weg.",
+   "bedeutung": "Wer etwas wirklich will, findet eine Lösung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-017",
+   "sprichwort": "Gemeinsam sind wir stark.",
+   "bedeutung": "Zusammen schafft man mehr als allein.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-018",
+   "sprichwort": "Der Ton macht die Musik.",
+   "bedeutung": "Es kommt darauf an, wie man etwas sagt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-019",
+   "sprichwort": "Geteiltes Leid ist halbes Leid.",
+   "bedeutung": "Wenn man Sorgen teilt, sind sie leichter zu tragen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-020",
+   "sprichwort": "Hochmut kommt vor dem Fall.",
+   "bedeutung": "Wer überheblich ist, scheitert oft.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sw-021",
+   "sprichwort": "Wer A sagt, muss auch B sagen.",
+   "bedeutung": "Wer etwas anfängt, muss es auch zu Ende bringen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-022",
+   "sprichwort": "Ende gut, alles gut.",
+   "bedeutung": "Wenn der Schluss gut ist, sind die Probleme vergessen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-023",
+   "sprichwort": "Stille Wasser sind tief.",
+   "bedeutung": "Ruhige Menschen haben oft mehr im Kopf, als man denkt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sw-024",
+   "sprichwort": "Man soll den Tag nicht vor dem Abend loben.",
+   "bedeutung": "Man soll sich nicht zu früh freuen.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "sw-025",
+   "sprichwort": "Einem geschenkten Gaul schaut man nicht ins Maul.",
+   "bedeutung": "Bei Geschenken soll man nicht nach Fehlern suchen.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "sw-026",
+   "sprichwort": "In der Kürze liegt die Würze.",
+   "bedeutung": "Kurz und knapp ist oft am besten.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "sw-027",
+   "sprichwort": "Wie man in den Wald hineinruft, so schallt es heraus.",
+   "bedeutung": "Wie man andere behandelt, so wird man selbst behandelt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-028",
+   "sprichwort": "Vorsicht ist besser als Nachsicht.",
+   "bedeutung": "Lieber vorher aufpassen, als hinterher den Schaden haben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "sw-029",
+   "sprichwort": "Die Zeit heilt alle Wunden.",
+   "bedeutung": "Mit der Zeit wird Kummer weniger.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "sw-030",
+   "sprichwort": "Kommt Zeit, kommt Rat.",
+   "bedeutung": "Für viele Probleme findet sich mit der Zeit eine Lösung.",
+   "stufen": [
+    5,
+    10
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3204 @@
+{
+ "id": "englisch.vokabeln",
+ "titel": "Wortschatz Englisch nach Klassenstufen",
+ "fach": "englisch",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "hinweis": "stufen = Klassen, in denen das Wort geübt wird. Deutsche Bedeutung mit Artikel; Berufe in beiden Formen.",
+ "items": [
+  {
+   "id": "v-001",
+   "en": "red",
+   "de": "rot",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-002",
+   "en": "blue",
+   "de": "blau",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-003",
+   "en": "green",
+   "de": "grün",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-004",
+   "en": "yellow",
+   "de": "gelb",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-005",
+   "en": "orange",
+   "de": "orange",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-006",
+   "en": "pink",
+   "de": "rosa",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-007",
+   "en": "purple",
+   "de": "lila",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-008",
+   "en": "brown",
+   "de": "braun",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-009",
+   "en": "black",
+   "de": "schwarz",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-010",
+   "en": "white",
+   "de": "weiß",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-011",
+   "en": "grey",
+   "de": "grau",
+   "thema": "colours",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-012",
+   "en": "cat",
+   "de": "die Katze",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-013",
+   "en": "dog",
+   "de": "der Hund",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-014",
+   "en": "bird",
+   "de": "der Vogel",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-015",
+   "en": "fish",
+   "de": "der Fisch",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-016",
+   "en": "mouse",
+   "de": "die Maus",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-017",
+   "en": "horse",
+   "de": "das Pferd",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-018",
+   "en": "cow",
+   "de": "die Kuh",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-019",
+   "en": "pig",
+   "de": "das Schwein",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-020",
+   "en": "duck",
+   "de": "die Ente",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-021",
+   "en": "rabbit",
+   "de": "das Kaninchen",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-022",
+   "en": "frog",
+   "de": "der Frosch",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-023",
+   "en": "lion",
+   "de": "der Löwe",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-024",
+   "en": "elephant",
+   "de": "der Elefant",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-025",
+   "en": "monkey",
+   "de": "der Affe",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-026",
+   "en": "bear",
+   "de": "der Bär",
+   "thema": "animals",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-027",
+   "en": "head",
+   "de": "der Kopf",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-028",
+   "en": "nose",
+   "de": "die Nase",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-029",
+   "en": "eyes",
+   "de": "die Augen",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-030",
+   "en": "ears",
+   "de": "die Ohren",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-031",
+   "en": "mouth",
+   "de": "der Mund",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-032",
+   "en": "hand",
+   "de": "die Hand",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-033",
+   "en": "arm",
+   "de": "der Arm",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-034",
+   "en": "leg",
+   "de": "das Bein",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-035",
+   "en": "foot",
+   "de": "der Fuß",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-036",
+   "en": "hair",
+   "de": "die Haare",
+   "thema": "body",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-037",
+   "en": "mum",
+   "de": "die Mama",
+   "thema": "family",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-038",
+   "en": "dad",
+   "de": "der Papa",
+   "thema": "family",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-039",
+   "en": "sister",
+   "de": "die Schwester",
+   "thema": "family",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-040",
+   "en": "brother",
+   "de": "der Bruder",
+   "thema": "family",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-041",
+   "en": "grandma",
+   "de": "die Oma",
+   "thema": "family",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-042",
+   "en": "grandpa",
+   "de": "der Opa",
+   "thema": "family",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-043",
+   "en": "baby",
+   "de": "das Baby",
+   "thema": "family",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-044",
+   "en": "friend",
+   "de": "der Freund / die Freundin",
+   "thema": "family",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-045",
+   "en": "apple",
+   "de": "der Apfel",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-046",
+   "en": "banana",
+   "de": "die Banane",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-047",
+   "en": "bread",
+   "de": "das Brot",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-048",
+   "en": "milk",
+   "de": "die Milch",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-049",
+   "en": "water",
+   "de": "das Wasser",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-050",
+   "en": "cake",
+   "de": "der Kuchen",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-051",
+   "en": "egg",
+   "de": "das Ei",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-052",
+   "en": "cheese",
+   "de": "der Käse",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-053",
+   "en": "orange juice",
+   "de": "der Orangensaft",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-054",
+   "en": "pizza",
+   "de": "die Pizza",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-055",
+   "en": "ice cream",
+   "de": "das Eis",
+   "thema": "food",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-056",
+   "en": "ball",
+   "de": "der Ball",
+   "thema": "toys",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-057",
+   "en": "doll",
+   "de": "die Puppe",
+   "thema": "toys",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-058",
+   "en": "car",
+   "de": "das Auto",
+   "thema": "toys",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-059",
+   "en": "teddy",
+   "de": "der Teddy",
+   "thema": "toys",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-060",
+   "en": "kite",
+   "de": "der Drachen",
+   "thema": "toys",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-061",
+   "en": "bike",
+   "de": "das Fahrrad",
+   "thema": "toys",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-062",
+   "en": "book",
+   "de": "das Buch",
+   "thema": "toys",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-063",
+   "en": "train",
+   "de": "der Zug",
+   "thema": "toys",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "v-064",
+   "en": "pencil",
+   "de": "der Bleistift",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-065",
+   "en": "pen",
+   "de": "der Kuli / Füller",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-066",
+   "en": "rubber",
+   "de": "der Radiergummi",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-067",
+   "en": "ruler",
+   "de": "das Lineal",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-068",
+   "en": "schoolbag",
+   "de": "die Schultasche",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-069",
+   "en": "pencil case",
+   "de": "das Mäppchen",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-070",
+   "en": "glue",
+   "de": "der Kleber",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-071",
+   "en": "scissors",
+   "de": "die Schere",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-072",
+   "en": "teacher",
+   "de": "die Lehrerin / der Lehrer",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-073",
+   "en": "classroom",
+   "de": "das Klassenzimmer",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-074",
+   "en": "desk",
+   "de": "der Schreibtisch / das Pult",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-075",
+   "en": "chair",
+   "de": "der Stuhl",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-076",
+   "en": "board",
+   "de": "die Tafel",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-077",
+   "en": "exercise book",
+   "de": "das Heft",
+   "thema": "school",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-078",
+   "en": "T-shirt",
+   "de": "das T-Shirt",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-079",
+   "en": "jumper",
+   "de": "der Pullover",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-080",
+   "en": "trousers",
+   "de": "die Hose",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-081",
+   "en": "jeans",
+   "de": "die Jeans",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-082",
+   "en": "skirt",
+   "de": "der Rock",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-083",
+   "en": "dress",
+   "de": "das Kleid",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-084",
+   "en": "shoes",
+   "de": "die Schuhe",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-085",
+   "en": "socks",
+   "de": "die Socken",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-086",
+   "en": "jacket",
+   "de": "die Jacke",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-087",
+   "en": "cap",
+   "de": "die Kappe",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-088",
+   "en": "hat",
+   "de": "der Hut",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-089",
+   "en": "scarf",
+   "de": "der Schal",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-090",
+   "en": "gloves",
+   "de": "die Handschuhe",
+   "thema": "clothes",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-091",
+   "en": "sun",
+   "de": "die Sonne",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-092",
+   "en": "rain",
+   "de": "der Regen",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-093",
+   "en": "snow",
+   "de": "der Schnee",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-094",
+   "en": "wind",
+   "de": "der Wind",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-095",
+   "en": "cloud",
+   "de": "die Wolke",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-096",
+   "en": "sunny",
+   "de": "sonnig",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-097",
+   "en": "rainy",
+   "de": "regnerisch",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-098",
+   "en": "windy",
+   "de": "windig",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-099",
+   "en": "cold",
+   "de": "kalt",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-100",
+   "en": "hot",
+   "de": "heiß",
+   "thema": "weather",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-101",
+   "en": "Monday",
+   "de": "Montag",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-102",
+   "en": "Tuesday",
+   "de": "Dienstag",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-103",
+   "en": "Wednesday",
+   "de": "Mittwoch",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-104",
+   "en": "Thursday",
+   "de": "Donnerstag",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-105",
+   "en": "Friday",
+   "de": "Freitag",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-106",
+   "en": "Saturday",
+   "de": "Samstag",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-107",
+   "en": "Sunday",
+   "de": "Sonntag",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-108",
+   "en": "week",
+   "de": "die Woche",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-109",
+   "en": "weekend",
+   "de": "das Wochenende",
+   "thema": "days",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-110",
+   "en": "January",
+   "de": "Januar",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-111",
+   "en": "February",
+   "de": "Februar",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-112",
+   "en": "March",
+   "de": "März",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-113",
+   "en": "April",
+   "de": "April",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-114",
+   "en": "May",
+   "de": "Mai",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-115",
+   "en": "June",
+   "de": "Juni",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-116",
+   "en": "July",
+   "de": "Juli",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-117",
+   "en": "August",
+   "de": "August",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-118",
+   "en": "September",
+   "de": "September",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-119",
+   "en": "October",
+   "de": "Oktober",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-120",
+   "en": "November",
+   "de": "November",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-121",
+   "en": "December",
+   "de": "Dezember",
+   "thema": "months",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-122",
+   "en": "house",
+   "de": "das Haus",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-123",
+   "en": "flat",
+   "de": "die Wohnung",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-124",
+   "en": "kitchen",
+   "de": "die Küche",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-125",
+   "en": "bathroom",
+   "de": "das Badezimmer",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-126",
+   "en": "bedroom",
+   "de": "das Schlafzimmer",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-127",
+   "en": "living room",
+   "de": "das Wohnzimmer",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-128",
+   "en": "garden",
+   "de": "der Garten",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-129",
+   "en": "door",
+   "de": "die Tür",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-130",
+   "en": "window",
+   "de": "das Fenster",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-131",
+   "en": "bed",
+   "de": "das Bett",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-132",
+   "en": "table",
+   "de": "der Tisch",
+   "thema": "house",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "v-133",
+   "en": "to swim",
+   "de": "schwimmen",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-134",
+   "en": "to ride a bike",
+   "de": "Fahrrad fahren",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-135",
+   "en": "to read",
+   "de": "lesen",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-136",
+   "en": "to dance",
+   "de": "tanzen",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-137",
+   "en": "to sing",
+   "de": "singen",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-138",
+   "en": "to play the guitar",
+   "de": "Gitarre spielen",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-139",
+   "en": "to watch TV",
+   "de": "fernsehen",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-140",
+   "en": "to play football",
+   "de": "Fußball spielen",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-141",
+   "en": "to meet friends",
+   "de": "Freunde treffen",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-142",
+   "en": "hobby",
+   "de": "das Hobby",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-143",
+   "en": "club",
+   "de": "der Verein / die AG",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-144",
+   "en": "team",
+   "de": "die Mannschaft",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-145",
+   "en": "match",
+   "de": "das Spiel (Wettkampf)",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-146",
+   "en": "to collect",
+   "de": "sammeln",
+   "thema": "free time",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-147",
+   "en": "town",
+   "de": "die Stadt",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-148",
+   "en": "street",
+   "de": "die Straße",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-149",
+   "en": "shop",
+   "de": "das Geschäft",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-150",
+   "en": "supermarket",
+   "de": "der Supermarkt",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-151",
+   "en": "station",
+   "de": "der Bahnhof",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-152",
+   "en": "bus stop",
+   "de": "die Bushaltestelle",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-153",
+   "en": "library",
+   "de": "die Bücherei",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-154",
+   "en": "hospital",
+   "de": "das Krankenhaus",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-155",
+   "en": "park",
+   "de": "der Park",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-156",
+   "en": "church",
+   "de": "die Kirche",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-157",
+   "en": "bridge",
+   "de": "die Brücke",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-158",
+   "en": "cinema",
+   "de": "das Kino",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-159",
+   "en": "swimming pool",
+   "de": "das Schwimmbad",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-160",
+   "en": "post office",
+   "de": "die Post",
+   "thema": "town",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-161",
+   "en": "breakfast",
+   "de": "das Frühstück",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-162",
+   "en": "lunch",
+   "de": "das Mittagessen",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-163",
+   "en": "dinner",
+   "de": "das Abendessen",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-164",
+   "en": "vegetables",
+   "de": "das Gemüse",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-165",
+   "en": "fruit",
+   "de": "das Obst",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-166",
+   "en": "chicken",
+   "de": "das Hähnchen",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-167",
+   "en": "potatoes",
+   "de": "die Kartoffeln",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-168",
+   "en": "rice",
+   "de": "der Reis",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-169",
+   "en": "sandwich",
+   "de": "das belegte Brot",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-170",
+   "en": "bottle",
+   "de": "die Flasche",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-171",
+   "en": "money",
+   "de": "das Geld",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-172",
+   "en": "price",
+   "de": "der Preis",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-173",
+   "en": "expensive",
+   "de": "teuer",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-174",
+   "en": "cheap",
+   "de": "billig",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-175",
+   "en": "to buy",
+   "de": "kaufen",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-176",
+   "en": "to pay",
+   "de": "bezahlen",
+   "thema": "food and shopping",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-177",
+   "en": "to get up",
+   "de": "aufstehen",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-178",
+   "en": "to have breakfast",
+   "de": "frühstücken",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-179",
+   "en": "to go to school",
+   "de": "zur Schule gehen",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-180",
+   "en": "to do homework",
+   "de": "Hausaufgaben machen",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-181",
+   "en": "to go to bed",
+   "de": "ins Bett gehen",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-182",
+   "en": "always",
+   "de": "immer",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-183",
+   "en": "usually",
+   "de": "normalerweise",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-184",
+   "en": "often",
+   "de": "oft",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-185",
+   "en": "sometimes",
+   "de": "manchmal",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-186",
+   "en": "never",
+   "de": "nie",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-187",
+   "en": "early",
+   "de": "früh",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-188",
+   "en": "late",
+   "de": "spät",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-189",
+   "en": "tired",
+   "de": "müde",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-190",
+   "en": "hungry",
+   "de": "hungrig",
+   "thema": "everyday life",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-191",
+   "en": "tall",
+   "de": "groß (Person)",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-192",
+   "en": "short",
+   "de": "klein / kurz",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-193",
+   "en": "young",
+   "de": "jung",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-194",
+   "en": "old",
+   "de": "alt",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-195",
+   "en": "friendly",
+   "de": "freundlich",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-196",
+   "en": "funny",
+   "de": "lustig",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-197",
+   "en": "shy",
+   "de": "schüchtern",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-198",
+   "en": "clever",
+   "de": "klug",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-199",
+   "en": "lazy",
+   "de": "faul",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-200",
+   "en": "neighbour",
+   "de": "der Nachbar / die Nachbarin",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-201",
+   "en": "uncle",
+   "de": "der Onkel",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-202",
+   "en": "aunt",
+   "de": "die Tante",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-203",
+   "en": "cousin",
+   "de": "der Cousin / die Cousine",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-204",
+   "en": "parents",
+   "de": "die Eltern",
+   "thema": "people",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "v-205",
+   "en": "journey",
+   "de": "die Reise",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-206",
+   "en": "trip",
+   "de": "der Ausflug",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-207",
+   "en": "holiday",
+   "de": "der Urlaub / die Ferien",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-208",
+   "en": "luggage",
+   "de": "das Gepäck",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-209",
+   "en": "suitcase",
+   "de": "der Koffer",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-210",
+   "en": "ticket",
+   "de": "die Fahrkarte",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-211",
+   "en": "platform",
+   "de": "der Bahnsteig",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-212",
+   "en": "airport",
+   "de": "der Flughafen",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-213",
+   "en": "flight",
+   "de": "der Flug",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-214",
+   "en": "to arrive",
+   "de": "ankommen",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-215",
+   "en": "to leave",
+   "de": "abfahren / verlassen",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-216",
+   "en": "abroad",
+   "de": "im Ausland",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-217",
+   "en": "sightseeing",
+   "de": "Besichtigungen",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-218",
+   "en": "accommodation",
+   "de": "die Unterkunft",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-219",
+   "en": "map",
+   "de": "die Landkarte / der Stadtplan",
+   "thema": "travel",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-220",
+   "en": "job",
+   "de": "die Arbeitsstelle / der Beruf",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-221",
+   "en": "to work",
+   "de": "arbeiten",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-222",
+   "en": "nurse",
+   "de": "die Pflegekraft",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-223",
+   "en": "doctor",
+   "de": "die Ärztin / der Arzt",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-224",
+   "en": "mechanic",
+   "de": "die Mechanikerin / der Mechaniker",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-225",
+   "en": "cook",
+   "de": "die Köchin / der Koch",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-226",
+   "en": "farmer",
+   "de": "die Landwirtin / der Landwirt",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-227",
+   "en": "police officer",
+   "de": "die Polizistin / der Polizist",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-228",
+   "en": "engineer",
+   "de": "die Ingenieurin / der Ingenieur",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-229",
+   "en": "shop assistant",
+   "de": "die Verkäuferin / der Verkäufer",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-230",
+   "en": "to earn",
+   "de": "verdienen",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-231",
+   "en": "salary",
+   "de": "das Gehalt",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-232",
+   "en": "interview",
+   "de": "das Vorstellungsgespräch",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-233",
+   "en": "experience",
+   "de": "die Erfahrung",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-234",
+   "en": "skills",
+   "de": "die Fähigkeiten",
+   "thema": "jobs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-235",
+   "en": "happy",
+   "de": "glücklich",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-236",
+   "en": "sad",
+   "de": "traurig",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-237",
+   "en": "angry",
+   "de": "wütend",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-238",
+   "en": "worried",
+   "de": "besorgt",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-239",
+   "en": "nervous",
+   "de": "nervös",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-240",
+   "en": "excited",
+   "de": "aufgeregt (freudig)",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-241",
+   "en": "bored",
+   "de": "gelangweilt",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-242",
+   "en": "surprised",
+   "de": "überrascht",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-243",
+   "en": "scared",
+   "de": "verängstigt",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-244",
+   "en": "proud",
+   "de": "stolz",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-245",
+   "en": "jealous",
+   "de": "eifersüchtig",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-246",
+   "en": "embarrassed",
+   "de": "verlegen",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-247",
+   "en": "relieved",
+   "de": "erleichtert",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-248",
+   "en": "disappointed",
+   "de": "enttäuscht",
+   "thema": "feelings",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-249",
+   "en": "smartphone",
+   "de": "das Smartphone",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-250",
+   "en": "screen",
+   "de": "der Bildschirm",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-251",
+   "en": "message",
+   "de": "die Nachricht",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-252",
+   "en": "to download",
+   "de": "herunterladen",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-253",
+   "en": "to post",
+   "de": "posten / veröffentlichen",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-254",
+   "en": "to share",
+   "de": "teilen",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-255",
+   "en": "password",
+   "de": "das Passwort",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-256",
+   "en": "online",
+   "de": "online",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-257",
+   "en": "app",
+   "de": "die App",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-258",
+   "en": "video",
+   "de": "das Video",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-259",
+   "en": "news",
+   "de": "die Nachrichten",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-260",
+   "en": "advert",
+   "de": "die Werbung",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-261",
+   "en": "to search",
+   "de": "suchen",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-262",
+   "en": "website",
+   "de": "die Webseite",
+   "thema": "media",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-263",
+   "en": "to decide",
+   "de": "entscheiden",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-264",
+   "en": "to explain",
+   "de": "erklären",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-265",
+   "en": "to describe",
+   "de": "beschreiben",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-266",
+   "en": "to borrow",
+   "de": "ausleihen (von jemandem)",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-267",
+   "en": "to lend",
+   "de": "verleihen",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-268",
+   "en": "to forget",
+   "de": "vergessen",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-269",
+   "en": "to remember",
+   "de": "sich erinnern",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-270",
+   "en": "to win",
+   "de": "gewinnen",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-271",
+   "en": "to lose",
+   "de": "verlieren",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-272",
+   "en": "to choose",
+   "de": "wählen / aussuchen",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-273",
+   "en": "to agree",
+   "de": "zustimmen",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-274",
+   "en": "to complain",
+   "de": "sich beschweren",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-275",
+   "en": "to invite",
+   "de": "einladen",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-276",
+   "en": "to apologize",
+   "de": "sich entschuldigen",
+   "thema": "verbs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "v-277",
+   "en": "environment",
+   "de": "die Umwelt",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-278",
+   "en": "pollution",
+   "de": "die Verschmutzung",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-279",
+   "en": "climate change",
+   "de": "der Klimawandel",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-280",
+   "en": "to recycle",
+   "de": "recyceln",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-281",
+   "en": "rubbish",
+   "de": "der Müll",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-282",
+   "en": "waste",
+   "de": "die Verschwendung / der Abfall",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-283",
+   "en": "renewable energy",
+   "de": "erneuerbare Energie",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-284",
+   "en": "to protect",
+   "de": "schützen",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-285",
+   "en": "to reduce",
+   "de": "verringern",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-286",
+   "en": "plastic",
+   "de": "das Plastik",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-287",
+   "en": "species",
+   "de": "die Art (Tier/Pflanze)",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-288",
+   "en": "drought",
+   "de": "die Dürre",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-289",
+   "en": "flood",
+   "de": "die Überschwemmung",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-290",
+   "en": "sustainable",
+   "de": "nachhaltig",
+   "thema": "environment",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-291",
+   "en": "society",
+   "de": "die Gesellschaft",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-292",
+   "en": "government",
+   "de": "die Regierung",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-293",
+   "en": "election",
+   "de": "die Wahl",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-294",
+   "en": "to vote",
+   "de": "wählen (abstimmen)",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-295",
+   "en": "law",
+   "de": "das Gesetz",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-296",
+   "en": "rights",
+   "de": "die Rechte",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-297",
+   "en": "equality",
+   "de": "die Gleichberechtigung",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-298",
+   "en": "to protest",
+   "de": "protestieren",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-299",
+   "en": "opinion",
+   "de": "die Meinung",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-300",
+   "en": "to argue",
+   "de": "argumentieren / streiten",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-301",
+   "en": "volunteer",
+   "de": "die/der Freiwillige",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-302",
+   "en": "community",
+   "de": "die Gemeinschaft",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-303",
+   "en": "responsibility",
+   "de": "die Verantwortung",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-304",
+   "en": "freedom",
+   "de": "die Freiheit",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-305",
+   "en": "discrimination",
+   "de": "die Diskriminierung",
+   "thema": "society",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-306",
+   "en": "career",
+   "de": "die Laufbahn",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-307",
+   "en": "apprenticeship",
+   "de": "die Ausbildung",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-308",
+   "en": "application",
+   "de": "die Bewerbung",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-309",
+   "en": "to apply for",
+   "de": "sich bewerben um",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-310",
+   "en": "employer",
+   "de": "der Arbeitgeber / die Arbeitgeberin",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-311",
+   "en": "employee",
+   "de": "der Arbeitnehmer / die Arbeitnehmerin",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-312",
+   "en": "qualification",
+   "de": "die Qualifikation",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-313",
+   "en": "reliable",
+   "de": "zuverlässig",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-314",
+   "en": "to improve",
+   "de": "verbessern",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-315",
+   "en": "goal",
+   "de": "das Ziel",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-316",
+   "en": "to achieve",
+   "de": "erreichen",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-317",
+   "en": "challenge",
+   "de": "die Herausforderung",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-318",
+   "en": "advantage",
+   "de": "der Vorteil",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "v-319",
+   "en": "disadvantage",
+   "de": "der Nachteil",
+   "thema": "work and future",
+   "stufen": [
+    9,
+    10
+   ]
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "id": "deutsch.reizwoerter",
+ "titel": "Reizwörter für Geschichten",
+ "fach": "deutsch",
+ "stufen": [
+  2,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "rw-001",
+   "wort": "Schlüssel",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-002",
+   "wort": "Gewitter",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-003",
+   "wort": "Baumhaus",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-004",
+   "wort": "Katze",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-005",
+   "wort": "Rucksack",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-006",
+   "wort": "Geheimnis",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-007",
+   "wort": "Kuchen",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-008",
+   "wort": "Fahrrad",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-009",
+   "wort": "Laterne",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-010",
+   "wort": "Schatzkarte",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-011",
+   "wort": "Hund",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-012",
+   "wort": "Ballon",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-013",
+   "wort": "Schneemann",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-014",
+   "wort": "Zauberstab",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-015",
+   "wort": "Eichhörnchen",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-016",
+   "wort": "Höhle",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-017",
+   "wort": "Regenschirm",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-018",
+   "wort": "Brief",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-019",
+   "wort": "Taschenlampe",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-020",
+   "wort": "Drache",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-021",
+   "wort": "Zirkus",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-022",
+   "wort": "Schuh",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-023",
+   "wort": "Brücke",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-024",
+   "wort": "Pfütze",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-025",
+   "wort": "Geburtstag",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-026",
+   "wort": "Insel",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-027",
+   "wort": "Roboter",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-028",
+   "wort": "Muschel",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-029",
+   "wort": "Kiste",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-030",
+   "wort": "Wald",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "rw-031",
+   "wort": "Spiegel",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-032",
+   "wort": "Funkloch",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-033",
+   "wort": "Bahnhof",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-034",
+   "wort": "Notiz",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-035",
+   "wort": "Nebel",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-036",
+   "wort": "Tagebuch",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-037",
+   "wort": "Handy",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-038",
+   "wort": "Leuchtturm",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-039",
+   "wort": "Stromausfall",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-040",
+   "wort": "Fotoalbum",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-041",
+   "wort": "Fundbüro",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-042",
+   "wort": "Zeitmaschine",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-043",
+   "wort": "Klassenfahrt",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-044",
+   "wort": "Postkarte",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-045",
+   "wort": "Dachboden",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-046",
+   "wort": "Kompass",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-047",
+   "wort": "Flaschenpost",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-048",
+   "wort": "Mitternacht",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-049",
+   "wort": "Gipfel",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-050",
+   "wort": "Fahrstuhl",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-051",
+   "wort": "Museum",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-052",
+   "wort": "Schulball",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-053",
+   "wort": "Zeltlager",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-054",
+   "wort": "Wettrennen",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-055",
+   "wort": "Erfindung",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-056",
+   "wort": "Verdacht",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-057",
+   "wort": "Wetterbericht",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-058",
+   "wort": "Ferienjob",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-059",
+   "wort": "Geräusch",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rw-060",
+   "wort": "Umzug",
+   "stufen": [
+    5,
+    10
+   ]
+  }
+ ]
+}

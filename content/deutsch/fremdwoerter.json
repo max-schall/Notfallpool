@@ -1,0 +1,553 @@
+{
+ "id": "deutsch.fremdwoerter",
+ "titel": "Fremdwörter und ihre Bedeutung",
+ "fach": "deutsch",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "fw-001",
+   "wort": "Biografie",
+   "bedeutung": "Lebensbeschreibung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-002",
+   "wort": "Demokratie",
+   "bedeutung": "Herrschaft des Volkes",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-003",
+   "wort": "Initiative",
+   "bedeutung": "erster Schritt, Anstoß",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fw-004",
+   "wort": "Kompromiss",
+   "bedeutung": "Einigung, bei der beide Seiten nachgeben",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-005",
+   "wort": "Konsequenz",
+   "bedeutung": "Folge",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fw-006",
+   "wort": "Kreativität",
+   "bedeutung": "Fähigkeit, Neues zu erfinden",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-007",
+   "wort": "Motivation",
+   "bedeutung": "Antrieb, Lust etwas zu tun",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-008",
+   "wort": "Perspektive",
+   "bedeutung": "Blickwinkel, Sichtweise",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-009",
+   "wort": "Prognose",
+   "bedeutung": "Vorhersage",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fw-010",
+   "wort": "Toleranz",
+   "bedeutung": "Duldung anderer Meinungen und Lebensweisen",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-011",
+   "wort": "Argument",
+   "bedeutung": "Begründung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-012",
+   "wort": "Hypothese",
+   "bedeutung": "Vermutung, die man überprüft",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-013",
+   "wort": "Diskussion",
+   "bedeutung": "Gespräch, in dem man Meinungen austauscht",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-014",
+   "wort": "Experiment",
+   "bedeutung": "Versuch",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-015",
+   "wort": "Information",
+   "bedeutung": "Auskunft, Nachricht",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-016",
+   "wort": "Konflikt",
+   "bedeutung": "Streit, Auseinandersetzung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-017",
+   "wort": "Kommunikation",
+   "bedeutung": "Verständigung, Austausch",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-018",
+   "wort": "Analyse",
+   "bedeutung": "genaue Untersuchung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-019",
+   "wort": "Definition",
+   "bedeutung": "genaue Erklärung eines Begriffs",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-020",
+   "wort": "Kritik",
+   "bedeutung": "Beurteilung, Bemängelung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-021",
+   "wort": "ignorieren",
+   "bedeutung": "nicht beachten",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-022",
+   "wort": "Kooperation",
+   "bedeutung": "Zusammenarbeit",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fw-023",
+   "wort": "Priorität",
+   "bedeutung": "Vorrang",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-024",
+   "wort": "Resultat",
+   "bedeutung": "Ergebnis",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-025",
+   "wort": "Fazit",
+   "bedeutung": "Zusammenfassung, Schlussfolgerung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-026",
+   "wort": "Intention",
+   "bedeutung": "Absicht",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-027",
+   "wort": "objektiv",
+   "bedeutung": "sachlich, unparteiisch",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-028",
+   "wort": "subjektiv",
+   "bedeutung": "persönlich, von der eigenen Sicht geprägt",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-029",
+   "wort": "Interview",
+   "bedeutung": "Befragung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-030",
+   "wort": "Kontrast",
+   "bedeutung": "starker Gegensatz",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-031",
+   "wort": "Präsentation",
+   "bedeutung": "Vorstellung, Vortrag",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-032",
+   "wort": "Rivalität",
+   "bedeutung": "Konkurrenz, Wettstreit",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-033",
+   "wort": "Solidarität",
+   "bedeutung": "Zusammenhalt, gegenseitige Hilfe",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-034",
+   "wort": "Tradition",
+   "bedeutung": "Brauch, Überlieferung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-035",
+   "wort": "Vision",
+   "bedeutung": "Zukunftsbild, Vorstellung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-036",
+   "wort": "Integration",
+   "bedeutung": "Einbeziehung in eine Gemeinschaft",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-037",
+   "wort": "chronologisch",
+   "bedeutung": "zeitlich geordnet",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fw-038",
+   "wort": "relevant",
+   "bedeutung": "wichtig, bedeutsam",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-039",
+   "wort": "ambivalent",
+   "bedeutung": "zwiespältig",
+   "stufen": [
+    10,
+    10
+   ]
+  },
+  {
+   "id": "fw-040",
+   "wort": "plausibel",
+   "bedeutung": "einleuchtend, nachvollziehbar",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-041",
+   "wort": "effizient",
+   "bedeutung": "wirksam, sparsam im Aufwand",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-042",
+   "wort": "ökologisch",
+   "bedeutung": "umweltverträglich, die Natur betreffend",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fw-043",
+   "wort": "Mobilität",
+   "bedeutung": "Beweglichkeit",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-044",
+   "wort": "Ressource",
+   "bedeutung": "Hilfsmittel, Rohstoff",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-045",
+   "wort": "Innovation",
+   "bedeutung": "Neuerung",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-046",
+   "wort": "Phänomen",
+   "bedeutung": "Erscheinung",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-047",
+   "wort": "Recherche",
+   "bedeutung": "Nachforschung",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-048",
+   "wort": "Fiktion",
+   "bedeutung": "Erfundenes",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-049",
+   "wort": "Ironie",
+   "bedeutung": "Spott, bei dem man das Gegenteil meint",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-050",
+   "wort": "Klischee",
+   "bedeutung": "eingefahrenes Vorurteil",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-051",
+   "wort": "Dilemma",
+   "bedeutung": "Zwangslage zwischen zwei schlechten Möglichkeiten",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-052",
+   "wort": "Inspiration",
+   "bedeutung": "Eingebung, Anregung",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-053",
+   "wort": "minimal",
+   "bedeutung": "sehr gering",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-054",
+   "wort": "maximal",
+   "bedeutung": "höchstens",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-055",
+   "wort": "optimal",
+   "bedeutung": "bestmöglich",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-056",
+   "wort": "spontan",
+   "bedeutung": "aus dem Augenblick heraus",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-057",
+   "wort": "defekt",
+   "bedeutung": "kaputt, beschädigt",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "fw-058",
+   "wort": "identisch",
+   "bedeutung": "völlig gleich",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-059",
+   "wort": "konstruktiv",
+   "bedeutung": "aufbauend, hilfreich",
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "fw-060",
+   "wort": "provisorisch",
+   "bedeutung": "vorläufig, behelfsmäßig",
+   "stufen": [
+    9,
+    10
+   ]
+  }
+ ]
+}

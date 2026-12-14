@@ -1,0 +1,554 @@
+{
+ "id": "deutsch.schreibimpulse",
+ "titel": "Schreibimpulse",
+ "fach": "deutsch",
+ "stufen": [
+  2,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "typ: anfang (Geschichtenanfang), brief, argument (Erörterungsfrage), beschreiben, elfchen (Thema).",
+ "items": [
+  {
+   "id": "si-001",
+   "typ": "anfang",
+   "text": "Als ich heute Morgen aufwachte, war mein Zimmer voller Luftballons …",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "si-002",
+   "typ": "anfang",
+   "text": "Plötzlich klopfte es dreimal an das Fenster. Dabei wohnen wir im vierten Stock …",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "si-003",
+   "typ": "anfang",
+   "text": "Der alte Schrank auf dem Dachboden hatte eine Tür, die ich noch nie gesehen hatte …",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "si-004",
+   "typ": "anfang",
+   "text": "„Das darf niemand erfahren!“, flüsterte mein Hund. Ja, mein Hund konnte sprechen …",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "si-005",
+   "typ": "anfang",
+   "text": "Mitten in der Mathestunde ging das Licht aus …",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "si-006",
+   "typ": "anfang",
+   "text": "Auf dem Weg zur Schule fand ich einen kleinen, glänzenden Stein …",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "si-007",
+   "typ": "anfang",
+   "text": "Als der Bus an der Endhaltestelle hielt, waren nur noch zwei Fahrgäste übrig …",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-008",
+   "typ": "anfang",
+   "text": "Die Nachricht auf meinem Handy kam von einer unbekannten Nummer …",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "si-009",
+   "typ": "anfang",
+   "text": "An diesem Tag sprachen alle Tiere im Zoo …",
+   "stufen": [
+    2,
+    5
+   ]
+  },
+  {
+   "id": "si-010",
+   "typ": "anfang",
+   "text": "Ich hatte nur einen Wunsch frei …",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "si-011",
+   "typ": "anfang",
+   "text": "Die Tür zum Klassenzimmer war verschlossen, aber von drinnen hörte man Musik …",
+   "stufen": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": "si-012",
+   "typ": "anfang",
+   "text": "Seit einer Woche lag jeden Morgen ein Zettel vor unserer Haustür …",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-013",
+   "typ": "anfang",
+   "text": "Ich wachte auf und war plötzlich so klein wie eine Ameise …",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-014",
+   "typ": "anfang",
+   "text": "Das Flugzeug landete – aber nicht dort, wo es sollte …",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-015",
+   "typ": "anfang",
+   "text": "Im Fundbüro gab es einen Koffer, den seit hundert Jahren niemand abgeholt hatte …",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-016",
+   "typ": "anfang",
+   "text": "Der Schnee fiel so dicht, dass die Schule geschlossen wurde …",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-017",
+   "typ": "anfang",
+   "text": "Als ich das alte Foto umdrehte, stand dort mein Name …",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "si-018",
+   "typ": "anfang",
+   "text": "Am letzten Ferientag geschah etwas, das ich nie vergessen werde …",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "si-019",
+   "typ": "brief",
+   "text": "Schreibe einen Brief an ein Kind in einem anderen Land. Erzähle von deiner Schule und deinen Hobbys.",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-020",
+   "typ": "brief",
+   "text": "Schreibe eine E-Mail an die Schulleitung: Du wünschst dir etwas für den Schulhof. Begründe deinen Wunsch.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-021",
+   "typ": "brief",
+   "text": "Schreibe einen Brief an dich selbst in zehn Jahren.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-022",
+   "typ": "brief",
+   "text": "Schreibe einer Person einen Dankesbrief, die dir einmal geholfen hat.",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "si-023",
+   "typ": "brief",
+   "text": "Schreibe eine Einladung zu einem Klassenfest. Denke an: Wann? Wo? Was soll man mitbringen?",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-024",
+   "typ": "brief",
+   "text": "Schreibe eine höfliche Beschwerde an einen Laden: Dein neues Spiel funktioniert nicht.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "si-025",
+   "typ": "brief",
+   "text": "Schreibe eine Postkarte aus einem erfundenen Urlaubsort.",
+   "stufen": [
+    3,
+    6
+   ]
+  },
+  {
+   "id": "si-026",
+   "typ": "brief",
+   "text": "Schreibe einen Leserbrief an die Schülerzeitung zum Thema Handyregeln an der Schule.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "si-027",
+   "typ": "argument",
+   "text": "Sollte es an Schulen jeden Tag eine Bewegungspause geben?",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-028",
+   "typ": "argument",
+   "text": "Sollten Hausaufgaben abgeschafft werden?",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-029",
+   "typ": "argument",
+   "text": "Sollten Kinder ab zehn Jahren ein eigenes Smartphone haben?",
+   "stufen": [
+    5,
+    9
+   ]
+  },
+  {
+   "id": "si-030",
+   "typ": "argument",
+   "text": "Sollte es eine Schuluniform geben?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "si-031",
+   "typ": "argument",
+   "text": "Ist ein Haustier gut für Kinder?",
+   "stufen": [
+    5,
+    8
+   ]
+  },
+  {
+   "id": "si-032",
+   "typ": "argument",
+   "text": "Sollte das Schuljahr mit einer Klassenfahrt beginnen?",
+   "stufen": [
+    5,
+    9
+   ]
+  },
+  {
+   "id": "si-033",
+   "typ": "argument",
+   "text": "Sollten Jugendliche ab 16 Jahren bei allen Wahlen wählen dürfen?",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "si-034",
+   "typ": "argument",
+   "text": "Sollten Supermärkte keine Plastiktüten mehr verkaufen dürfen?",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "si-035",
+   "typ": "argument",
+   "text": "Ist es besser, in der Stadt oder auf dem Land aufzuwachsen?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "si-036",
+   "typ": "argument",
+   "text": "Sollte jede Schule einen Schulgarten haben?",
+   "stufen": [
+    5,
+    9
+   ]
+  },
+  {
+   "id": "si-037",
+   "typ": "argument",
+   "text": "Sollte der Unterricht erst um 9 Uhr beginnen?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "si-038",
+   "typ": "argument",
+   "text": "Sollten Computerspiele als Sport anerkannt werden?",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "si-039",
+   "typ": "beschreiben",
+   "text": "Beschreibe deinen Schulweg so genau, dass jemand Fremdes ihn finden könnte.",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-040",
+   "typ": "beschreiben",
+   "text": "Beschreibe dein Lieblingsessen und wie man es zubereitet.",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-041",
+   "typ": "beschreiben",
+   "text": "Beschreibe ein Tier, ohne seinen Namen zu nennen. Die anderen sollen raten.",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "si-042",
+   "typ": "beschreiben",
+   "text": "Erkläre einem Kind aus der ersten Klasse ein Spiel, das du gut kennst.",
+   "stufen": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "si-043",
+   "typ": "beschreiben",
+   "text": "Beschreibe dein Traumzimmer.",
+   "stufen": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "si-044",
+   "typ": "beschreiben",
+   "text": "Erkläre, wie man ein Fahrrad sicher macht, bevor man losfährt.",
+   "stufen": [
+    4,
+    8
+   ]
+  },
+  {
+   "id": "si-045",
+   "typ": "beschreiben",
+   "text": "Beschreibe einen Ort, an dem du dich wohlfühlst. Was siehst, hörst und riechst du?",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "si-046",
+   "typ": "elfchen",
+   "text": "Herbst",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-047",
+   "typ": "elfchen",
+   "text": "Freundschaft",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-048",
+   "typ": "elfchen",
+   "text": "Regen",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-049",
+   "typ": "elfchen",
+   "text": "Ferien",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-050",
+   "typ": "elfchen",
+   "text": "Schnee",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-051",
+   "typ": "elfchen",
+   "text": "Meer",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-052",
+   "typ": "elfchen",
+   "text": "Mut",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-053",
+   "typ": "elfchen",
+   "text": "Nacht",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-054",
+   "typ": "elfchen",
+   "text": "Sonne",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-055",
+   "typ": "elfchen",
+   "text": "Wald",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-056",
+   "typ": "elfchen",
+   "text": "Musik",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-057",
+   "typ": "elfchen",
+   "text": "Pause",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-058",
+   "typ": "elfchen",
+   "text": "Frühling",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-059",
+   "typ": "elfchen",
+   "text": "Wind",
+   "stufen": [
+    3,
+    7
+   ]
+  },
+  {
+   "id": "si-060",
+   "typ": "elfchen",
+   "text": "Zuhause",
+   "stufen": [
+    3,
+    7
+   ]
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "id": "deutsch.satzzeichen",
+ "titel": "Sätze mit Punkt, Fragezeichen oder Ausrufezeichen",
+ "fach": "deutsch",
+ "stufen": [
+  1,
+  4
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "sz-001",
+   "satz": "Wie spät ist es",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-002",
+   "satz": "Heute scheint die Sonne",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-003",
+   "satz": "Pass auf",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-004",
+   "satz": "Hast du Hunger",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-005",
+   "satz": "Ich gehe in die Schule",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-006",
+   "satz": "Was für ein tolles Bild",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-007",
+   "satz": "Wo wohnst du",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-008",
+   "satz": "Der Hund heißt Bello",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-009",
+   "satz": "Komm sofort her",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-010",
+   "satz": "Magst du Eis",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-011",
+   "satz": "Wir spielen Fußball",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-012",
+   "satz": "Hilfe",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-013",
+   "satz": "Wann beginnt die Pause",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-014",
+   "satz": "Meine Katze ist schwarz",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-015",
+   "satz": "Wie schön das ist",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-016",
+   "satz": "Kannst du mir helfen",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-017",
+   "satz": "Im Garten wächst ein Baum",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-018",
+   "satz": "Vorsicht, heiß",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-019",
+   "satz": "Wer hat das gemacht",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-020",
+   "satz": "Ich lese ein Buch",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-021",
+   "satz": "Hör auf",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-022",
+   "satz": "Warum regnet es",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-023",
+   "satz": "Morgen ist Montag",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-024",
+   "satz": "Super gemacht",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-025",
+   "satz": "Wohin fährt der Bus",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-026",
+   "satz": "Der Apfel ist rot",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-027",
+   "satz": "Sei leise",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-028",
+   "satz": "Gehst du mit",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-029",
+   "satz": "Oma backt einen Kuchen",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-030",
+   "satz": "Toll",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-031",
+   "satz": "Wie heißt du",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-032",
+   "satz": "Die Vögel singen",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-033",
+   "satz": "Schnell weg hier",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-034",
+   "satz": "Was machst du",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-035",
+   "satz": "Ich habe einen Bruder",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-036",
+   "satz": "Wie groß der Elefant ist",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-037",
+   "satz": "Wer kommt mit",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-038",
+   "satz": "Das Auto ist blau",
+   "zeichen": ".",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-039",
+   "satz": "Halt",
+   "zeichen": "!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "sz-040",
+   "satz": "Wo ist mein Stift",
+   "zeichen": "?",
+   "stufen": [
+    1,
+    4
+   ]
+  }
+ ]
+}

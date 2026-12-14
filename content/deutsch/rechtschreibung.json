@@ -1,0 +1,1378 @@
+{
+ "id": "deutsch.rechtschreibung",
+ "titel": "Lückenwörter zur Rechtschreibung",
+ "fach": "deutsch",
+ "stufen": [
+  3,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "luecke enthält __ für die fehlenden Buchstaben; kategorie = Auswahl, die angezeigt wird.",
+ "items": [
+  {
+   "id": "rs-001",
+   "luecke": "Stra__e",
+   "loesung": "ß",
+   "wort": "Straße",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-002",
+   "luecke": "Fu__",
+   "loesung": "ß",
+   "wort": "Fuß",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-003",
+   "luecke": "Wa__er",
+   "loesung": "ss",
+   "wort": "Wasser",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-004",
+   "luecke": "Ta__e",
+   "loesung": "ss",
+   "wort": "Tasse",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-005",
+   "luecke": "Gra__",
+   "loesung": "s",
+   "wort": "Gras",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-006",
+   "luecke": "gro__",
+   "loesung": "ß",
+   "wort": "groß",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-007",
+   "luecke": "Flu__",
+   "loesung": "ss",
+   "wort": "Fluss",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-008",
+   "luecke": "Glä__er",
+   "loesung": "s",
+   "wort": "Gläser",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-009",
+   "luecke": "Schlo__",
+   "loesung": "ss",
+   "wort": "Schloss",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-010",
+   "luecke": "drau__en",
+   "loesung": "ß",
+   "wort": "draußen",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-011",
+   "luecke": "Ha__e",
+   "loesung": "s",
+   "wort": "Hase",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-012",
+   "luecke": "mü__en",
+   "loesung": "ss",
+   "wort": "müssen",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-013",
+   "luecke": "Grü__e",
+   "loesung": "ß",
+   "wort": "Grüße",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-014",
+   "luecke": "bi__chen",
+   "loesung": "ss",
+   "wort": "bisschen",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-015",
+   "luecke": "Spa__",
+   "loesung": "ß",
+   "wort": "Spaß",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-016",
+   "luecke": "Schlü__el",
+   "loesung": "ss",
+   "wort": "Schlüssel",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-017",
+   "luecke": "wei__",
+   "loesung": "ß",
+   "wort": "weiß",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-018",
+   "luecke": "Fa__",
+   "loesung": "ss",
+   "wort": "Fass",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-019",
+   "luecke": "Kla__e",
+   "loesung": "ss",
+   "wort": "Klasse",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-020",
+   "luecke": "Bu__",
+   "loesung": "s",
+   "wort": "Bus",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-021",
+   "luecke": "Gie__kanne",
+   "loesung": "ß",
+   "wort": "Gießkanne",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-022",
+   "luecke": "Ki__en",
+   "loesung": "ss",
+   "wort": "Kissen",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-023",
+   "luecke": "L__ed",
+   "loesung": "ie",
+   "wort": "Lieed",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-024",
+   "luecke": "T__ger",
+   "loesung": "i",
+   "wort": "Tiger",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-025",
+   "luecke": "W__ese",
+   "loesung": "ie",
+   "wort": "Wieese",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-026",
+   "luecke": "Br__ef",
+   "loesung": "ie",
+   "wort": "Brieef",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-027",
+   "luecke": "K__no",
+   "loesung": "i",
+   "wort": "Kino",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-028",
+   "luecke": "Sp__el",
+   "loesung": "ie",
+   "wort": "Spieel",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-029",
+   "luecke": "Kr__mi",
+   "loesung": "i",
+   "wort": "Krimi",
+   "kategorie": "i oder ie",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-030",
+   "luecke": "B__ne",
+   "loesung": "ie",
+   "wort": "Biene",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-031",
+   "luecke": "Masch__ne",
+   "loesung": "i",
+   "wort": "Maschine",
+   "kategorie": "i oder ie",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-032",
+   "luecke": "t__f",
+   "loesung": "ie",
+   "wort": "tief",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-033",
+   "luecke": "Z__ege",
+   "loesung": "ie",
+   "wort": "Zieege",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-034",
+   "luecke": "Kam__n",
+   "loesung": "i",
+   "wort": "Kamin",
+   "kategorie": "i oder ie",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-035",
+   "luecke": "Fam__lie",
+   "loesung": "i",
+   "wort": "Familie",
+   "kategorie": "i oder ie",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-036",
+   "luecke": "R__se",
+   "loesung": "ie",
+   "wort": "Riese",
+   "kategorie": "i oder ie",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-037",
+   "luecke": "V__deo",
+   "loesung": "i",
+   "wort": "Video",
+   "kategorie": "i oder ie",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-038",
+   "luecke": "Kl__nik",
+   "loesung": "i",
+   "wort": "Klinik",
+   "kategorie": "i oder ie",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "rs-039",
+   "luecke": "Ja__e",
+   "loesung": "ck",
+   "wort": "Jacke",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-040",
+   "luecke": "Schran__",
+   "loesung": "k",
+   "wort": "Schrank",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-041",
+   "luecke": "Bä__er",
+   "loesung": "ck",
+   "wort": "Bäcker",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-042",
+   "luecke": "Wol__e",
+   "loesung": "k",
+   "wort": "Wolke",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-043",
+   "luecke": "Zu__er",
+   "loesung": "ck",
+   "wort": "Zucker",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-044",
+   "luecke": "Hen__el",
+   "loesung": "k",
+   "wort": "Henkel",
+   "kategorie": "k oder ck",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-045",
+   "luecke": "Sto__",
+   "loesung": "ck",
+   "wort": "Stock",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-046",
+   "luecke": "Bal__on",
+   "loesung": "k",
+   "wort": "Balkon",
+   "kategorie": "k oder ck",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-047",
+   "luecke": "Ste__dose",
+   "loesung": "ck",
+   "wort": "Steckdose",
+   "kategorie": "k oder ck",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-048",
+   "luecke": "Pa__et",
+   "loesung": "k",
+   "wort": "Paket",
+   "kategorie": "k oder ck",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-049",
+   "luecke": "Glo__e",
+   "loesung": "ck",
+   "wort": "Glocke",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-050",
+   "luecke": "Mus__el",
+   "loesung": "k",
+   "wort": "Muskel",
+   "kategorie": "k oder ck",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-051",
+   "luecke": "Kat__e",
+   "loesung": "tz",
+   "wort": "Kattze",
+   "kategorie": "z oder tz",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-052",
+   "luecke": "Her__",
+   "loesung": "z",
+   "wort": "Herz",
+   "kategorie": "z oder tz",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-053",
+   "luecke": "Mü__e",
+   "loesung": "tz",
+   "wort": "Mütze",
+   "kategorie": "z oder tz",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-054",
+   "luecke": "Wal__er",
+   "loesung": "z",
+   "wort": "Walzer",
+   "kategorie": "z oder tz",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-055",
+   "luecke": "Bli__",
+   "loesung": "tz",
+   "wort": "Blitz",
+   "kategorie": "z oder tz",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-056",
+   "luecke": "Pil__",
+   "loesung": "z",
+   "wort": "Pilz",
+   "kategorie": "z oder tz",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-057",
+   "luecke": "Pfü__e",
+   "loesung": "tz",
+   "wort": "Pfütze",
+   "kategorie": "z oder tz",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-058",
+   "luecke": "Ker__e",
+   "loesung": "z",
+   "wort": "Kerze",
+   "kategorie": "z oder tz",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-059",
+   "luecke": "Sat__",
+   "loesung": "tz",
+   "wort": "Sattz",
+   "kategorie": "z oder tz",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-060",
+   "luecke": "Pflan__e",
+   "loesung": "z",
+   "wort": "Pflanze",
+   "kategorie": "z oder tz",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-061",
+   "luecke": "Spi__er",
+   "loesung": "tz",
+   "wort": "Spitzer",
+   "kategorie": "z oder tz",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-062",
+   "luecke": "Schmer__",
+   "loesung": "z",
+   "wort": "Schmerz",
+   "kategorie": "z oder tz",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-063",
+   "luecke": "Hun__",
+   "loesung": "d",
+   "wort": "Hund",
+   "kategorie": "d oder t",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-064",
+   "luecke": "Wal__",
+   "loesung": "d",
+   "wort": "Wald",
+   "kategorie": "d oder t",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-065",
+   "luecke": "Han__",
+   "loesung": "d",
+   "wort": "Hand",
+   "kategorie": "d oder t",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-066",
+   "luecke": "Bro__",
+   "loesung": "t",
+   "wort": "Brot",
+   "kategorie": "d oder t",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-067",
+   "luecke": "Lan__",
+   "loesung": "d",
+   "wort": "Land",
+   "kategorie": "d oder t",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-068",
+   "luecke": "Zel__",
+   "loesung": "t",
+   "wort": "Zelt",
+   "kategorie": "d oder t",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-069",
+   "luecke": "Pfer__",
+   "loesung": "d",
+   "wort": "Pferd",
+   "kategorie": "d oder t",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-070",
+   "luecke": "Bil__",
+   "loesung": "d",
+   "wort": "Bild",
+   "kategorie": "d oder t",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-071",
+   "luecke": "Lich__",
+   "loesung": "t",
+   "wort": "Licht",
+   "kategorie": "d oder t",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-072",
+   "luecke": "gesun__",
+   "loesung": "d",
+   "wort": "gesund",
+   "kategorie": "d oder t",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-073",
+   "luecke": "Kor__",
+   "loesung": "b",
+   "wort": "Korb",
+   "kategorie": "b oder p",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-074",
+   "luecke": "Sie__",
+   "loesung": "b",
+   "wort": "Sieb",
+   "kategorie": "b oder p",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-075",
+   "luecke": "Ty__",
+   "loesung": "p",
+   "wort": "Typ",
+   "kategorie": "b oder p",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-076",
+   "luecke": "Kal__",
+   "loesung": "b",
+   "wort": "Kalb",
+   "kategorie": "b oder p",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-077",
+   "luecke": "plum__",
+   "loesung": "p",
+   "wort": "plump",
+   "kategorie": "b oder p",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-078",
+   "luecke": "lie__",
+   "loesung": "b",
+   "wort": "lieb",
+   "kategorie": "b oder p",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-079",
+   "luecke": "Ber__",
+   "loesung": "g",
+   "wort": "Berg",
+   "kategorie": "g oder k",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-080",
+   "luecke": "Zwer__",
+   "loesung": "g",
+   "wort": "Zwerg",
+   "kategorie": "g oder k",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-081",
+   "luecke": "Wer__",
+   "loesung": "k",
+   "wort": "Werk",
+   "kategorie": "g oder k",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-082",
+   "luecke": "Ta__",
+   "loesung": "g",
+   "wort": "Tag",
+   "kategorie": "g oder k",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-083",
+   "luecke": "Zu__",
+   "loesung": "g",
+   "wort": "Zug",
+   "kategorie": "g oder k",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-084",
+   "luecke": "Dan__",
+   "loesung": "k",
+   "wort": "Dank",
+   "kategorie": "g oder k",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-085",
+   "luecke": "klu__",
+   "loesung": "g",
+   "wort": "klug",
+   "kategorie": "g oder k",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-086",
+   "luecke": "H__nde",
+   "loesung": "ä",
+   "wort": "Hände",
+   "kategorie": "e oder ä",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-087",
+   "luecke": "B__cker",
+   "loesung": "ä",
+   "wort": "Bäcker",
+   "kategorie": "e oder ä",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-088",
+   "luecke": "F__lder",
+   "loesung": "e",
+   "wort": "Felder",
+   "kategorie": "e oder ä",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-089",
+   "luecke": "K__lte",
+   "loesung": "ä",
+   "wort": "Kälte",
+   "kategorie": "e oder ä",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-090",
+   "luecke": "W__nde",
+   "loesung": "ä",
+   "wort": "Wände",
+   "kategorie": "e oder ä",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-091",
+   "luecke": "H__mden",
+   "loesung": "e",
+   "wort": "Hemden",
+   "kategorie": "e oder ä",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-092",
+   "luecke": "B__lle",
+   "loesung": "ä",
+   "wort": "Bälle",
+   "kategorie": "e oder ä",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-093",
+   "luecke": "Gesch__nk",
+   "loesung": "e",
+   "wort": "Geschenk",
+   "kategorie": "e oder ä",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-094",
+   "luecke": "B__me",
+   "loesung": "äu",
+   "wort": "Bäume",
+   "kategorie": "eu oder äu",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-095",
+   "luecke": "h__te",
+   "loesung": "eu",
+   "wort": "heute",
+   "kategorie": "eu oder äu",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-096",
+   "luecke": "M__se",
+   "loesung": "äu",
+   "wort": "Mäuse",
+   "kategorie": "eu oder äu",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-097",
+   "luecke": "Fr__nd",
+   "loesung": "eu",
+   "wort": "Freund",
+   "kategorie": "eu oder äu",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-098",
+   "luecke": "H__ser",
+   "loesung": "äu",
+   "wort": "Häuser",
+   "kategorie": "eu oder äu",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-099",
+   "luecke": "L__te",
+   "loesung": "eu",
+   "wort": "Leute",
+   "kategorie": "eu oder äu",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-100",
+   "luecke": "tr__men",
+   "loesung": "äu",
+   "wort": "träumen",
+   "kategorie": "eu oder äu",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-101",
+   "luecke": "F__er",
+   "loesung": "eu",
+   "wort": "Feuer",
+   "kategorie": "eu oder äu",
+   "stufen": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": "rs-102",
+   "luecke": "Za__n",
+   "loesung": "h",
+   "wort": "Zahn",
+   "kategorie": "mit oder ohne h",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-103",
+   "luecke": "Schu__",
+   "loesung": "h",
+   "wort": "Schuh",
+   "kategorie": "mit oder ohne h",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-104",
+   "luecke": "Ba__n",
+   "loesung": "h",
+   "wort": "Bahn",
+   "kategorie": "mit oder ohne h",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-105",
+   "luecke": "B__t",
+   "loesung": "oo",
+   "wort": "Boot",
+   "kategorie": "o oder oo",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-106",
+   "luecke": "M__r",
+   "loesung": "oo",
+   "wort": "Moor",
+   "kategorie": "o oder oo",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-107",
+   "luecke": "S__",
+   "loesung": "ee",
+   "wort": "See",
+   "kategorie": "e oder ee",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-108",
+   "luecke": "T__",
+   "loesung": "ee",
+   "wort": "Tee",
+   "kategorie": "e oder ee",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-109",
+   "luecke": "H__r",
+   "loesung": "aa",
+   "wort": "Haar",
+   "kategorie": "a oder aa",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-110",
+   "luecke": "S__l",
+   "loesung": "aa",
+   "wort": "Saal",
+   "kategorie": "a oder aa",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-111",
+   "luecke": "Z__",
+   "loesung": "oo",
+   "wort": "Zoo",
+   "kategorie": "o oder oo",
+   "stufen": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "rs-112",
+   "luecke": "P__r",
+   "loesung": "aa",
+   "wort": "Paar",
+   "kategorie": "a oder aa",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "rs-113",
+   "luecke": "Rh__thmus",
+   "loesung": "y",
+   "wort": "Rhythmus",
+   "kategorie": "i oder y",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "rs-114",
+   "luecke": "Ph__sik",
+   "loesung": "y",
+   "wort": "Physik",
+   "kategorie": "i oder y",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "rs-115",
+   "luecke": "T__eater",
+   "loesung": "h",
+   "wort": "Theater",
+   "kategorie": "mit oder ohne h",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "rs-116",
+   "luecke": "Ingenie__r",
+   "loesung": "u",
+   "wort": "Ingenieur",
+   "kategorie": "u oder ü",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "rs-117",
+   "luecke": "Restaur__nt",
+   "loesung": "a",
+   "wort": "Restaurant",
+   "kategorie": "a oder o",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "luecke": "Nu__",
+   "loesung": "ss",
+   "wort": "Nuss",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ],
+   "id": "rs-118"
+  },
+  {
+   "luecke": "Ku__",
+   "loesung": "ss",
+   "wort": "Kuss",
+   "kategorie": "s, ss oder ß",
+   "stufen": [
+    3,
+    10
+   ],
+   "id": "rs-119"
+  },
+  {
+   "luecke": "Sp__gel",
+   "loesung": "ie",
+   "wort": "Spiegel",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ],
+   "id": "rs-120"
+  },
+  {
+   "luecke": "D__b",
+   "loesung": "ie",
+   "wort": "Dieb",
+   "kategorie": "i oder ie",
+   "stufen": [
+    3,
+    10
+   ],
+   "id": "rs-121"
+  },
+  {
+   "luecke": "Ro__",
+   "loesung": "ck",
+   "wort": "Rock",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ],
+   "id": "rs-122"
+  },
+  {
+   "luecke": "Pla__",
+   "loesung": "tz",
+   "wort": "Platz",
+   "kategorie": "z oder tz",
+   "stufen": [
+    3,
+    10
+   ],
+   "id": "rs-123"
+  },
+  {
+   "luecke": "Sa__",
+   "loesung": "ck",
+   "wort": "Sack",
+   "kategorie": "k oder ck",
+   "stufen": [
+    3,
+    10
+   ],
+   "id": "rs-124"
+  }
+ ]
+}

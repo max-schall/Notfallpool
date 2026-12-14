@@ -1,0 +1,1045 @@
+{
+ "id": "deutsch.lesetexte",
+ "titel": "Lesetexte mit Fragen",
+ "fach": "deutsch",
+ "stufen": [
+  1,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Texte (alle Texte wurden für diese Sammlung neu geschrieben)",
+ "hinweis": "Absätze als Liste. {name}/{name2} werden durch zufällige Vornamen ersetzt. Sachtexte enthalten nur gesichertes, zeitlich stabiles Wissen.",
+ "items": [
+  {
+   "id": "lt-001",
+   "titel": "Der kleine Igel",
+   "art": "Geschichte",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": [
+    "Es ist Herbst. Der kleine Igel sucht Laub. Er trägt die Blätter unter eine Hecke.",
+    "Dort baut er ein Nest. Es ist weich und warm. Bald kommt der Winter. Dann schläft der Igel ganz lange."
+   ],
+   "fragen": [
+    {
+     "frage": "Was sucht der Igel?",
+     "antwort": "Er sucht Laub (Blätter)."
+    },
+    {
+     "frage": "Wo baut der Igel sein Nest?",
+     "antwort": "Unter einer Hecke."
+    },
+    {
+     "frage": "Was macht der Igel im Winter?",
+     "antwort": "Er schläft ganz lange."
+    }
+   ]
+  },
+  {
+   "id": "lt-002",
+   "titel": "Der Drache",
+   "art": "Geschichte",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": [
+    "{name} hat einen Drachen. Er ist rot und gelb. Der Wind weht stark.",
+    "{name} rennt über die Wiese. Der Drache fliegt hoch in den Himmel. Er tanzt hin und her. {name} lacht."
+   ],
+   "fragen": [
+    {
+     "frage": "Welche Farben hat der Drache?",
+     "antwort": "Rot und gelb."
+    },
+    {
+     "frage": "Wo rennt {name}?",
+     "antwort": "Über die Wiese."
+    },
+    {
+     "frage": "Was macht der Drache am Himmel?",
+     "antwort": "Er tanzt hin und her."
+    }
+   ]
+  },
+  {
+   "id": "lt-003",
+   "titel": "Im Schnee",
+   "art": "Geschichte",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": [
+    "In der Nacht hat es geschneit. Alles ist weiß. {name} zieht Mütze und Handschuhe an.",
+    "Im Garten baut {name} einen Schneemann. Er bekommt zwei Steine als Augen und eine Möhre als Nase. Zum Schluss bekommt er einen Schal."
+   ],
+   "fragen": [
+    {
+     "frage": "Was ist in der Nacht passiert?",
+     "antwort": "Es hat geschneit."
+    },
+    {
+     "frage": "Was baut {name}?",
+     "antwort": "Einen Schneemann."
+    },
+    {
+     "frage": "Was nimmt {name} für die Nase?",
+     "antwort": "Eine Möhre."
+    }
+   ]
+  },
+  {
+   "id": "lt-004",
+   "titel": "Das Picknick",
+   "art": "Geschichte",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": [
+    "Heute ist Sonntag. Die Familie macht ein Picknick im Park. Sie legen eine Decke auf die Wiese.",
+    "Es gibt Brot, Käse und Erdbeeren. Plötzlich kommt eine Ente. Sie will auch etwas haben. Alle lachen."
+   ],
+   "fragen": [
+    {
+     "frage": "Wo macht die Familie ein Picknick?",
+     "antwort": "Im Park."
+    },
+    {
+     "frage": "Was gibt es zu essen?",
+     "antwort": "Brot, Käse und Erdbeeren."
+    },
+    {
+     "frage": "Wer kommt plötzlich?",
+     "antwort": "Eine Ente."
+    }
+   ]
+  },
+  {
+   "id": "lt-005",
+   "titel": "Die Biene",
+   "art": "Sachtext",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": [
+    "Die Biene fliegt von Blume zu Blume. Sie sammelt süßen Saft. Er heißt Nektar.",
+    "Die Biene bringt den Nektar in den Bienenstock. Dort machen die Bienen Honig daraus. Bienen sind sehr fleißig."
+   ],
+   "fragen": [
+    {
+     "frage": "Was sammelt die Biene?",
+     "antwort": "Nektar (süßen Saft)."
+    },
+    {
+     "frage": "Wohin bringt die Biene den Nektar?",
+     "antwort": "In den Bienenstock."
+    },
+    {
+     "frage": "Was machen die Bienen aus dem Nektar?",
+     "antwort": "Honig."
+    }
+   ]
+  },
+  {
+   "id": "lt-006",
+   "titel": "Der neue Ball",
+   "art": "Geschichte",
+   "stufen": [
+    1,
+    2
+   ],
+   "text": [
+    "{name} hat einen neuen Ball. Er ist blau mit weißen Punkten. {name} spielt mit {name2} auf dem Hof.",
+    "Der Ball rollt unter ein Auto. {name2} holt ihn vorsichtig heraus. „Danke!“, sagt {name}. Dann spielen beide weiter."
+   ],
+   "fragen": [
+    {
+     "frage": "Wie sieht der neue Ball aus?",
+     "antwort": "Blau mit weißen Punkten."
+    },
+    {
+     "frage": "Wohin rollt der Ball?",
+     "antwort": "Unter ein Auto."
+    },
+    {
+     "frage": "Was sagt {name}?",
+     "antwort": "„Danke!“"
+    }
+   ]
+  },
+  {
+   "id": "lt-007",
+   "titel": "Der Fuchs im Garten",
+   "art": "Geschichte",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "Jeden Abend stellt {name} eine Schale mit Wasser in den Garten. Eines Abends sieht {name} hinter der Hecke zwei leuchtende Augen. Ganz langsam kommt ein Fuchs hervor. Er hat ein rotes Fell und einen buschigen Schwanz.",
+    "Der Fuchs schnuppert an der Schale und trinkt. {name} wagt kaum zu atmen. Dann hört man ein Auto auf der Straße. Der Fuchs zuckt zusammen und ist mit einem Sprung verschwunden.",
+    "Am nächsten Morgen erzählt {name} in der Schule davon. Die Lehrerin erklärt, dass Füchse heute oft auch in Städten leben. Sie finden dort Futter und Verstecke."
+   ],
+   "fragen": [
+    {
+     "frage": "Was stellt {name} jeden Abend in den Garten?",
+     "antwort": "Eine Schale mit Wasser."
+    },
+    {
+     "frage": "Wie sieht der Fuchs aus?",
+     "antwort": "Er hat ein rotes Fell und einen buschigen Schwanz."
+    },
+    {
+     "frage": "Warum läuft der Fuchs weg?",
+     "antwort": "Er erschrickt, weil ein Auto auf der Straße zu hören ist."
+    },
+    {
+     "frage": "Warum leben Füchse auch in Städten?",
+     "antwort": "Sie finden dort Futter und Verstecke."
+    }
+   ]
+  },
+  {
+   "id": "lt-008",
+   "titel": "Wie Honig entsteht",
+   "art": "Sachtext",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "Honigbienen leben in großen Gruppen. Ein Bienenvolk hat im Sommer viele tausend Tiere. Die meisten davon sind Arbeiterinnen.",
+    "Die Arbeiterinnen fliegen zu den Blüten und saugen mit ihrem Rüssel den Nektar auf. Dabei bleibt Blütenstaub an ihrem Körper hängen. So tragen sie ihn von Blüte zu Blüte. Das hilft den Pflanzen, Früchte zu bilden.",
+    "Im Bienenstock geben die Bienen den Nektar an andere Bienen weiter. Er wird in kleine Zellen aus Wachs gefüllt. Diese Zellen heißen Waben. Dort trocknet der Nektar und wird langsam zu Honig."
+   ],
+   "fragen": [
+    {
+     "frage": "Wie heißen die meisten Bienen in einem Bienenvolk?",
+     "antwort": "Arbeiterinnen."
+    },
+    {
+     "frage": "Womit saugen die Bienen den Nektar auf?",
+     "antwort": "Mit ihrem Rüssel."
+    },
+    {
+     "frage": "Warum sind Bienen wichtig für die Pflanzen?",
+     "antwort": "Sie tragen Blütenstaub von Blüte zu Blüte. Dadurch können Früchte entstehen."
+    },
+    {
+     "frage": "Wie heißen die Zellen aus Wachs?",
+     "antwort": "Waben."
+    }
+   ]
+  },
+  {
+   "id": "lt-009",
+   "titel": "Der verlorene Turnbeutel",
+   "art": "Geschichte",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "„Wo ist nur mein Turnbeutel?“, ruft {name} und sucht unter dem Bett. Gleich fährt der Bus. Heute ist doch das Fußballturnier!",
+    "{name} sucht im Flur, in der Küche und sogar im Badezimmer. Nichts! Da klingelt es an der Tür. Draußen steht {name2} aus der Nachbarschaft und hält etwas hoch: den Turnbeutel.",
+    "„Den hast du gestern auf dem Spielplatz vergessen“, sagt {name2} und grinst. {name} ist erleichtert. Zusammen rennen beide zur Haltestelle. Der Bus kommt gerade um die Ecke."
+   ],
+   "fragen": [
+    {
+     "frage": "Warum ist der Turnbeutel heute so wichtig?",
+     "antwort": "Heute ist das Fußballturnier."
+    },
+    {
+     "frage": "Wo sucht {name} überall?",
+     "antwort": "Unter dem Bett, im Flur, in der Küche und im Badezimmer."
+    },
+    {
+     "frage": "Wo lag der Turnbeutel?",
+     "antwort": "Auf dem Spielplatz."
+    },
+    {
+     "frage": "Wie fühlt sich {name} am Ende? Woran merkst du das?",
+     "antwort": "Erleichtert. Im Text steht: „{name} ist erleichtert.“"
+    }
+   ]
+  },
+  {
+   "id": "lt-010",
+   "titel": "Der Mond",
+   "art": "Sachtext",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "Der Mond ist der Begleiter unserer Erde. Er wandert in ungefähr einem Monat einmal um die Erde herum.",
+    "Der Mond leuchtet nicht selbst. Er wird von der Sonne angestrahlt. Weil wir ihn von der Erde aus immer anders sehen, verändert er scheinbar seine Form. Mal sehen wir einen ganzen Kreis, den Vollmond. Mal sehen wir nur eine schmale Sichel. Beim Neumond sehen wir ihn fast gar nicht.",
+    "Auf dem Mond gibt es keine Luft zum Atmen und kein Wasser in Seen oder Flüssen. Im Jahr 1969 haben zum ersten Mal Menschen den Mond betreten."
+   ],
+   "fragen": [
+    {
+     "frage": "Wie lange braucht der Mond ungefähr für eine Runde um die Erde?",
+     "antwort": "Ungefähr einen Monat."
+    },
+    {
+     "frage": "Warum können wir den Mond sehen?",
+     "antwort": "Er wird von der Sonne angestrahlt."
+    },
+    {
+     "frage": "Wie heißt es, wenn wir den Mond als ganzen Kreis sehen?",
+     "antwort": "Vollmond."
+    },
+    {
+     "frage": "Wann waren zum ersten Mal Menschen auf dem Mond?",
+     "antwort": "Im Jahr 1969."
+    }
+   ]
+  },
+  {
+   "id": "lt-011",
+   "titel": "Das Baumhaus",
+   "art": "Geschichte",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "In den Ferien wollen {name} und {name2} ein Baumhaus bauen. Oma hat alte Bretter im Schuppen. Opa hilft mit Hammer und Nägeln, denn allein dürfen die Kinder nicht hämmern.",
+    "Drei Tage lang wird gesägt, geschraubt und gestrichen. Am Ende hat das Baumhaus ein Dach, ein kleines Fenster und eine Strickleiter.",
+    "Am Abend sitzen die beiden oben und schauen in den Himmel. „Hier wohnen wir jetzt“, sagt {name2}. „Aber nur, bis es Abendessen gibt“, ruft Oma von unten."
+   ],
+   "fragen": [
+    {
+     "frage": "Woher kommen die Bretter?",
+     "antwort": "Aus Omas Schuppen."
+    },
+    {
+     "frage": "Warum hilft Opa?",
+     "antwort": "Die Kinder dürfen nicht allein hämmern."
+    },
+    {
+     "frage": "Was hat das Baumhaus am Ende?",
+     "antwort": "Ein Dach, ein kleines Fenster und eine Strickleiter."
+    },
+    {
+     "frage": "Was meint Oma mit ihrem letzten Satz?",
+     "antwort": "Die Kinder sollen zum Abendessen herunterkommen."
+    }
+   ]
+  },
+  {
+   "id": "lt-012",
+   "titel": "Pinguine",
+   "art": "Sachtext",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "Pinguine sind Vögel. Trotzdem können sie nicht fliegen. Ihre Flügel sind kurz und kräftig. Damit „fliegen“ sie unter Wasser und sind sehr gute Schwimmer.",
+    "Die meisten Pinguine leben auf der Südhalbkugel der Erde, zum Beispiel in der Antarktis. Dort ist es sehr kalt. Ein dichtes Federkleid und eine dicke Fettschicht schützen die Pinguine vor der Kälte.",
+    "Pinguine fressen vor allem Fische und kleine Krebse. An Land watscheln sie oft ein wenig ungeschickt. Manche rutschen auf dem Bauch über das Eis."
+   ],
+   "fragen": [
+    {
+     "frage": "Warum können Pinguine nicht fliegen?",
+     "antwort": "Ihre Flügel sind kurz und kräftig, sie benutzen sie zum Schwimmen."
+    },
+    {
+     "frage": "Wo leben die meisten Pinguine?",
+     "antwort": "Auf der Südhalbkugel, zum Beispiel in der Antarktis."
+    },
+    {
+     "frage": "Was schützt Pinguine vor der Kälte?",
+     "antwort": "Ein dichtes Federkleid und eine dicke Fettschicht."
+    },
+    {
+     "frage": "Was fressen Pinguine?",
+     "antwort": "Vor allem Fische und kleine Krebse."
+    }
+   ]
+  },
+  {
+   "id": "lt-013",
+   "titel": "Die Klassenfahrt",
+   "art": "Geschichte",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Seit Wochen freute sich die ganze 6b auf die Klassenfahrt in die Jugendherberge am See. Nur {name} war still. {name} war noch nie eine Nacht ohne die Familie weg gewesen.",
+    "Am ersten Abend lagen alle in ihren Betten und flüsterten. Draußen rauschte der Wind in den Bäumen. {name} zog die Decke bis zur Nase und spürte einen Kloß im Hals. Da raschelte es im Bett nebenan. „Kannst du auch nicht schlafen?“, flüsterte {name2}. „Ich hab ehrlich gesagt ein bisschen Heimweh.“",
+    "{name} musste lächeln. „Ich auch“, gab {name} zu. Die beiden erzählten sich leise von ihren Haustieren, ihren Lieblingsessen und den peinlichsten Momenten in der Grundschule. Irgendwann waren sie eingeschlafen.",
+    "Am letzten Tag stand die Klasse am Bus. „Schade, dass es schon vorbei ist“, sagte {name}. Und das war ehrlich gemeint."
+   ],
+   "fragen": [
+    {
+     "frage": "Warum war {name} vor der Fahrt still?",
+     "antwort": "{name} war noch nie eine Nacht ohne die Familie weg."
+    },
+    {
+     "frage": "Wie fühlt sich {name} am ersten Abend? Nenne eine Textstelle.",
+     "antwort": "Ängstlich/traurig, Heimweh: „spürte einen Kloß im Hals“."
+    },
+    {
+     "frage": "Was hilft {name} gegen das Heimweh?",
+     "antwort": "Das Gespräch mit dem Kind im Nachbarbett ({name2}), das auch Heimweh hat."
+    },
+    {
+     "frage": "Wie hat sich {name}s Gefühl am Ende verändert?",
+     "antwort": "{name} findet es schade, dass die Fahrt vorbei ist – die Angst ist weg."
+    },
+    {
+     "frage": "Was könnte die Botschaft der Geschichte sein?",
+     "antwort": "Zum Beispiel: Man ist mit seinen Sorgen oft nicht allein; darüber zu reden hilft."
+    }
+   ]
+  },
+  {
+   "id": "lt-014",
+   "titel": "Der Wasserkreislauf",
+   "art": "Sachtext",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Das Wasser auf der Erde ist ständig unterwegs. Es bewegt sich in einem Kreislauf, der nie aufhört.",
+    "Die Sonne erwärmt das Wasser in Meeren, Seen und Flüssen. Dabei verdunstet ein Teil davon: Es wird zu unsichtbarem Wasserdampf und steigt mit der warmen Luft nach oben. In der Höhe ist es kälter. Dort kühlt der Wasserdampf ab und bildet winzige Tröpfchen. Viele dieser Tröpfchen zusammen sehen wir als Wolken.",
+    "Werden die Tröpfchen in den Wolken größer und schwerer, fallen sie als Niederschlag zur Erde – als Regen, Schnee oder Hagel. Ein Teil des Wassers versickert im Boden und wird zu Grundwasser. Ein anderer Teil fließt in Bächen und Flüssen zurück ins Meer. Dort beginnt der Kreislauf von vorn.",
+    "Auch Pflanzen spielen eine Rolle: Sie nehmen Wasser mit ihren Wurzeln auf und geben über ihre Blätter wieder Wasserdampf an die Luft ab."
+   ],
+   "fragen": [
+    {
+     "frage": "Was bewirkt die Sonne im Wasserkreislauf?",
+     "antwort": "Sie erwärmt das Wasser, sodass es verdunstet."
+    },
+    {
+     "frage": "Wie entstehen Wolken?",
+     "antwort": "Wasserdampf kühlt in der Höhe ab und bildet winzige Tröpfchen."
+    },
+    {
+     "frage": "Nenne drei Arten von Niederschlag.",
+     "antwort": "Regen, Schnee, Hagel."
+    },
+    {
+     "frage": "Was passiert mit dem Wasser, das im Boden versickert?",
+     "antwort": "Es wird zu Grundwasser."
+    },
+    {
+     "frage": "Welche Rolle spielen Pflanzen?",
+     "antwort": "Sie nehmen Wasser auf und geben über die Blätter Wasserdampf ab."
+    }
+   ]
+  },
+  {
+   "id": "lt-015",
+   "titel": "Das Kästchen der Großmutter",
+   "art": "Geschichte",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Beim Aufräumen des Dachbodens fand {name} ein kleines Holzkästchen. Es war verschlossen, und an der Seite stand in verblasster Schrift: „Erst öffnen, wenn du zwölf bist.“",
+    "{name} lief damit zur Großmutter. Die lachte, als sie das Kästchen sah. „Das habe ich vor vielen Jahren für dich gepackt – und dann ganz vergessen“, sagte sie. „Aber du bist ja letzte Woche zwölf geworden.“ Sie holte einen winzigen Schlüssel aus einer Schublade.",
+    "Im Kästchen lagen ein altes Foto, eine Murmel aus grünem Glas und ein gefalteter Zettel. Auf dem Foto war ein Mädchen mit Zöpfen auf einem Fahrrad zu sehen. „Das bin ich“, sagte die Großmutter, „mit zwölf. An diesem Tag habe ich zum ersten Mal allein eine große Fahrradtour gemacht.“",
+    "Auf dem Zettel stand nur ein Satz: „Trau dich was.“ {name} steckte den Zettel in die Hosentasche. Am nächsten Tag meldete {name} sich für die Theater-AG an."
+   ],
+   "fragen": [
+    {
+     "frage": "Was stand auf dem Kästchen?",
+     "antwort": "„Erst öffnen, wenn du zwölf bist.“"
+    },
+    {
+     "frage": "Was war im Kästchen?",
+     "antwort": "Ein altes Foto, eine grüne Glasmurmel und ein gefalteter Zettel."
+    },
+    {
+     "frage": "Wer ist auf dem Foto zu sehen?",
+     "antwort": "Die Großmutter als zwölfjähriges Mädchen."
+    },
+    {
+     "frage": "Was bedeutet der Satz „Trau dich was“?",
+     "antwort": "Man soll mutig sein und Neues ausprobieren."
+    },
+    {
+     "frage": "Warum meldet sich {name} wohl für die Theater-AG an?",
+     "antwort": "Der Zettel hat {name} Mut gemacht, etwas Neues zu wagen."
+    }
+   ]
+  },
+  {
+   "id": "lt-016",
+   "titel": "Der Limes – eine Grenze der Römer",
+   "art": "Sachtext",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Vor fast 2000 Jahren gehörte ein Teil des heutigen Baden-Württembergs zum Römischen Reich. Um ihr Gebiet zu schützen und zu überwachen, bauten die Römer eine lange Grenzanlage: den Limes. Das lateinische Wort bedeutet so viel wie „Grenzweg“.",
+    "Der Limes in Süddeutschland war über 500 Kilometer lang. Er bestand je nach Abschnitt aus einem Holzzaun, einem Graben mit Wall oder einer Mauer. In regelmäßigen Abständen standen Wachtürme. Von dort aus konnten Soldaten das Land beobachten und sich Signale geben. Hinter der Grenze lagen größere Lager, die Kastelle.",
+    "Der Limes war aber nicht nur eine Verteidigungslinie. An bestimmten Durchgängen durften Händler die Grenze passieren. So kamen Waren und Ideen von einer Seite auf die andere.",
+    "Heute sind vom Limes vor allem Reste von Türmen und Kastellen zu sehen. Seit 2005 gehört er zum Welterbe der UNESCO."
+   ],
+   "fragen": [
+    {
+     "frage": "Warum bauten die Römer den Limes?",
+     "antwort": "Um ihr Gebiet zu schützen und zu überwachen."
+    },
+    {
+     "frage": "Woraus bestand der Limes?",
+     "antwort": "Aus Holzzaun, Graben mit Wall oder Mauer, dazu Wachtürme."
+    },
+    {
+     "frage": "Wozu dienten die Wachtürme?",
+     "antwort": "Soldaten beobachteten das Land und gaben sich Signale."
+    },
+    {
+     "frage": "Warum war der Limes nicht nur eine Verteidigungslinie?",
+     "antwort": "Händler durften an Durchgängen die Grenze passieren; Waren und Ideen wurden ausgetauscht."
+    },
+    {
+     "frage": "Seit wann gehört der Limes zum UNESCO-Welterbe?",
+     "antwort": "Seit 2005."
+    }
+   ]
+  },
+  {
+   "id": "lt-017",
+   "titel": "Fledermäuse",
+   "art": "Sachtext",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Fledermäuse sind die einzigen Säugetiere, die wirklich fliegen können. Ihre Flügel bestehen aus einer dünnen Haut, die zwischen den langen Fingerknochen, dem Körper und den Beinen gespannt ist.",
+    "Die meisten Fledermäuse in Deutschland sind nachtaktiv. Tagsüber schlafen sie kopfüber hängend in Höhlen, auf Dachböden oder in Baumhöhlen. Nachts jagen sie Insekten, zum Beispiel Mücken und Nachtfalter. Eine einzige Fledermaus kann in einer Nacht sehr viele Insekten fressen.",
+    "Um sich im Dunkeln zurechtzufinden, nutzen Fledermäuse ihr Gehör. Sie stoßen sehr hohe Rufe aus, die Menschen nicht hören können. Treffen die Rufe auf ein Hindernis oder ein Insekt, wird der Schall zurückgeworfen. Am Echo erkennt die Fledermaus, wo sich etwas befindet. Man nennt das Echoortung.",
+    "Im Winter gibt es kaum Insekten. Deshalb halten Fledermäuse bei uns Winterschlaf. Viele Arten sind heute gefährdet und stehen unter Schutz."
+   ],
+   "fragen": [
+    {
+     "frage": "Was ist das Besondere an Fledermäusen unter den Säugetieren?",
+     "antwort": "Sie sind die einzigen Säugetiere, die wirklich fliegen können."
+    },
+    {
+     "frage": "Wo schlafen Fledermäuse tagsüber?",
+     "antwort": "In Höhlen, auf Dachböden oder in Baumhöhlen – kopfüber hängend."
+    },
+    {
+     "frage": "Wie funktioniert die Echoortung?",
+     "antwort": "Sie rufen sehr hoch, der Schall wird zurückgeworfen, am Echo erkennen sie Hindernisse und Beute."
+    },
+    {
+     "frage": "Warum halten Fledermäuse Winterschlaf?",
+     "antwort": "Im Winter gibt es kaum Insekten als Nahrung."
+    },
+    {
+     "frage": "Erkläre das Wort „nachtaktiv“.",
+     "antwort": "Die Tiere sind nachts wach und unterwegs, tagsüber schlafen sie."
+    }
+   ]
+  },
+  {
+   "id": "lt-018",
+   "titel": "Ein Tag ohne Strom",
+   "art": "Geschichte",
+   "stufen": [
+    5,
+    6
+   ],
+   "text": [
+    "Um sieben Uhr morgens klingelte kein Wecker. Als {name} aufwachte, war es schon hell – und viel zu spät. Das Licht ging nicht an, der Kühlschrank brummte nicht, und das Handy hatte keinen Empfang. „Stromausfall im ganzen Viertel“, sagte Papa und hielt eine Taschenlampe in der Hand.",
+    "Frühstück gab es kalt: Brot, Äpfel und Milch, die zum Glück noch kühl war. Die Schule fiel aus, weil auch dort der Strom fehlte. Zuerst war {name} begeistert. Doch nach einer Stunde ohne Fernseher, Musik und Internet wurde es langweilig.",
+    "Also holte {name} das alte Brettspiel aus dem Schrank. Bald saß die ganze Familie am Küchentisch. Später kamen die Nachbarskinder dazu, und alle spielten draußen Verstecken, bis es dunkel wurde.",
+    "Am Abend flackerten die Lampen plötzlich wieder auf. Alle jubelten. Aber {name} dachte: Eigentlich war es ein ziemlich guter Tag."
+   ],
+   "fragen": [
+    {
+     "frage": "Woran merkt {name}, dass der Strom ausgefallen ist?",
+     "antwort": "Das Licht geht nicht an, der Kühlschrank brummt nicht, das Handy hat keinen Empfang."
+    },
+    {
+     "frage": "Warum fällt die Schule aus?",
+     "antwort": "Auch dort fehlt der Strom."
+    },
+    {
+     "frage": "Wie verändert sich {name}s Stimmung im Laufe des Tages?",
+     "antwort": "Erst begeistert, dann gelangweilt, am Ende zufrieden."
+    },
+    {
+     "frage": "Was macht die Familie statt Fernsehen?",
+     "antwort": "Sie spielt ein Brettspiel; später spielen alle draußen Verstecken."
+    },
+    {
+     "frage": "Warum findet {name}, dass es ein guter Tag war?",
+     "antwort": "Weil die Familie und die Nachbarn zusammen Zeit verbracht und gespielt haben."
+    }
+   ]
+  },
+  {
+   "id": "lt-019",
+   "titel": "Der Zweikampf",
+   "art": "Geschichte",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "Noch drei Minuten bis zum Abpfiff, es stand 1:1. Das Halbfinale der Schulmeisterschaft hing an einem seidenen Faden. {name} sprintete mit dem Ball an der linken Seitenlinie entlang, als ein Verteidiger von hinten heranrutschte. Beide fielen. Der Schiedsrichter pfiff sofort und zeigte auf den Elfmeterpunkt.",
+    "Die eigenen Mitspieler jubelten. Doch {name} wusste genau: Der Verteidiger hatte den Ball gespielt, nicht das Bein. Das Foul hatte es nicht gegeben. {name} sah zur Bank. Der Trainer nickte aufmunternd und zeigte auf den Ball.",
+    "Für einen Moment war es, als würde die Zeit stehen bleiben. Ein Elfmeter, ein Tor – und die Mannschaft wäre im Finale. Niemand würde je etwas erfahren. Aber {name} sah das Gesicht des Verteidigers, der fassungslos am Boden saß.",
+    "{name} ging zum Schiedsrichter. „Das war kein Foul“, sagte {name} leise. „Er hat den Ball gespielt.“ Der Schiedsrichter zögerte, dann nahm er die Entscheidung zurück. Von der Tribüne kamen Pfiffe, von der eigenen Bank ein ungläubiges Stöhnen.",
+    "Das Spiel endete unentschieden, im Elfmeterschießen verlor die Mannschaft. Nach dem Spiel kam der Verteidiger zu {name} und gab {name} die Hand. „Respekt“, sagte er. Auf der Heimfahrt sprach kaum jemand mit {name}. Trotzdem fühlte {name} sich nicht wie ein Verlierer."
+   ],
+   "fragen": [
+    {
+     "frage": "In welcher Situation befindet sich {name}?",
+     "antwort": "Im Halbfinale, kurz vor Schluss bei 1:1, es wird ein Elfmeter gepfiffen, obwohl es kein Foul war."
+    },
+    {
+     "frage": "Welchen inneren Konflikt hat {name}?",
+     "antwort": "Ehrlich sein oder den unberechtigten Elfmeter annehmen und vielleicht ins Finale kommen."
+    },
+    {
+     "frage": "Wie reagieren die anderen auf {name}s Entscheidung?",
+     "antwort": "Pfiffe von der Tribüne, Stöhnen von der Bank, Respekt vom Verteidiger, Schweigen im Bus."
+    },
+    {
+     "frage": "Erkläre den letzten Satz.",
+     "antwort": "{name} hat das Spiel verloren, aber fair gehandelt und kann zu sich stehen."
+    },
+    {
+     "frage": "Wie hättest du entschieden? Begründe.",
+     "antwort": "Eigene Meinung mit Begründung."
+    }
+   ]
+  },
+  {
+   "id": "lt-020",
+   "titel": "Plastik im Meer",
+   "art": "Sachtext",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "Jedes Jahr gelangen große Mengen Plastikmüll in die Meere. Er stammt zum Beispiel aus Flüssen, die Müll aus dem Landesinneren mitnehmen, aus achtlos weggeworfenen Verpackungen am Strand oder aus verlorenen Fischernetzen.",
+    "Plastik ist sehr haltbar. Was im Alltag praktisch ist, wird im Meer zum Problem: Eine Plastikflasche kann Hunderte von Jahren brauchen, bis sie zerfallen ist. Dabei verschwindet sie nicht einfach. Durch Sonne, Salzwasser und Wellen zerbricht das Plastik in immer kleinere Teile. Stücke, die kleiner als fünf Millimeter sind, nennt man Mikroplastik.",
+    "Für Meerestiere ist der Müll gefährlich. Schildkröten verwechseln Plastiktüten mit Quallen, Seevögel fressen bunte Plastikteile, und Robben verfangen sich in alten Netzen. Mikroplastik wird von kleinen Tieren aufgenommen und gelangt so in die Nahrungskette.",
+    "Was kann man tun? Weniger Einwegverpackungen benutzen, Müll richtig trennen und niemals in der Natur liegen lassen sind wichtige Schritte. Viele Länder haben außerdem Regeln eingeführt, um Plastikmüll zu verringern. Und bei Aufräumaktionen an Stränden und Flussufern sammeln Freiwillige jedes Jahr viele Tonnen Müll ein."
+   ],
+   "fragen": [
+    {
+     "frage": "Auf welchen Wegen gelangt Plastik ins Meer? Nenne drei.",
+     "antwort": "Über Flüsse, durch weggeworfene Verpackungen am Strand, durch verlorene Fischernetze."
+    },
+    {
+     "frage": "Warum ist die Haltbarkeit von Plastik im Meer ein Problem?",
+     "antwort": "Es zerfällt sehr langsam (Hunderte Jahre) und verschwindet nicht, sondern zerbricht in kleine Teile."
+    },
+    {
+     "frage": "Was ist Mikroplastik?",
+     "antwort": "Plastikteile, die kleiner als fünf Millimeter sind."
+    },
+    {
+     "frage": "Wie schadet Plastik den Tieren? Nenne zwei Beispiele.",
+     "antwort": "Schildkröten fressen Tüten, Seevögel fressen Plastikteile, Robben verfangen sich in Netzen."
+    },
+    {
+     "frage": "Welche Lösungen nennt der Text?",
+     "antwort": "Weniger Einwegverpackungen, Müll trennen, nichts liegen lassen, Regeln, Aufräumaktionen."
+    }
+   ]
+  },
+  {
+   "id": "lt-021",
+   "titel": "Die Bewerbung",
+   "art": "Geschichte",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "{name} starrte auf den Bildschirm. „Bewerbung um einen Praktikumsplatz“ stand oben, darunter blinkte der Cursor. Seit einer halben Stunde kam kein weiteres Wort dazu.",
+    "Die Tierarztpraxis im Ort war der einzige Ort, an dem {name} das Praktikum wirklich machen wollte. Aber was sollte man schreiben? „Ich mag Tiere“ klang zu einfach. Das schrieben bestimmt alle.",
+    "Da fiel {name} der Sommer ein, in dem die Nachbarskatze verletzt im Garten lag. {name} hatte sie in eine Decke gewickelt, die Nachbarin gesucht und sie zum Tierarzt begleitet. Dort hatte {name} gesehen, wie ruhig die Tierärztin mit der ängstlichen Katze sprach – und wie sie gleichzeitig der aufgeregten Nachbarin alles erklärte.",
+    "{name} begann zu tippen. Nicht „Ich mag Tiere“, sondern diese Geschichte. Und dann einen Satz, der vorher gefehlt hatte: „Ich möchte lernen, wie man Tieren hilft und gleichzeitig Menschen beruhigt.“",
+    "Zwei Wochen später kam die Antwort. {name} las sie dreimal hintereinander, um sicher zu sein, dass dort wirklich „Wir freuen uns auf Sie“ stand."
+   ],
+   "fragen": [
+    {
+     "frage": "Welches Problem hat {name} am Anfang?",
+     "antwort": "{name} weiß nicht, was in der Bewerbung stehen soll."
+    },
+    {
+     "frage": "Warum findet {name} „Ich mag Tiere“ nicht gut?",
+     "antwort": "Es klingt zu einfach und schreiben wahrscheinlich alle."
+    },
+    {
+     "frage": "Welches Erlebnis hilft {name}?",
+     "antwort": "Die verletzte Nachbarskatze und der Besuch beim Tierarzt."
+    },
+    {
+     "frage": "Was hat {name} bei der Tierärztin beobachtet?",
+     "antwort": "Sie war ruhig zur Katze und hat gleichzeitig der Nachbarin alles erklärt."
+    },
+    {
+     "frage": "Welchen Tipp für eigene Bewerbungen kannst du aus der Geschichte ableiten?",
+     "antwort": "Zum Beispiel: Konkrete eigene Erfahrungen nennen statt allgemeiner Sätze."
+    }
+   ]
+  },
+  {
+   "id": "lt-022",
+   "titel": "Gutenberg und der Buchdruck",
+   "art": "Sachtext",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "Vor etwa 600 Jahren waren Bücher sehr selten und teuer. Jedes Buch musste von Hand abgeschrieben werden. Oft arbeiteten Mönche in Klöstern viele Monate an einer einzigen Abschrift.",
+    "Um 1450 entwickelte Johannes Gutenberg in Mainz ein neues Verfahren. Seine wichtigste Idee waren bewegliche Buchstaben aus Metall, die sogenannten Lettern. Jeder Buchstabe wurde einzeln gegossen. Die Lettern konnten zu Wörtern und Zeilen zusammengesetzt, mit Farbe eingestrichen und mit einer Presse auf Papier gedruckt werden. Danach ließen sie sich wieder auseinandernehmen und für eine neue Seite verwenden.",
+    "Gutenbergs bekanntestes Werk ist eine gedruckte Bibel. Sie gilt bis heute als Meisterwerk der Druckkunst.",
+    "Die Erfindung veränderte Europa. Bücher, Flugblätter und später Zeitungen konnten nun viel schneller und günstiger hergestellt werden. Wissen und Ideen verbreiteten sich weiter als je zuvor, und immer mehr Menschen lernten lesen. Deshalb zählt der Buchdruck mit beweglichen Lettern zu den wichtigsten Erfindungen der Geschichte."
+   ],
+   "fragen": [
+    {
+     "frage": "Wie wurden Bücher vor Gutenberg hergestellt?",
+     "antwort": "Sie wurden von Hand abgeschrieben, oft von Mönchen."
+    },
+    {
+     "frage": "Was waren Gutenbergs Lettern?",
+     "antwort": "Bewegliche, einzeln gegossene Buchstaben aus Metall."
+    },
+    {
+     "frage": "Beschreibe den Druckvorgang in eigenen Worten.",
+     "antwort": "Lettern zusammensetzen, Farbe auftragen, mit der Presse drucken, Lettern wiederverwenden."
+    },
+    {
+     "frage": "Welches Werk von Gutenberg ist besonders bekannt?",
+     "antwort": "Eine gedruckte Bibel."
+    },
+    {
+     "frage": "Warum gilt der Buchdruck als so wichtige Erfindung?",
+     "antwort": "Wissen verbreitete sich schneller und günstiger, mehr Menschen lernten lesen."
+    }
+   ]
+  },
+  {
+   "id": "lt-023",
+   "titel": "Das Foto",
+   "art": "Geschichte",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "Es war nur ein Foto. Jemand hatte es in der Mittagspause gemacht: {name2} mit Ketchup am Kinn, mitten im Lachen, die Augen halb geschlossen. Um 14:12 Uhr erschien es im Klassenchat. Um 14:13 Uhr hatte es schon zwölf lachende Smileys.",
+    "{name} sah das Foto auf dem Heimweg. Zuerst musste {name} grinsen – es sah wirklich komisch aus. Dann kamen die Kommentare. Erst harmlose, dann gemeine. Jemand machte aus dem Bild einen Sticker. Jemand anders schickte es in einen anderen Chat.",
+    "{name2} schrieb nichts. Am nächsten Morgen fehlte {name2} in der Schule.",
+    "{name} dachte den ganzen Vormittag darüber nach. Hätte man etwas schreiben sollen? Aber was, wenn die anderen dann über einen selbst lachten? Nach der dritten Stunde ging {name} zur Vertrauenslehrerin. „Ich weiß nicht, ob es wichtig ist“, begann {name}, „aber es gibt da ein Foto …“",
+    "Am Nachmittag schrieb {name} an {name2}: „Tut mir leid, dass ich nichts gesagt habe. Ich hab es gemeldet. Kommst du morgen?“ Die Antwort kam erst Stunden später. Es war nur ein Wort: „Danke.“"
+   ],
+   "fragen": [
+    {
+     "frage": "Was ist im Klassenchat passiert?",
+     "antwort": "Ein peinliches Foto von {name2} wurde geteilt, verspottet und weiterverschickt."
+    },
+    {
+     "frage": "Wie entwickelt sich {name}s Haltung?",
+     "antwort": "Erst amüsiert, dann nachdenklich, schließlich handelt {name} und holt Hilfe."
+    },
+    {
+     "frage": "Warum zögert {name} zuerst, etwas zu tun?",
+     "antwort": "Angst, selbst ausgelacht zu werden."
+    },
+    {
+     "frage": "Warum ist der Gang zur Vertrauenslehrerin richtig?",
+     "antwort": "Erwachsene können eingreifen; {name2} wird geschützt; Cybermobbing ist kein Spaß."
+    },
+    {
+     "frage": "Was bedeutet das eine Wort „Danke“ am Schluss?",
+     "antwort": "{name2} fühlt sich unterstützt und ist erleichtert, nicht allein zu sein."
+    }
+   ]
+  },
+  {
+   "id": "lt-024",
+   "titel": "Warum wir Schlaf brauchen",
+   "art": "Sachtext",
+   "stufen": [
+    7,
+    8
+   ],
+   "text": [
+    "Ein Mensch verbringt ungefähr ein Drittel seines Lebens im Schlaf. Das klingt nach verschwendeter Zeit – ist es aber nicht. Während wir schlafen, arbeitet unser Körper weiter.",
+    "Im Schlaf erholen sich Muskeln und Organe. Außerdem sortiert das Gehirn die Eindrücke des Tages. Was wir gelernt haben, wird gefestigt. Wer nach dem Lernen gut schläft, kann sich Vokabeln oder Formeln deshalb oft besser merken.",
+    "Jugendliche brauchen etwa acht bis zehn Stunden Schlaf pro Nacht. Viele bekommen aber deutlich weniger. Ein Grund: In der Pubertät verschiebt sich die innere Uhr. Jugendliche werden abends später müde, müssen morgens aber früh aufstehen.",
+    "Auch Bildschirme können den Schlaf stören. Das helle Licht von Handy oder Tablet signalisiert dem Gehirn, dass noch Tag ist. Fachleute empfehlen deshalb, die Geräte etwa eine Stunde vor dem Schlafengehen wegzulegen.",
+    "Wer zu wenig schläft, kann sich schlechter konzentrieren, ist schneller gereizt und wird häufiger krank. Guter Schlaf ist also keine Faulheit, sondern eine wichtige Voraussetzung für Gesundheit und Lernen."
+   ],
+   "fragen": [
+    {
+     "frage": "Was passiert im Körper während des Schlafs?",
+     "antwort": "Muskeln und Organe erholen sich; das Gehirn sortiert Eindrücke und festigt Gelerntes."
+    },
+    {
+     "frage": "Wie viel Schlaf brauchen Jugendliche?",
+     "antwort": "Etwa acht bis zehn Stunden pro Nacht."
+    },
+    {
+     "frage": "Warum werden Jugendliche abends später müde?",
+     "antwort": "In der Pubertät verschiebt sich die innere Uhr."
+    },
+    {
+     "frage": "Warum sollte man Bildschirme vor dem Schlafen weglegen?",
+     "antwort": "Das helle Licht signalisiert dem Gehirn, dass noch Tag ist."
+    },
+    {
+     "frage": "Nenne drei Folgen von Schlafmangel.",
+     "antwort": "Schlechtere Konzentration, Reizbarkeit, häufiger krank."
+    }
+   ]
+  },
+  {
+   "id": "lt-025",
+   "titel": "Der Tunnel",
+   "art": "Geschichte",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "Der Zug fuhr in den Tunnel, und das Licht im Abteil flackerte, bevor es ganz ausging. Draußen war nichts als Dunkelheit, die gegen die Scheiben drückte. {name} nahm die Kopfhörer ab. Plötzlich war das Rattern der Räder sehr laut.",
+    "Gegenüber saß ein älterer Mann, den {name} bis eben kaum beachtet hatte. Im schwachen Schein des Handydisplays sah {name}, dass er die Hände um seine Tasche krampfte. „Ich mag keine Tunnel“, sagte er leise, als hätte er {name}s Blick bemerkt. „Seit einem Unfall vor vielen Jahren.“",
+    "{name} wusste nicht, was man darauf antwortet. Also fragte {name} einfach, wohin er fahre. Zu seiner Enkelin, erzählte der Mann, sie werde heute sechzehn. Er habe ihr ein Buch gekauft, das er selbst in ihrem Alter gelesen habe. Ob sie so etwas überhaupt noch lese, wisse er nicht.",
+    "„Wenn es ein gutes Buch ist, schon“, sagte {name}. Der Mann lachte kurz, und seine Hände lösten sich ein wenig von der Tasche.",
+    "Dann wurde es hell. Der Zug schoss aus dem Tunnel in das grelle Nachmittagslicht. Der Mann blinzelte, nickte {name} zu und schaute aus dem Fenster. {name} setzte die Kopfhörer nicht wieder auf."
+   ],
+   "fragen": [
+    {
+     "frage": "Beschreibe die Stimmung im Tunnel. Welche sprachlichen Mittel erzeugen sie?",
+     "antwort": "Bedrohlich, beklemmend: „Dunkelheit, die gegen die Scheiben drückte“ (Personifikation), lautes Rattern, Flackern."
+    },
+    {
+     "frage": "Warum hat der Mann Angst vor Tunneln?",
+     "antwort": "Wegen eines Unfalls vor vielen Jahren."
+    },
+    {
+     "frage": "Wie hilft {name} dem Mann, ohne es direkt zu sagen?",
+     "antwort": "{name} lenkt ihn mit einer Frage ab und hört zu."
+    },
+    {
+     "frage": "Was zeigt der letzte Satz über {name}?",
+     "antwort": "{name} ist offener für die Umgebung/Mitmenschen geworden und will nicht mehr abschotten."
+    },
+    {
+     "frage": "Begründe, warum es sich um eine Kurzgeschichte handelt.",
+     "antwort": "Unvermittelter Anfang, kurzer Ausschnitt, Alltagssituation, offenes Ende, Wendepunkt."
+    }
+   ]
+  },
+  {
+   "id": "lt-026",
+   "titel": "Gewaltenteilung in der Demokratie",
+   "art": "Sachtext",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "In einer Demokratie geht die Staatsgewalt vom Volk aus. Damit keine einzelne Person oder Gruppe zu viel Macht bekommt, wird die staatliche Macht auf drei Bereiche verteilt. Man spricht von Gewaltenteilung.",
+    "Die gesetzgebende Gewalt, die Legislative, beschließt die Gesetze. In Deutschland ist das auf Bundesebene vor allem der Bundestag, dessen Abgeordnete vom Volk gewählt werden. In den Bundesländern übernehmen die Landtage diese Aufgabe.",
+    "Die ausführende Gewalt, die Exekutive, setzt die Gesetze um. Dazu gehören die Regierung und die Verwaltung, zum Beispiel Behörden oder die Polizei.",
+    "Die rechtsprechende Gewalt, die Judikative, besteht aus unabhängigen Gerichten. Sie entscheiden in Streitfällen und prüfen, ob Gesetze und das Handeln des Staates mit dem Recht übereinstimmen. Das höchste Gericht in Fragen des Grundgesetzes ist das Bundesverfassungsgericht.",
+    "Die drei Gewalten kontrollieren sich gegenseitig. So kann ein Gericht zum Beispiel ein Gesetz für ungültig erklären, wenn es gegen das Grundgesetz verstößt. Auch freie Presse und Medien gelten als wichtige Kontrolle; man bezeichnet sie manchmal als „vierte Gewalt“, obwohl sie keine staatliche Gewalt sind."
+   ],
+   "fragen": [
+    {
+     "frage": "Warum gibt es Gewaltenteilung?",
+     "antwort": "Damit niemand zu viel Macht bekommt; die Gewalten kontrollieren sich gegenseitig."
+    },
+    {
+     "frage": "Was ist die Aufgabe der Legislative? Nenne ein Beispiel.",
+     "antwort": "Gesetze beschließen, z. B. der Bundestag oder die Landtage."
+    },
+    {
+     "frage": "Wer gehört zur Exekutive?",
+     "antwort": "Regierung und Verwaltung, z. B. Behörden und Polizei."
+    },
+    {
+     "frage": "Was macht die Judikative?",
+     "antwort": "Unabhängige Gerichte entscheiden Streitfälle und prüfen Gesetze und staatliches Handeln."
+    },
+    {
+     "frage": "Warum nennt man die Medien „vierte Gewalt“?",
+     "antwort": "Sie kontrollieren durch Berichterstattung die Mächtigen, sind aber keine staatliche Gewalt."
+    }
+   ]
+  },
+  {
+   "id": "lt-027",
+   "titel": "Die Entscheidung",
+   "art": "Geschichte",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "Die Nachricht kam um 22:47 Uhr. „Hab die Lösungen für morgen. Willst du?“ Darunter ein Foto, unscharf, aber lesbar: die Mathearbeit der 10a, mit allen Ergebnissen.",
+    "{name} legte das Handy weg, nahm es wieder in die Hand, legte es wieder weg. Es war die Arbeit, die über die Zeugnisnote entscheiden würde. Die Note, die {name} für die Bewerbung brauchte. Zwei Wochen lang hatte {name} gelernt, jeden Abend. Und trotzdem saßen die Aufgaben zur Wahrscheinlichkeitsrechnung noch nicht richtig.",
+    "Es wäre so einfach. Niemand würde es merken. Und überhaupt: Wenn die anderen die Lösungen hatten, war es dann nicht unfair, sie nicht zu nutzen?",
+    "{name} dachte an den Satz, den Frau Okafor in der ersten Stunde des Schuljahres gesagt hatte: „Eine Note sagt, was ihr könnt. Wenn sie lügt, nützt sie euch nichts.“ Damals hatten alle gegrinst.",
+    "Um 23:15 Uhr schrieb {name} zurück: „Nein danke.“ Dann öffnete {name} noch einmal das Heft und rechnete zwei Aufgaben zu Baumdiagrammen. Die zweite war richtig.",
+    "Am nächsten Morgen war die Arbeit eine andere. Frau Okafor hatte am Abend von den Lösungen erfahren und neue Aufgaben gestellt. Im Raum wurde es sehr still."
+   ],
+   "fragen": [
+    {
+     "frage": "Vor welcher Entscheidung steht {name}?",
+     "antwort": "Ob {name} die verbotenen Lösungen für die Mathearbeit nutzt."
+    },
+    {
+     "frage": "Welche Argumente sprechen für {name} dafür, die Lösungen zu nutzen?",
+     "antwort": "Die Note ist wichtig für die Bewerbung, niemand würde es merken, andere nutzen sie auch."
+    },
+    {
+     "frage": "Welche Rolle spielt der Satz der Lehrerin?",
+     "antwort": "Er erinnert {name} daran, dass eine erschummelte Note nichts über das eigene Können aussagt."
+    },
+    {
+     "frage": "Deute das Ende: Warum wird es im Raum „sehr still“?",
+     "antwort": "Viele hatten sich auf die Lösungen verlassen und sind nun unvorbereitet; {name} dagegen hat noch geübt."
+    },
+    {
+     "frage": "Wie bewertest du {name}s Entscheidung? Begründe.",
+     "antwort": "Eigene Meinung mit Begründung."
+    }
+   ]
+  },
+  {
+   "id": "lt-028",
+   "titel": "Die Laufmaschine aus Mannheim",
+   "art": "Sachtext",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "Wer heute Fahrrad fährt, denkt selten daran, dass die Geschichte dieses Fahrzeugs in Baden-Württemberg begann. Im Jahr 1817 stellte der Erfinder Karl Drais in Mannheim seine „Laufmaschine“ vor.",
+    "Das Gefährt bestand fast vollständig aus Holz. Es hatte zwei Räder hintereinander, einen Sitz und eine Lenkstange, mit der man das Vorderrad drehen konnte. Pedale gab es noch nicht: Man stieß sich mit den Füßen vom Boden ab und rollte dann ein Stück. Auf seiner ersten Fahrt soll Drais in etwa einer Stunde rund 14 Kilometer zurückgelegt haben – schneller als ein Fußgänger.",
+    "Das Besondere an der Erfindung war das Prinzip, auf nur zwei Rädern das Gleichgewicht zu halten. Viele Zeitgenossen hielten das zunächst für unmöglich oder lächerlich. Nach Drais nannte man das Gefährt auch „Draisine“.",
+    "In den folgenden Jahrzehnten entwickelten andere die Idee weiter: Zuerst kamen Pedale am Vorderrad hinzu, später der Kettenantrieb am Hinterrad und luftgefüllte Reifen. Aus der hölzernen Laufmaschine wurde nach und nach das Fahrrad, wie wir es kennen.",
+    "Interessanterweise ist die ursprüngliche Idee heute wieder sehr beliebt: Kleine Kinder lernen das Radfahren oft auf einem Laufrad – genau nach dem Prinzip von Drais."
+   ],
+   "fragen": [
+    {
+     "frage": "Wann und wo stellte Karl Drais seine Laufmaschine vor?",
+     "antwort": "1817 in Mannheim."
+    },
+    {
+     "frage": "Wie bewegte man sich mit der Laufmaschine fort?",
+     "antwort": "Man stieß sich mit den Füßen vom Boden ab und rollte."
+    },
+    {
+     "frage": "Was war das Neue an der Erfindung?",
+     "antwort": "Das Gleichgewicht auf nur zwei Rädern hintereinander zu halten."
+    },
+    {
+     "frage": "Welche Weiterentwicklungen nennt der Text?",
+     "antwort": "Pedale am Vorderrad, Kettenantrieb am Hinterrad, luftgefüllte Reifen."
+    },
+    {
+     "frage": "Welche Verbindung zieht der Text zur Gegenwart?",
+     "antwort": "Kinder lernen heute auf Laufrädern, die nach dem Prinzip von Drais funktionieren."
+    }
+   ]
+  },
+  {
+   "id": "lt-029",
+   "titel": "Falschmeldungen erkennen",
+   "art": "Sachtext",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "Jeden Tag sehen wir in sozialen Netzwerken unzählige Nachrichten, Bilder und Videos. Nicht alles davon stimmt. Manche Meldungen sind aus Versehen falsch, andere werden absichtlich verbreitet, um Menschen zu täuschen, zu verunsichern oder Geld zu verdienen. Man spricht dann von Desinformation oder umgangssprachlich von Fake News.",
+    "Wer prüfen möchte, ob eine Meldung glaubwürdig ist, kann einige Fragen stellen. Erstens: Wer hat die Nachricht veröffentlicht? Gibt es ein Impressum, einen Namen, eine bekannte Redaktion? Zweitens: Wann wurde sie veröffentlicht? Alte Meldungen werden oft so geteilt, als wären sie neu. Drittens: Berichten auch andere, unabhängige Quellen darüber? Wenn eine angeblich sensationelle Nachricht nirgendwo sonst auftaucht, ist Vorsicht geboten.",
+    "Auch Bilder können täuschen. Ein echtes Foto kann aus einem ganz anderen Zusammenhang stammen. Mit einer umgekehrten Bildersuche lässt sich oft herausfinden, wo ein Bild zuerst erschienen ist.",
+    "Besonders misstrauisch sollte man werden, wenn eine Meldung starke Gefühle wie Wut oder Angst auslösen will und dazu auffordert, sie schnell weiterzuleiten. Gerade dann lohnt es sich, kurz innezuhalten. Denn wer ungeprüft teilt, hilft – oft ohne es zu wollen – mit, Falschmeldungen zu verbreiten."
+   ],
+   "fragen": [
+    {
+     "frage": "Aus welchen Gründen werden Falschmeldungen absichtlich verbreitet?",
+     "antwort": "Um zu täuschen, zu verunsichern oder Geld zu verdienen."
+    },
+    {
+     "frage": "Nenne die drei Prüffragen aus dem Text.",
+     "antwort": "Wer hat veröffentlicht? Wann? Berichten andere unabhängige Quellen darüber?"
+    },
+    {
+     "frage": "Wie können Bilder täuschen, und was hilft dagegen?",
+     "antwort": "Echte Fotos aus anderem Zusammenhang; umgekehrte Bildersuche."
+    },
+    {
+     "frage": "Woran erkennt man eine verdächtige Meldung besonders?",
+     "antwort": "Sie will starke Gefühle wie Wut oder Angst auslösen und fordert zum schnellen Teilen auf."
+    },
+    {
+     "frage": "Warum trägt man Verantwortung, wenn man etwas teilt?",
+     "antwort": "Wer ungeprüft teilt, hilft mit, Falschmeldungen zu verbreiten."
+    }
+   ]
+  },
+  {
+   "id": "lt-030",
+   "titel": "Post aus der Zukunft",
+   "art": "Geschichte",
+   "stufen": [
+    9,
+    10
+   ],
+   "text": [
+    "Der Umschlag lag zwischen Werbeprospekten im Briefkasten. Er war an {name} adressiert, in einer Handschrift, die {name} sofort erkannte: die eigene. Auf dem Poststempel stand ein Datum von vor fünf Jahren.",
+    "Natürlich – das Projekt in der fünften Klasse. „Schreibt einen Brief an euer zukünftiges Ich“, hatte die Klassenlehrerin gesagt. Sie hatte versprochen, die Briefe nach fünf Jahren abzuschicken. Offenbar hatte sie es nicht vergessen.",
+    "{name} setzte sich auf die Treppe und öffnete den Umschlag. „Hallo, ich in fünf Jahren!“, begann der Brief. „Bist du jetzt berühmt? Hast du einen Hund? Spielst du immer noch Handball?“ {name} musste lachen. Nicht berühmt. Kein Hund. Handball schon lange nicht mehr.",
+    "Weiter unten wurde die Schrift kleiner. „Ich hoffe, du hast noch Kontakt mit {name2}. Und ich hoffe, du bist nicht mehr so schüchtern. Ich hab nämlich oft Angst, etwas Falsches zu sagen.“",
+    "{name} las die Zeilen zweimal. Mit {name2} hatte {name} seit dem Umzug vor drei Jahren kaum noch gesprochen. Und schüchtern? Vielleicht weniger als damals. Aber manchmal noch.",
+    "{name} holte das Handy heraus, scrollte lange durch die Kontakte und blieb bei einem Namen stehen. Dann tippte {name}: „Hey, ich hab gerade einen Brief von mir selbst bekommen. Lange Geschichte. Hast du Lust, mal wieder zu telefonieren?“"
+   ],
+   "fragen": [
+    {
+     "frage": "Woher kommt der Brief?",
+     "antwort": "{name} hat ihn vor fünf Jahren in der fünften Klasse an sich selbst geschrieben."
+    },
+    {
+     "frage": "Was hat sich bei {name} seit damals verändert?",
+     "antwort": "Kein Handball mehr, kaum Kontakt zu {name2}, etwas weniger schüchtern."
+    },
+    {
+     "frage": "Was erfährt man über {name}s Gefühle als Kind?",
+     "antwort": "{name} war schüchtern und hatte oft Angst, etwas Falsches zu sagen."
+    },
+    {
+     "frage": "Welche Wirkung hat der Brief auf {name}?",
+     "antwort": "{name} wird nachdenklich und nimmt wieder Kontakt zu {name2} auf."
+    },
+    {
+     "frage": "Schreibe zwei Sätze, die du in einen Brief an dich in fünf Jahren schreiben würdest.",
+     "antwort": "Eigene Sätze."
+    }
+   ]
+  }
+ ]
+}

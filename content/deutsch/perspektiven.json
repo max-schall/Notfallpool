@@ -1,0 +1,338 @@
+{
+ "id": "deutsch.perspektiven",
+ "titel": "Situationen für den Perspektivwechsel",
+ "fach": "deutsch",
+ "stufen": [
+  5,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "pw-001",
+   "situation": "Ein Schüler kommt am ersten Schultag in eine neue Klasse.",
+   "figuren": [
+    "der neue Schüler",
+    "ein Kind aus der Klasse",
+    "die Lehrerin"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-002",
+   "situation": "Ein Fußball zerschlägt eine Fensterscheibe.",
+   "figuren": [
+    "das Kind, das geschossen hat",
+    "die Nachbarin",
+    "der Fußball"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-003",
+   "situation": "Eine Familie zieht in eine andere Stadt.",
+   "figuren": [
+    "das jüngste Kind",
+    "der Umzugskarton",
+    "die alte Wohnung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-004",
+   "situation": "Ein Hund wartet im Tierheim auf eine neue Familie.",
+   "figuren": [
+    "der Hund",
+    "die Tierpflegerin",
+    "ein Kind, das zu Besuch kommt"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-005",
+   "situation": "Im Supermarkt fällt ein Glas Gurken herunter.",
+   "figuren": [
+    "die Person, der es passiert ist",
+    "der Verkäufer",
+    "ein kleines Kind"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-006",
+   "situation": "Bei einem Fußballspiel entscheidet der Schiedsrichter auf Elfmeter.",
+   "figuren": [
+    "der Schiedsrichter",
+    "die Torhüterin",
+    "ein Fan auf der Tribüne"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-007",
+   "situation": "Eine Klasse macht eine Wanderung und verläuft sich.",
+   "figuren": [
+    "die Lehrerin",
+    "das Kind mit der Karte",
+    "ein Reh im Wald"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-008",
+   "situation": "Ein Smartphone wird im Bus vergessen.",
+   "figuren": [
+    "die Besitzerin",
+    "der Busfahrer",
+    "das Smartphone"
+   ],
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "pw-009",
+   "situation": "Ein Schüler wird in der Pause ausgelacht.",
+   "figuren": [
+    "der ausgelachte Schüler",
+    "ein Kind, das zuschaut",
+    "ein Kind, das mitgelacht hat"
+   ],
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "pw-010",
+   "situation": "Eine Mannschaft verliert das Finale knapp.",
+   "figuren": [
+    "die Kapitänin",
+    "die Trainerin",
+    "ein Zuschauer der anderen Mannschaft"
+   ],
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "pw-011",
+   "situation": "Ein Baum soll für einen Parkplatz gefällt werden.",
+   "figuren": [
+    "der Baum",
+    "die Bürgermeisterin",
+    "ein Kind aus der Nachbarschaft"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "pw-012",
+   "situation": "Eine Freundin verrät ein Geheimnis.",
+   "figuren": [
+    "die Freundin, die es verraten hat",
+    "das Kind, dessen Geheimnis es war",
+    "jemand, der es gehört hat"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "pw-013",
+   "situation": "Ein Jugendlicher findet eine Geldbörse auf der Straße.",
+   "figuren": [
+    "der Jugendliche",
+    "die Besitzerin",
+    "ein Polizist"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "pw-014",
+   "situation": "Eine neue Schülerin spricht noch kaum Deutsch.",
+   "figuren": [
+    "die neue Schülerin",
+    "ihre Sitznachbarin",
+    "die Lehrerin"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "pw-015",
+   "situation": "Im Klassenchat wird ein peinliches Foto geteilt.",
+   "figuren": [
+    "die Person auf dem Foto",
+    "die Person, die es geteilt hat",
+    "ein Mitglied im Chat"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "pw-016",
+   "situation": "Ein Konzert wird wegen eines Unwetters abgesagt.",
+   "figuren": [
+    "die Sängerin",
+    "ein Fan mit Ticket",
+    "die Veranstalterin"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "pw-017",
+   "situation": "Ein Vater verliert seine Arbeit.",
+   "figuren": [
+    "der Vater",
+    "seine Tochter",
+    "ein Kollege"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "pw-018",
+   "situation": "Eine Schülerin bewirbt sich um ein Praktikum.",
+   "figuren": [
+    "die Schülerin",
+    "die Chefin des Betriebs",
+    "ihr Freund"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "pw-019",
+   "situation": "Ein Dorf bekommt ein Windrad.",
+   "figuren": [
+    "eine Anwohnerin",
+    "der Ingenieur",
+    "ein Vogel"
+   ],
+   "stufen": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "pw-020",
+   "situation": "Zwei Freunde streiten sich über ein Computerspiel.",
+   "figuren": [
+    "der eine Freund",
+    "der andere Freund",
+    "die Mutter, die den Streit hört"
+   ],
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "pw-021",
+   "situation": "Ein Kind bekommt ein Haustier.",
+   "figuren": [
+    "das Kind",
+    "das Haustier",
+    "die Eltern"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-022",
+   "situation": "Bei der Klassensprecherwahl gibt es ein Unentschieden.",
+   "figuren": [
+    "die erste Kandidatin",
+    "der zweite Kandidat",
+    "ein Kind, das nicht gewählt hat"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "pw-023",
+   "situation": "Ein Igel verirrt sich in einen Garten.",
+   "figuren": [
+    "der Igel",
+    "das Kind, das ihn findet",
+    "die Katze des Hauses"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-024",
+   "situation": "Ein Junge traut sich zum ersten Mal vom Dreimeterbrett.",
+   "figuren": [
+    "der Junge",
+    "der Bademeister",
+    "seine Schwester"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "pw-025",
+   "situation": "Eine ältere Frau braucht Hilfe mit ihrem Handy.",
+   "figuren": [
+    "die ältere Frau",
+    "die Jugendliche, die hilft",
+    "das Handy"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  }
+ ]
+}

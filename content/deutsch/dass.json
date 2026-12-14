@@ -1,0 +1,414 @@
+{
+ "id": "deutsch.dass",
+ "titel": "Sätze mit das oder dass",
+ "fach": "deutsch",
+ "stufen": [
+  6,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Die Lücken stehen in eckigen Klammern: [das] bzw. [dass]. Ein Satz kann mehrere Lücken haben.",
+ "items": [
+  {
+   "id": "dd-001",
+   "satz": "Ich hoffe, [dass] du morgen kommst.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-002",
+   "satz": "[Das] Buch, [das] du mir geliehen hast, ist spannend.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-003",
+   "satz": "Weißt du, [dass] heute Mittwoch ist?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-004",
+   "satz": "[Das] ist mein neues Fahrrad.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-005",
+   "satz": "Es ist schön, [dass] du da bist.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-006",
+   "satz": "[Das] Haus, [das] dort steht, ist sehr alt.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-007",
+   "satz": "Ich glaube nicht, [dass] es regnet.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-008",
+   "satz": "Hast du gesehen, [dass] der Bus schon weg ist?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-009",
+   "satz": "[Das] Kind, [das] dort spielt, ist meine Cousine.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-010",
+   "satz": "Wir wissen, [dass] die Erde um die Sonne kreist.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-011",
+   "satz": "Ich finde es toll, [dass] wir einen Ausflug machen.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-012",
+   "satz": "Kannst du mir [das] Salz geben?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-013",
+   "satz": "[Das] Lied, [das] im Radio lief, kenne ich.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-014",
+   "satz": "Es stimmt, [dass] Pinguine nicht fliegen können.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-015",
+   "satz": "{name} sagt, [dass] die Aufgabe leicht ist.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-016",
+   "satz": "[Das] Fenster, [das] offen steht, muss zu.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-017",
+   "satz": "Ich merke, [dass] ich müde werde.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-018",
+   "satz": "Er hat versprochen, [dass] er pünktlich ist.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-019",
+   "satz": "[Das] Wetter war so schlecht, [dass] wir drinnen blieben.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-020",
+   "satz": "Sie war so müde, [dass] sie sofort einschlief.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-021",
+   "satz": "[Das] Spiel, [das] wir gestern gespielt haben, war lustig.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-022",
+   "satz": "Ich bin froh, [dass] die Ferien bald beginnen.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-023",
+   "satz": "Ist es wahr, [dass] Elefanten gut schwimmen können?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-024",
+   "satz": "[Das] habe ich nicht gewusst.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-025",
+   "satz": "Mir gefällt, [dass] du so ehrlich bist.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-026",
+   "satz": "[Das] Museum, [das] wir besuchen, ist neu.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-027",
+   "satz": "Wir hoffen, [dass] das Konzert stattfindet.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-028",
+   "satz": "Ich weiß, [dass] [das] schwierig ist.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-029",
+   "satz": "Es ist wichtig, [dass] man genug schläft.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-030",
+   "satz": "[Das] Zimmer, in dem ich schlafe, ist klein.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-031",
+   "satz": "{name} erzählt, [dass] das Training ausfällt.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-032",
+   "satz": "[Das] Bild, [das] an der Wand hängt, hat {name} gemalt.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-033",
+   "satz": "Ich wünsche mir, [dass] es schneit.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-034",
+   "satz": "Kannst du glauben, [dass] [das] wahr ist?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-035",
+   "satz": "[Das] Ergebnis zeigt, [dass] wir gut gearbeitet haben.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-036",
+   "satz": "Er rannte so schnell, [dass] niemand ihn einholen konnte.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-037",
+   "satz": "Sie hat bemerkt, [dass] etwas fehlt.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-038",
+   "satz": "[Das] Pferd, [das] auf der Weide steht, heißt Blitz.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-039",
+   "satz": "Ich ärgere mich, [dass] ich [das] vergessen habe.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-040",
+   "satz": "[Dass] Rauchen schädlich ist, weiß jeder.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-041",
+   "satz": "[Das] ist die beste Idee, die ich je gehört habe.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-042",
+   "satz": "Es ist kein Wunder, [dass] du Hunger hast.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-043",
+   "satz": "Wir freuen uns, [dass] ihr gewonnen habt.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-044",
+   "satz": "[Das] Paket, [das] heute kam, ist für dich.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-045",
+   "satz": "Ich finde, [dass] alle mithelfen sollten.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-046",
+   "satz": "Glaubst du, [dass] Hunde träumen?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-047",
+   "satz": "[Das] Problem ist, [dass] niemand Zeit hat.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-048",
+   "satz": "Es ist schade, [dass] [das] Freibad geschlossen ist.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-049",
+   "satz": "[Das] Video, [das] du geschickt hast, ist witzig.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "dd-050",
+   "satz": "Wir haben erfahren, [dass] die Schule renoviert wird.",
+   "stufen": [
+    6,
+    10
+   ]
+  }
+ ]
+}
