@@ -1,0 +1,1456 @@
+{
+ "id": "gemeinschaftskunde.wissen",
+ "titel": "Gemeinschaftskunde: Wissen",
+ "fach": "gemeinschaftskunde",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "gk-001",
+   "typ": "begriff",
+   "begriff": "Demokratie",
+   "erklaerung": "Staatsform, in der die Macht vom Volk ausgeht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-002",
+   "typ": "begriff",
+   "begriff": "Grundgesetz",
+   "erklaerung": "Verfassung der Bundesrepublik Deutschland seit 1949.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-003",
+   "typ": "begriff",
+   "begriff": "Grundrechte",
+   "erklaerung": "Rechte jedes Menschen gegenüber dem Staat, zum Beispiel die Meinungsfreiheit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-004",
+   "typ": "begriff",
+   "begriff": "Menschenwürde",
+   "erklaerung": "Wert jedes Menschen; laut Artikel 1 Grundgesetz unantastbar.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-005",
+   "typ": "begriff",
+   "begriff": "Gewaltenteilung",
+   "erklaerung": "Aufteilung der Staatsmacht auf Gesetzgebung, Regierung und Gerichte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-006",
+   "typ": "begriff",
+   "begriff": "Legislative",
+   "erklaerung": "Gesetzgebende Gewalt, zum Beispiel der Bundestag.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-007",
+   "typ": "begriff",
+   "begriff": "Exekutive",
+   "erklaerung": "Ausführende Gewalt: Regierung und Verwaltung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-008",
+   "typ": "begriff",
+   "begriff": "Judikative",
+   "erklaerung": "Rechtsprechende Gewalt: die unabhängigen Gerichte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-009",
+   "typ": "begriff",
+   "begriff": "Bundestag",
+   "erklaerung": "Parlament der Bundesrepublik, vom Volk gewählt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-010",
+   "typ": "begriff",
+   "begriff": "Bundesrat",
+   "erklaerung": "Vertretung der Bundesländer bei der Gesetzgebung des Bundes.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-011",
+   "typ": "begriff",
+   "begriff": "Bundeskanzler/in",
+   "erklaerung": "Leitet die Bundesregierung, wird vom Bundestag gewählt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-012",
+   "typ": "begriff",
+   "begriff": "Bundespräsident/in",
+   "erklaerung": "Staatsoberhaupt, wird von der Bundesversammlung gewählt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-013",
+   "typ": "begriff",
+   "begriff": "Bundesverfassungsgericht",
+   "erklaerung": "Höchstes Gericht für Fragen des Grundgesetzes, Sitz in Karlsruhe.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-014",
+   "typ": "begriff",
+   "begriff": "Föderalismus",
+   "erklaerung": "Aufteilung staatlicher Aufgaben zwischen Bund und Ländern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-015",
+   "typ": "begriff",
+   "begriff": "Landtag",
+   "erklaerung": "Parlament eines Bundeslandes.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-016",
+   "typ": "begriff",
+   "begriff": "Gemeinderat",
+   "erklaerung": "Gewählte Vertretung der Bürgerinnen und Bürger einer Gemeinde.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-017",
+   "typ": "begriff",
+   "begriff": "Partei",
+   "erklaerung": "Zusammenschluss von Menschen mit ähnlichen politischen Zielen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-018",
+   "typ": "begriff",
+   "begriff": "Wahlgrundsätze",
+   "erklaerung": "Wahlen sind allgemein, unmittelbar, frei, gleich und geheim.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-019",
+   "typ": "begriff",
+   "begriff": "Opposition",
+   "erklaerung": "Parteien im Parlament, die nicht an der Regierung beteiligt sind.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-020",
+   "typ": "begriff",
+   "begriff": "Koalition",
+   "erklaerung": "Bündnis mehrerer Parteien, um gemeinsam zu regieren.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-021",
+   "typ": "begriff",
+   "begriff": "Pressefreiheit",
+   "erklaerung": "Recht der Medien, ohne staatliche Zensur zu berichten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-022",
+   "typ": "begriff",
+   "begriff": "Rechtsstaat",
+   "erklaerung": "Staat, in dem auch die Regierung an Recht und Gesetz gebunden ist.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-023",
+   "typ": "begriff",
+   "begriff": "Sozialstaat",
+   "erklaerung": "Staat, der Menschen in Not unterstützt, zum Beispiel bei Krankheit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-024",
+   "typ": "begriff",
+   "begriff": "Europäische Union",
+   "erklaerung": "Zusammenschluss vieler europäischer Staaten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-025",
+   "typ": "begriff",
+   "begriff": "Petition",
+   "erklaerung": "Bitte oder Beschwerde, die man an eine Volksvertretung richtet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-026",
+   "typ": "begriff",
+   "begriff": "Bürgerinitiative",
+   "erklaerung": "Zusammenschluss von Menschen, die sich für ein bestimmtes Anliegen einsetzen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-027",
+   "typ": "begriff",
+   "begriff": "Kompromiss",
+   "erklaerung": "Einigung, bei der alle Seiten einen Teil ihrer Forderungen aufgeben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-028",
+   "typ": "begriff",
+   "begriff": "Mehrheitsprinzip",
+   "erklaerung": "Entscheidung nach dem Willen der Mehrheit, mit Schutz der Minderheit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-029",
+   "typ": "quiz",
+   "frage": "Was steht in Artikel 1 des Grundgesetzes?",
+   "antwort": "Die Würde des Menschen ist unantastbar.",
+   "falsch": [
+    "Alle Macht geht vom König aus.",
+    "Steuern sind freiwillig."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-030",
+   "typ": "quiz",
+   "frage": "Seit wann gilt das Grundgesetz?",
+   "antwort": "seit 1949",
+   "falsch": [
+    "seit 1871",
+    "seit 1990"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-031",
+   "typ": "quiz",
+   "frage": "Wer wählt die Bundeskanzlerin oder den Bundeskanzler?",
+   "antwort": "der Bundestag",
+   "falsch": [
+    "das Volk direkt",
+    "der Bundesrat"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-032",
+   "typ": "quiz",
+   "frage": "Wer ist das Staatsoberhaupt Deutschlands?",
+   "antwort": "die Bundespräsidentin bzw. der Bundespräsident",
+   "falsch": [
+    "die Bundeskanzlerin bzw. der Bundeskanzler",
+    "der Präsident des Bundestags"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-033",
+   "typ": "quiz",
+   "frage": "Wo hat das Bundesverfassungsgericht seinen Sitz?",
+   "antwort": "in Karlsruhe",
+   "falsch": [
+    "in Berlin",
+    "in Bonn"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-034",
+   "typ": "quiz",
+   "frage": "Wie heißt das Parlament eines Bundeslandes?",
+   "antwort": "Landtag",
+   "falsch": [
+    "Bundestag",
+    "Stadtrat"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-035",
+   "typ": "quiz",
+   "frage": "Wo tagt der Landtag von Baden-Württemberg?",
+   "antwort": "in Stuttgart",
+   "falsch": [
+    "in Karlsruhe",
+    "in Mannheim"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-036",
+   "typ": "quiz",
+   "frage": "Ab welchem Alter darf man in Deutschland bei der Bundestagswahl wählen?",
+   "antwort": "ab 18 Jahren",
+   "falsch": [
+    "ab 14 Jahren",
+    "ab 21 Jahren"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-037",
+   "typ": "quiz",
+   "frage": "Welcher Wahlgrundsatz bedeutet, dass niemand sehen darf, wen ich wähle?",
+   "antwort": "geheim",
+   "falsch": [
+    "allgemein",
+    "unmittelbar"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-038",
+   "typ": "quiz",
+   "frage": "Wie viele Stimmen hat man bei der Bundestagswahl?",
+   "antwort": "zwei",
+   "falsch": [
+    "eine",
+    "fünf"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-039",
+   "typ": "quiz",
+   "frage": "Wie heißt die gesetzgebende Gewalt?",
+   "antwort": "Legislative",
+   "falsch": [
+    "Exekutive",
+    "Judikative"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-040",
+   "typ": "quiz",
+   "frage": "Zu welcher Gewalt gehören die Gerichte?",
+   "antwort": "Judikative",
+   "falsch": [
+    "Legislative",
+    "Exekutive"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-041",
+   "typ": "quiz",
+   "frage": "Was ist die Opposition?",
+   "antwort": "Parteien im Parlament, die nicht regieren",
+   "falsch": [
+    "die Regierung",
+    "die Polizei"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-042",
+   "typ": "quiz",
+   "frage": "Was ist eine Koalition?",
+   "antwort": "ein Regierungsbündnis mehrerer Parteien",
+   "falsch": [
+    "ein Gericht",
+    "eine Wahl"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-043",
+   "typ": "quiz",
+   "frage": "Wie heißt die Vertretung der Länder beim Bund?",
+   "antwort": "Bundesrat",
+   "falsch": [
+    "Bundestag",
+    "Bundesversammlung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-044",
+   "typ": "quiz",
+   "frage": "Wie viele Bundesländer hat Deutschland?",
+   "antwort": "16",
+   "falsch": [
+    "12",
+    "25"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-045",
+   "typ": "quiz",
+   "frage": "Was ist die gemeinsame Währung vieler EU-Staaten?",
+   "antwort": "der Euro",
+   "falsch": [
+    "der Dollar",
+    "das Pfund"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-046",
+   "typ": "quiz",
+   "frage": "Wo hat das Europäische Parlament seinen offiziellen Sitz?",
+   "antwort": "in Straßburg",
+   "falsch": [
+    "in Paris",
+    "in Rom"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-047",
+   "typ": "quiz",
+   "frage": "Welches Recht schützt Artikel 5 des Grundgesetzes unter anderem?",
+   "antwort": "die Meinungsfreiheit",
+   "falsch": [
+    "das Wahlrecht ab 16",
+    "das Recht auf ein Auto"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-048",
+   "typ": "quiz",
+   "frage": "Was bedeutet Rechtsstaat?",
+   "antwort": "Auch der Staat muss sich an Gesetze halten.",
+   "falsch": [
+    "Der Staat steht über dem Recht.",
+    "Nur Richter haben Rechte."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-049",
+   "typ": "quiz",
+   "frage": "Welche Aufgabe hat die Polizei?",
+   "antwort": "Gefahren abwehren und Straftaten verfolgen",
+   "falsch": [
+    "Gesetze beschließen",
+    "Urteile sprechen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-050",
+   "typ": "quiz",
+   "frage": "Ab welchem Alter ist man in Deutschland strafmündig?",
+   "antwort": "ab 14 Jahren",
+   "falsch": [
+    "ab 10 Jahren",
+    "ab 18 Jahren"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-051",
+   "typ": "quiz",
+   "frage": "Wie heißt die Kinderrechtskonvention der Vereinten Nationen kurz?",
+   "antwort": "UN-Kinderrechtskonvention",
+   "falsch": [
+    "Grundgesetz",
+    "Schulgesetz"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-052",
+   "typ": "quiz",
+   "frage": "Was macht eine Bürgerinitiative?",
+   "antwort": "Menschen setzen sich gemeinsam für ein Anliegen ein.",
+   "falsch": [
+    "Sie spricht Urteile.",
+    "Sie wählt den Bundespräsidenten."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-053",
+   "typ": "quiz",
+   "frage": "Was ist ein Kompromiss?",
+   "antwort": "eine Einigung, bei der alle etwas nachgeben",
+   "falsch": [
+    "ein Gesetz",
+    "eine Wahlstimme"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-054",
+   "typ": "quiz",
+   "frage": "Was gehört zu den Aufgaben einer Gemeinde?",
+   "antwort": "Kindergärten und Ortsstraßen",
+   "falsch": [
+    "Außenpolitik",
+    "Bundeswehr"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-055",
+   "typ": "rf",
+   "aussage": "Die Würde des Menschen ist laut Grundgesetz unantastbar.",
+   "wahr": true,
+   "begruendung": "Richtig: So steht es in Artikel 1.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-056",
+   "typ": "rf",
+   "aussage": "Die Bundeskanzlerin oder der Bundeskanzler wird direkt vom Volk gewählt.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie bzw. er wird vom Bundestag gewählt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-057",
+   "typ": "rf",
+   "aussage": "Wahlen in Deutschland sind geheim.",
+   "wahr": true,
+   "begruendung": "Richtig: Niemand darf kontrollieren, wen man wählt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-058",
+   "typ": "rf",
+   "aussage": "Bei der Bundestagswahl darf man ab 14 Jahren wählen.",
+   "wahr": false,
+   "begruendung": "Falsch: Bei der Bundestagswahl wählt man ab 18 Jahren.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-059",
+   "typ": "rf",
+   "aussage": "Das Bundesverfassungsgericht hat seinen Sitz in Karlsruhe.",
+   "wahr": true,
+   "begruendung": "Richtig: Es wacht über die Einhaltung des Grundgesetzes.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-060",
+   "typ": "rf",
+   "aussage": "Gerichte gehören zur Exekutive.",
+   "wahr": false,
+   "begruendung": "Falsch: Gerichte bilden die Judikative.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-061",
+   "typ": "rf",
+   "aussage": "Gewaltenteilung soll Machtmissbrauch verhindern.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Gewalten kontrollieren sich gegenseitig.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-062",
+   "typ": "rf",
+   "aussage": "In einer Demokratie gibt es keine Regeln für die Regierung.",
+   "wahr": false,
+   "begruendung": "Falsch: Auch die Regierung ist an Recht und Gesetz gebunden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-063",
+   "typ": "rf",
+   "aussage": "Die Opposition kontrolliert die Regierung.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie kritisiert und macht eigene Vorschläge.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-064",
+   "typ": "rf",
+   "aussage": "Der Bundesrat wird direkt vom Volk gewählt.",
+   "wahr": false,
+   "begruendung": "Falsch: Im Bundesrat sitzen Vertreterinnen und Vertreter der Landesregierungen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-065",
+   "typ": "rf",
+   "aussage": "Deutschland ist ein Bundesstaat mit 16 Ländern.",
+   "wahr": true,
+   "begruendung": "Richtig: Das nennt man Föderalismus.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-066",
+   "typ": "rf",
+   "aussage": "Pressefreiheit bedeutet, dass die Regierung entscheidet, was in der Zeitung steht.",
+   "wahr": false,
+   "begruendung": "Falsch: Pressefreiheit bedeutet, dass es keine staatliche Zensur gibt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-067",
+   "typ": "rf",
+   "aussage": "Jeder Mensch darf seine Meinung frei äußern, solange er keine Gesetze verletzt.",
+   "wahr": true,
+   "begruendung": "Richtig: Beleidigung oder Volksverhetzung sind zum Beispiel nicht erlaubt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-068",
+   "typ": "rf",
+   "aussage": "Grundrechte gelten nur für Erwachsene.",
+   "wahr": false,
+   "begruendung": "Falsch: Grundrechte gelten auch für Kinder und Jugendliche.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-069",
+   "typ": "rf",
+   "aussage": "Der Landtag von Baden-Württemberg tagt in Stuttgart.",
+   "wahr": true,
+   "begruendung": "Richtig: Stuttgart ist die Landeshauptstadt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-070",
+   "typ": "rf",
+   "aussage": "Parteien sind in Deutschland verboten.",
+   "wahr": false,
+   "begruendung": "Falsch: Parteien wirken an der politischen Willensbildung mit (Art. 21 GG).",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-071",
+   "typ": "rf",
+   "aussage": "Mit einer Petition kann man sich an das Parlament wenden.",
+   "wahr": true,
+   "begruendung": "Richtig: Das Petitionsrecht steht im Grundgesetz.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-072",
+   "typ": "rf",
+   "aussage": "Die Europäische Union besteht nur aus Deutschland und Frankreich.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie hat viele Mitgliedstaaten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-073",
+   "typ": "rf",
+   "aussage": "Der Sozialstaat unterstützt Menschen in Notlagen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel durch Kranken- und Arbeitslosenversicherung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-074",
+   "typ": "rf",
+   "aussage": "Wer die Mehrheit hat, darf die Rechte der Minderheit abschaffen.",
+   "wahr": false,
+   "begruendung": "Falsch: In der Demokratie sind auch Minderheiten durch die Grundrechte geschützt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-075",
+   "typ": "rf",
+   "aussage": "Kinder haben eigene Rechte, zum Beispiel das Recht auf Bildung.",
+   "wahr": true,
+   "begruendung": "Richtig: Das steht in der UN-Kinderrechtskonvention.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-076",
+   "typ": "rf",
+   "aussage": "Strafmündig ist man in Deutschland ab 10 Jahren.",
+   "wahr": false,
+   "begruendung": "Falsch: Strafmündig ist man ab 14 Jahren.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-077",
+   "typ": "rf",
+   "aussage": "Eine Koalition entsteht, wenn eine Partei allein keine Mehrheit hat.",
+   "wahr": true,
+   "begruendung": "Richtig: Dann regieren mehrere Parteien gemeinsam.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-078",
+   "typ": "rf",
+   "aussage": "Der Bundespräsident leitet die Regierung.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Regierung leitet die Bundeskanzlerin bzw. der Bundeskanzler.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-079",
+   "typ": "rf",
+   "aussage": "In der Gemeinde entscheidet der Gemeinderat über viele örtliche Fragen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel über Spielplätze oder Bebauungspläne.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-080",
+   "typ": "rf",
+   "aussage": "Ein Kompromiss bedeutet, dass eine Seite alles bekommt.",
+   "wahr": false,
+   "begruendung": "Falsch: Bei einem Kompromiss geben alle Seiten etwas nach.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-081",
+   "typ": "luecke",
+   "titel": "Das Grundgesetz",
+   "text": "Das [Grundgesetz] ist die Verfassung der Bundesrepublik Deutschland. Es gilt seit [1949]. Artikel 1 lautet: Die [Würde] des Menschen ist unantastbar. Am Anfang stehen die [Grundrechte].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-082",
+   "typ": "luecke",
+   "titel": "Gewaltenteilung",
+   "text": "Die Staatsgewalt ist auf drei Bereiche verteilt. Die [Legislative] beschließt die Gesetze. Die [Exekutive] führt sie aus. Die [Judikative] spricht Recht. So wird [Machtmissbrauch] verhindert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-083",
+   "typ": "luecke",
+   "titel": "Wahlen",
+   "text": "Die Wahlen zum Bundestag sind allgemein, unmittelbar, frei, gleich und [geheim]. Wählen darf man ab [18] Jahren. Man hat zwei [Stimmen]. Der Bundestag wählt die [Bundeskanzlerin] oder den Bundeskanzler.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-084",
+   "typ": "luecke",
+   "titel": "Föderalismus",
+   "text": "Deutschland besteht aus [16] Bundesländern. Jedes Land hat ein eigenes Parlament, den [Landtag]. Über den [Bundesrat] wirken die Länder an der Gesetzgebung des Bundes mit. Für Schulen sind vor allem die [Länder] zuständig.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-085",
+   "typ": "luecke",
+   "titel": "Mitbestimmung in der Schule",
+   "text": "Auch in der Schule kann man mitbestimmen. Jede Klasse wählt eine [Klassensprecherin] oder einen Klassensprecher. Alle zusammen bilden die [Schülermitverantwortung] (SMV). Wichtige Entscheidungen werden in der [Schulkonferenz] getroffen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-086",
+   "typ": "luecke",
+   "titel": "Der Rechtsstaat",
+   "text": "In einem [Rechtsstaat] sind alle an die Gesetze gebunden, auch die [Regierung]. Streitfälle entscheiden [unabhängige] Gerichte. Niemand darf ohne [Gerichtsverfahren] bestraft werden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-087",
+   "typ": "ordnen",
+   "titel": "Vom Gesetzentwurf zum Gesetz (vereinfacht)",
+   "schritte": [
+    "Ein Gesetzentwurf wird eingebracht (z. B. von der Bundesregierung).",
+    "Der Bundestag berät den Entwurf in mehreren Lesungen.",
+    "Der Bundestag stimmt über das Gesetz ab.",
+    "Der Bundesrat wirkt mit und stimmt zu oder legt Einspruch ein.",
+    "Die Bundespräsidentin oder der Bundespräsident unterschreibt.",
+    "Das Gesetz wird verkündet und tritt in Kraft."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-088",
+   "typ": "ordnen",
+   "titel": "Ebenen der Politik (vom Kleinen zum Großen)",
+   "schritte": [
+    "Gemeinde",
+    "Landkreis",
+    "Bundesland",
+    "Bund",
+    "Europäische Union"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-089",
+   "typ": "ordnen",
+   "titel": "Von der Wahl zur Regierung",
+   "schritte": [
+    "Die Bürgerinnen und Bürger wählen den Bundestag.",
+    "Parteien verhandeln über eine Koalition.",
+    "Der Bundestag wählt die Kanzlerin oder den Kanzler.",
+    "Die Ministerinnen und Minister werden ernannt.",
+    "Die Regierung beginnt ihre Arbeit."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-090",
+   "typ": "ordnen",
+   "titel": "Einen Konflikt fair lösen",
+   "schritte": [
+    "Ruhig werden und zuhören",
+    "Jede Seite schildert ihre Sicht",
+    "Gemeinsame Interessen suchen",
+    "Lösungsvorschläge sammeln",
+    "Auf einen Kompromiss einigen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-091",
+   "typ": "ordnen",
+   "titel": "Ablauf einer Klassensprecherwahl",
+   "schritte": [
+    "Kandidatinnen und Kandidaten melden sich.",
+    "Die Kandidierenden stellen sich vor.",
+    "Alle wählen geheim auf Stimmzetteln.",
+    "Die Stimmen werden ausgezählt.",
+    "Das Ergebnis wird bekannt gegeben."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-092",
+   "typ": "sortieren",
+   "titel": "Welche Gewalt?",
+   "gruppen": [
+    {
+     "name": "Legislative",
+     "items": [
+      "Bundestag",
+      "Landtag",
+      "Bundesrat"
+     ]
+    },
+    {
+     "name": "Exekutive",
+     "items": [
+      "Bundesregierung",
+      "Polizei",
+      "Finanzamt"
+     ]
+    },
+    {
+     "name": "Judikative",
+     "items": [
+      "Amtsgericht",
+      "Bundesverfassungsgericht",
+      "Landgericht"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-093",
+   "typ": "sortieren",
+   "titel": "Bund, Land oder Gemeinde zuständig?",
+   "gruppen": [
+    {
+     "name": "Bund",
+     "items": [
+      "Bundeswehr",
+      "Außenpolitik",
+      "Währung"
+     ]
+    },
+    {
+     "name": "Land",
+     "items": [
+      "Schulen",
+      "Polizei",
+      "Hochschulen"
+     ]
+    },
+    {
+     "name": "Gemeinde",
+     "items": [
+      "Kindergärten",
+      "Friedhöfe",
+      "Ortsstraßen"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-094",
+   "typ": "sortieren",
+   "titel": "Grundrecht oder Pflicht?",
+   "gruppen": [
+    {
+     "name": "Grundrecht",
+     "items": [
+      "Meinungsfreiheit",
+      "Religionsfreiheit",
+      "Gleichberechtigung"
+     ]
+    },
+    {
+     "name": "Pflicht",
+     "items": [
+      "Schulpflicht",
+      "Steuern zahlen",
+      "Gesetze einhalten"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-095",
+   "typ": "sortieren",
+   "titel": "Demokratie oder Diktatur?",
+   "gruppen": [
+    {
+     "name": "Demokratie",
+     "items": [
+      "freie Wahlen",
+      "Opposition",
+      "Pressefreiheit"
+     ]
+    },
+    {
+     "name": "Diktatur",
+     "items": [
+      "Zensur",
+      "Einparteiensystem",
+      "keine unabhängigen Gerichte"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-096",
+   "typ": "sortieren",
+   "titel": "Welcher Wahlgrundsatz ist gemeint?",
+   "gruppen": [
+    {
+     "name": "allgemein",
+     "items": [
+      "Alle Staatsbürgerinnen und -bürger ab 18 dürfen wählen.",
+      "Niemand wird wegen Einkommen oder Herkunft ausgeschlossen."
+     ]
+    },
+    {
+     "name": "geheim",
+     "items": [
+      "Niemand sieht, was ich ankreuze.",
+      "Gewählt wird in der Wahlkabine."
+     ]
+    },
+    {
+     "name": "gleich",
+     "items": [
+      "Jede Stimme zählt gleich viel.",
+      "Auch die Stimme einer Ministerin zählt nicht mehr."
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-097",
+   "typ": "sortieren",
+   "titel": "Wie kann man sich beteiligen?",
+   "gruppen": [
+    {
+     "name": "in der Schule",
+     "items": [
+      "Klassensprecherwahl",
+      "SMV",
+      "Schülerzeitung"
+     ]
+    },
+    {
+     "name": "in der Gemeinde",
+     "items": [
+      "Jugendgemeinderat",
+      "Bürgerinitiative",
+      "Petition"
+     ]
+    },
+    {
+     "name": "im Staat",
+     "items": [
+      "Wahlen",
+      "Parteien",
+      "Demonstrationen"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-098",
+   "typ": "thema",
+   "titel": "Das Grundgesetz",
+   "stichworte": [
+    "Grundrechte",
+    "Menschenwürde",
+    "1949",
+    "Artikel",
+    "Verfassung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-099",
+   "typ": "thema",
+   "titel": "Wahlen in Deutschland",
+   "stichworte": [
+    "Wahlgrundsätze",
+    "Erststimme",
+    "Zweitstimme",
+    "Parteien",
+    "Bundestag"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-100",
+   "typ": "thema",
+   "titel": "Kinderrechte",
+   "stichworte": [
+    "Bildung",
+    "Schutz vor Gewalt",
+    "Mitbestimmung",
+    "Spiel und Freizeit",
+    "UN-Konvention"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-101",
+   "typ": "thema",
+   "titel": "Die Europäische Union",
+   "stichworte": [
+    "Mitgliedstaaten",
+    "Euro",
+    "Parlament",
+    "Freizügigkeit",
+    "Zusammenarbeit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-102",
+   "typ": "thema",
+   "titel": "Mitbestimmung in der Schule",
+   "stichworte": [
+    "Klassensprecher",
+    "SMV",
+    "Schulkonferenz",
+    "Klassenrat",
+    "Rechte"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-103",
+   "typ": "thema",
+   "titel": "Medien und Demokratie",
+   "stichworte": [
+    "Pressefreiheit",
+    "Informationen prüfen",
+    "Meinung",
+    "Fake News",
+    "Verantwortung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-104",
+   "typ": "diskussion",
+   "frage": "Sollte das Wahlalter bei Bundestagswahlen auf 16 Jahre gesenkt werden?",
+   "impulse": [
+    "Interesse an Politik",
+    "Reife",
+    "Zukunftsfragen betreffen Jugendliche"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-105",
+   "typ": "diskussion",
+   "frage": "Sollte es an unserer Schule einen Klassenrat geben, der über Regeln mitentscheidet?",
+   "impulse": [
+    "Mitbestimmung",
+    "Verantwortung",
+    "Zeitaufwand"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-106",
+   "typ": "diskussion",
+   "frage": "Darf man im Internet alles sagen, was man denkt?",
+   "impulse": [
+    "Meinungsfreiheit",
+    "Beleidigung",
+    "Verantwortung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-107",
+   "typ": "diskussion",
+   "frage": "Sollte Wählen Pflicht sein?",
+   "impulse": [
+    "Freiheit",
+    "Beteiligung",
+    "Interesse"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-108",
+   "typ": "diskussion",
+   "frage": "Mehrheit entscheidet – ist das immer gerecht?",
+   "impulse": [
+    "Minderheitenschutz",
+    "Kompromiss",
+    "Grundrechte"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "gk-109",
+   "typ": "diskussion",
+   "frage": "Sollten Jugendliche in der Gemeinde mehr mitbestimmen dürfen?",
+   "impulse": [
+    "Jugendgemeinderat",
+    "Spielplätze und Treffpunkte",
+    "Erfahrung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2044 @@
+{
+ "id": "sachunterricht.wissen",
+ "titel": "Sachunterricht: Wissen",
+ "fach": "sachunterricht",
+ "stufen": [
+  1,
+  4
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "nurTheorie": true,
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "su-001",
+   "typ": "begriff",
+   "begriff": "Igel",
+   "erklaerung": "Er hat Stacheln und hält im Winter Winterschlaf.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-002",
+   "typ": "begriff",
+   "begriff": "Eichhörnchen",
+   "erklaerung": "Es klettert auf Bäume und versteckt Nüsse für den Winter.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-003",
+   "typ": "begriff",
+   "begriff": "Herbst",
+   "erklaerung": "In dieser Jahreszeit fallen die Blätter von den Bäumen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-004",
+   "typ": "begriff",
+   "begriff": "Frühling",
+   "erklaerung": "In dieser Jahreszeit blühen die ersten Blumen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-005",
+   "typ": "begriff",
+   "begriff": "Sommer",
+   "erklaerung": "Die wärmste Jahreszeit.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-006",
+   "typ": "begriff",
+   "begriff": "Winter",
+   "erklaerung": "Die kälteste Jahreszeit.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-007",
+   "typ": "begriff",
+   "begriff": "Zahnbürste",
+   "erklaerung": "Damit putzt man zweimal am Tag die Zähne.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-008",
+   "typ": "begriff",
+   "begriff": "Ampel",
+   "erklaerung": "Sie zeigt mit Rot und Grün, wann man gehen darf.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-009",
+   "typ": "begriff",
+   "begriff": "Zebrastreifen",
+   "erklaerung": "Weiße Streifen auf der Straße, über die man gehen kann.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-010",
+   "typ": "begriff",
+   "begriff": "Feuerwehr",
+   "erklaerung": "Sie löscht Brände und hilft bei Unfällen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-011",
+   "typ": "begriff",
+   "begriff": "Notruf 112",
+   "erklaerung": "Diese Nummer wählt man bei Feuer oder einem Unfall.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-012",
+   "typ": "begriff",
+   "begriff": "Raupe",
+   "erklaerung": "Aus ihr wird ein Schmetterling.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-013",
+   "typ": "begriff",
+   "begriff": "Kaulquappe",
+   "erklaerung": "Aus ihr wird ein Frosch.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-014",
+   "typ": "begriff",
+   "begriff": "Wurzel",
+   "erklaerung": "Mit ihr nimmt die Pflanze Wasser aus der Erde auf.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-015",
+   "typ": "begriff",
+   "begriff": "Samen",
+   "erklaerung": "Daraus kann eine neue Pflanze wachsen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-016",
+   "typ": "begriff",
+   "begriff": "Kalender",
+   "erklaerung": "Darauf sieht man Tage, Wochen und Monate.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-017",
+   "typ": "begriff",
+   "begriff": "Uhr",
+   "erklaerung": "Mit ihr misst man die Zeit.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-018",
+   "typ": "begriff",
+   "begriff": "Thermometer",
+   "erklaerung": "Damit misst man, wie warm oder kalt es ist.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-019",
+   "typ": "begriff",
+   "begriff": "Regenbogen",
+   "erklaerung": "Er entsteht, wenn die Sonne in Regentropfen scheint.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-020",
+   "typ": "begriff",
+   "begriff": "Bauernhof",
+   "erklaerung": "Dort leben Kühe, Schweine und Hühner.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-021",
+   "typ": "begriff",
+   "begriff": "Bäckerei",
+   "erklaerung": "Dort werden Brot und Brötchen gebacken.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-022",
+   "typ": "begriff",
+   "begriff": "Gemüse",
+   "erklaerung": "Karotte, Gurke und Paprika gehören dazu.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-023",
+   "typ": "begriff",
+   "begriff": "Obst",
+   "erklaerung": "Apfel, Birne und Banane gehören dazu.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-024",
+   "typ": "begriff",
+   "begriff": "Helm",
+   "erklaerung": "Er schützt beim Fahrradfahren den Kopf.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-025",
+   "typ": "begriff",
+   "begriff": "Müll trennen",
+   "erklaerung": "Abfall in verschiedene Tonnen sortieren.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-026",
+   "typ": "begriff",
+   "begriff": "Nest",
+   "erklaerung": "Darin brüten Vögel ihre Eier aus.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-027",
+   "typ": "begriff",
+   "begriff": "Schnecke",
+   "erklaerung": "Sie trägt ihr Haus auf dem Rücken.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-028",
+   "typ": "begriff",
+   "begriff": "Kompass",
+   "erklaerung": "Er zeigt mit seiner Nadel nach Norden.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-029",
+   "typ": "begriff",
+   "begriff": "Himmelsrichtungen",
+   "erklaerung": "Norden, Osten, Süden und Westen.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-030",
+   "typ": "begriff",
+   "begriff": "Laubbaum",
+   "erklaerung": "Ein Baum mit Blättern, die meist im Herbst abfallen.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-031",
+   "typ": "begriff",
+   "begriff": "Nadelbaum",
+   "erklaerung": "Ein Baum mit Nadeln, zum Beispiel die Fichte.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-032",
+   "typ": "begriff",
+   "begriff": "Säugetier",
+   "erklaerung": "Ein Tier, dessen Junge Milch von der Mutter trinken.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-033",
+   "typ": "begriff",
+   "begriff": "Insekt",
+   "erklaerung": "Ein Tier mit sechs Beinen, zum Beispiel die Biene.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-034",
+   "typ": "begriff",
+   "begriff": "Wasserkreislauf",
+   "erklaerung": "Wasser verdunstet, bildet Wolken und fällt als Regen zurück.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-035",
+   "typ": "begriff",
+   "begriff": "Verdunsten",
+   "erklaerung": "Wasser wird zu unsichtbarem Wasserdampf.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-036",
+   "typ": "begriff",
+   "begriff": "Gemeinde",
+   "erklaerung": "Ein Dorf oder eine Stadt mit eigenem Rathaus.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-037",
+   "typ": "begriff",
+   "begriff": "Bürgermeisterin",
+   "erklaerung": "Sie leitet die Gemeinde.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-038",
+   "typ": "begriff",
+   "begriff": "Landkarte",
+   "erklaerung": "Eine verkleinerte Zeichnung einer Gegend von oben.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-039",
+   "typ": "begriff",
+   "begriff": "Maßstab",
+   "erklaerung": "Er zeigt, wie stark eine Karte verkleinert ist.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-040",
+   "typ": "begriff",
+   "begriff": "Legende",
+   "erklaerung": "Sie erklärt die Zeichen auf einer Landkarte.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-041",
+   "typ": "begriff",
+   "begriff": "Skelett",
+   "erklaerung": "Alle Knochen eines Körpers zusammen.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-042",
+   "typ": "begriff",
+   "begriff": "Herz",
+   "erklaerung": "Es pumpt das Blut durch den Körper.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-043",
+   "typ": "begriff",
+   "begriff": "Lunge",
+   "erklaerung": "Mit ihr atmen wir Luft ein und aus.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-044",
+   "typ": "begriff",
+   "begriff": "Nährstoffe",
+   "erklaerung": "Bestandteile der Nahrung, die der Körper braucht.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-045",
+   "typ": "begriff",
+   "begriff": "Magnet",
+   "erklaerung": "Er zieht Dinge aus Eisen an.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-046",
+   "typ": "begriff",
+   "begriff": "Strom",
+   "erklaerung": "Er bringt Lampen zum Leuchten und Geräte zum Laufen.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-047",
+   "typ": "begriff",
+   "begriff": "Baden-Württemberg",
+   "erklaerung": "Das Bundesland im Südwesten Deutschlands.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-048",
+   "typ": "begriff",
+   "begriff": "Stuttgart",
+   "erklaerung": "Die Landeshauptstadt von Baden-Württemberg.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-049",
+   "typ": "quiz",
+   "frage": "Wie viele Beine hat eine Spinne?",
+   "antwort": "8",
+   "falsch": [
+    "6",
+    "4"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-050",
+   "typ": "quiz",
+   "frage": "Wie viele Beine hat ein Käfer?",
+   "antwort": "6",
+   "falsch": [
+    "8",
+    "4"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-051",
+   "typ": "quiz",
+   "frage": "Welches Tier hält Winterschlaf?",
+   "antwort": "der Igel",
+   "falsch": [
+    "die Katze",
+    "das Pferd"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-052",
+   "typ": "quiz",
+   "frage": "Welche Farbe hat eine reife Banane?",
+   "antwort": "gelb",
+   "falsch": [
+    "blau",
+    "lila"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-053",
+   "typ": "quiz",
+   "frage": "Wie viele Jahreszeiten gibt es?",
+   "antwort": "4",
+   "falsch": [
+    "3",
+    "12"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-054",
+   "typ": "quiz",
+   "frage": "Welche Nummer wählt man, wenn es brennt?",
+   "antwort": "112",
+   "falsch": [
+    "123",
+    "911"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-055",
+   "typ": "quiz",
+   "frage": "Bei welcher Ampelfarbe darf man gehen?",
+   "antwort": "Grün",
+   "falsch": [
+    "Rot",
+    "Gelb"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-056",
+   "typ": "quiz",
+   "frage": "Was wird aus einer Raupe?",
+   "antwort": "ein Schmetterling",
+   "falsch": [
+    "ein Käfer",
+    "ein Frosch"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-057",
+   "typ": "quiz",
+   "frage": "Wie viele Tage hat eine Woche?",
+   "antwort": "7",
+   "falsch": [
+    "5",
+    "10"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-058",
+   "typ": "quiz",
+   "frage": "Wie viele Monate hat ein Jahr?",
+   "antwort": "12",
+   "falsch": [
+    "10",
+    "7"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-059",
+   "typ": "quiz",
+   "frage": "Was braucht eine Pflanze zum Wachsen?",
+   "antwort": "Wasser, Licht und Erde",
+   "falsch": [
+    "nur Dunkelheit",
+    "nur Sand"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-060",
+   "typ": "quiz",
+   "frage": "Welches Tier legt Eier?",
+   "antwort": "das Huhn",
+   "falsch": [
+    "die Kuh",
+    "der Hund"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-061",
+   "typ": "quiz",
+   "frage": "Welches Tier gibt uns Milch?",
+   "antwort": "die Kuh",
+   "falsch": [
+    "das Huhn",
+    "der Fisch"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-062",
+   "typ": "quiz",
+   "frage": "Wie oft am Tag sollte man die Zähne putzen?",
+   "antwort": "mindestens zweimal",
+   "falsch": [
+    "einmal in der Woche",
+    "nie"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-063",
+   "typ": "quiz",
+   "frage": "Wo wohnt ein Fuchs?",
+   "antwort": "in einem Bau",
+   "falsch": [
+    "in einem Nest",
+    "in einem Stall"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-064",
+   "typ": "quiz",
+   "frage": "Was ist kein Obst?",
+   "antwort": "die Karotte",
+   "falsch": [
+    "der Apfel",
+    "die Kirsche"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-065",
+   "typ": "quiz",
+   "frage": "Welcher Monat kommt nach Januar?",
+   "antwort": "Februar",
+   "falsch": [
+    "März",
+    "Dezember"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-066",
+   "typ": "quiz",
+   "frage": "In welcher Jahreszeit ist Weihnachten?",
+   "antwort": "im Winter",
+   "falsch": [
+    "im Sommer",
+    "im Frühling"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-067",
+   "typ": "quiz",
+   "frage": "Wie heißt das Baby vom Pferd?",
+   "antwort": "Fohlen",
+   "falsch": [
+    "Kalb",
+    "Ferkel"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-068",
+   "typ": "quiz",
+   "frage": "Wie heißt das Baby vom Schwein?",
+   "antwort": "Ferkel",
+   "falsch": [
+    "Lamm",
+    "Küken"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-069",
+   "typ": "quiz",
+   "frage": "Welches Tier kann fliegen?",
+   "antwort": "die Fledermaus",
+   "falsch": [
+    "der Igel",
+    "der Maulwurf"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-070",
+   "typ": "quiz",
+   "frage": "Womit atmen Fische?",
+   "antwort": "mit Kiemen",
+   "falsch": [
+    "mit der Nase",
+    "mit den Flossen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-071",
+   "typ": "quiz",
+   "frage": "Was zieht man beim Radfahren auf?",
+   "antwort": "einen Helm",
+   "falsch": [
+    "eine Mütze",
+    "eine Brille"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-072",
+   "typ": "quiz",
+   "frage": "Wo gehört eine leere Joghurtbecher-Verpackung hin?",
+   "antwort": "in den Gelben Sack / die Gelbe Tonne",
+   "falsch": [
+    "in den Biomüll",
+    "ins Altpapier"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-073",
+   "typ": "quiz",
+   "frage": "Welcher Sinn gehört zur Nase?",
+   "antwort": "Riechen",
+   "falsch": [
+    "Hören",
+    "Sehen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-074",
+   "typ": "quiz",
+   "frage": "Welcher Sinn gehört zu den Ohren?",
+   "antwort": "Hören",
+   "falsch": [
+    "Schmecken",
+    "Fühlen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-075",
+   "typ": "quiz",
+   "frage": "Was frisst ein Hase gern?",
+   "antwort": "Möhren und Gras",
+   "falsch": [
+    "Fleisch",
+    "Fische"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-076",
+   "typ": "quiz",
+   "frage": "In welcher Himmelsrichtung geht die Sonne auf?",
+   "antwort": "im Osten",
+   "falsch": [
+    "im Westen",
+    "im Norden"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-077",
+   "typ": "quiz",
+   "frage": "Wie heißt die Landeshauptstadt von Baden-Württemberg?",
+   "antwort": "Stuttgart",
+   "falsch": [
+    "München",
+    "Freiburg"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-078",
+   "typ": "quiz",
+   "frage": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+   "antwort": "etwa 200",
+   "falsch": [
+    "etwa 20",
+    "etwa 2000"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-079",
+   "typ": "quiz",
+   "frage": "Welches Organ pumpt das Blut?",
+   "antwort": "das Herz",
+   "falsch": [
+    "die Lunge",
+    "der Magen"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-080",
+   "typ": "quiz",
+   "frage": "Welcher Fluss fließt durch Baden-Württemberg und bildet die Grenze zu Frankreich?",
+   "antwort": "der Rhein",
+   "falsch": [
+    "die Elbe",
+    "die Oder"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-081",
+   "typ": "quiz",
+   "frage": "Was zieht ein Magnet an?",
+   "antwort": "Dinge aus Eisen",
+   "falsch": [
+    "Dinge aus Holz",
+    "Dinge aus Glas"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-082",
+   "typ": "quiz",
+   "frage": "Wie heißt der Vorgang, wenn Wasser zu Eis wird?",
+   "antwort": "Gefrieren",
+   "falsch": [
+    "Verdunsten",
+    "Schmelzen"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-083",
+   "typ": "quiz",
+   "frage": "Bei wie viel Grad Celsius gefriert Wasser?",
+   "antwort": "0 °C",
+   "falsch": [
+    "10 °C",
+    "100 °C"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-084",
+   "typ": "quiz",
+   "frage": "Welches Tier ist ein Insekt?",
+   "antwort": "die Ameise",
+   "falsch": [
+    "die Spinne",
+    "die Schnecke"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-085",
+   "typ": "quiz",
+   "frage": "Welcher Baum ist ein Nadelbaum?",
+   "antwort": "die Tanne",
+   "falsch": [
+    "die Buche",
+    "die Eiche"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-086",
+   "typ": "quiz",
+   "frage": "Wer leitet eine Gemeinde?",
+   "antwort": "die Bürgermeisterin oder der Bürgermeister",
+   "falsch": [
+    "die Lehrerin",
+    "die Polizei"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-087",
+   "typ": "quiz",
+   "frage": "Was zeigt die Legende einer Karte?",
+   "antwort": "was die Zeichen bedeuten",
+   "falsch": [
+    "wer die Karte gemalt hat",
+    "wie spät es ist"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-088",
+   "typ": "rf",
+   "aussage": "Der Igel hält Winterschlaf.",
+   "wahr": true,
+   "begruendung": "Richtig: Er schläft im Winter in einem Versteck aus Laub.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-089",
+   "typ": "rf",
+   "aussage": "Spinnen sind Insekten.",
+   "wahr": false,
+   "begruendung": "Falsch: Spinnen haben acht Beine, Insekten nur sechs.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-090",
+   "typ": "rf",
+   "aussage": "Eine Woche hat sieben Tage.",
+   "wahr": true,
+   "begruendung": "Richtig: Montag bis Sonntag.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-091",
+   "typ": "rf",
+   "aussage": "Bei Rot darf man über die Ampel gehen.",
+   "wahr": false,
+   "begruendung": "Falsch: Bei Rot muss man stehen bleiben, bei Grün darf man gehen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-092",
+   "typ": "rf",
+   "aussage": "Pflanzen brauchen Licht zum Wachsen.",
+   "wahr": true,
+   "begruendung": "Richtig: Ohne Licht werden sie gelb und gehen ein.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-093",
+   "typ": "rf",
+   "aussage": "Fische atmen mit einer Lunge.",
+   "wahr": false,
+   "begruendung": "Falsch: Fische atmen mit Kiemen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-094",
+   "typ": "rf",
+   "aussage": "Aus einer Kaulquappe wird ein Frosch.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie verwandelt sich nach und nach.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-095",
+   "typ": "rf",
+   "aussage": "Im Sommer ist es am kältesten.",
+   "wahr": false,
+   "begruendung": "Falsch: Am kältesten ist es im Winter.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-096",
+   "typ": "rf",
+   "aussage": "Der Notruf der Feuerwehr ist 112.",
+   "wahr": true,
+   "begruendung": "Richtig: Unter 112 erreicht man Feuerwehr und Rettungsdienst.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-097",
+   "typ": "rf",
+   "aussage": "Eine Kuh legt Eier.",
+   "wahr": false,
+   "begruendung": "Falsch: Hühner legen Eier, Kühe geben Milch.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-098",
+   "typ": "rf",
+   "aussage": "Ein Helm schützt beim Radfahren den Kopf.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb sollte man immer einen tragen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-099",
+   "typ": "rf",
+   "aussage": "Zähne muss man nur einmal in der Woche putzen.",
+   "wahr": false,
+   "begruendung": "Falsch: Mindestens zweimal am Tag.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-100",
+   "typ": "rf",
+   "aussage": "Ein Jahr hat zwölf Monate.",
+   "wahr": true,
+   "begruendung": "Richtig: Von Januar bis Dezember.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-101",
+   "typ": "rf",
+   "aussage": "Die Karotte ist ein Obst.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Karotte ist ein Gemüse.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-102",
+   "typ": "rf",
+   "aussage": "Schnecken tragen ihr Haus auf dem Rücken.",
+   "wahr": true,
+   "begruendung": "Richtig: Viele Schnecken haben ein Haus, manche aber auch nicht (Nacktschnecken).",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-103",
+   "typ": "rf",
+   "aussage": "Der Mond leuchtet selbst.",
+   "wahr": false,
+   "begruendung": "Falsch: Er wird von der Sonne angestrahlt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-104",
+   "typ": "rf",
+   "aussage": "Im Herbst fallen die Blätter vieler Bäume ab.",
+   "wahr": true,
+   "begruendung": "Richtig: So sparen die Bäume im Winter Wasser.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-105",
+   "typ": "rf",
+   "aussage": "Wale sind Fische.",
+   "wahr": false,
+   "begruendung": "Falsch: Wale sind Säugetiere, sie atmen mit einer Lunge.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-106",
+   "typ": "rf",
+   "aussage": "Auf dem Zebrastreifen haben Fußgänger Vorrang.",
+   "wahr": true,
+   "begruendung": "Richtig: Autos müssen anhalten – trotzdem vorher schauen!",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-107",
+   "typ": "rf",
+   "aussage": "Papier gehört in den Biomüll.",
+   "wahr": false,
+   "begruendung": "Falsch: Papier gehört ins Altpapier.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-108",
+   "typ": "rf",
+   "aussage": "Mit den Ohren hören wir.",
+   "wahr": true,
+   "begruendung": "Richtig: Das ist der Hörsinn.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-109",
+   "typ": "rf",
+   "aussage": "Ein Hund ist ein Vogel.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Hund ist ein Säugetier.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-110",
+   "typ": "rf",
+   "aussage": "Die Sonne geht im Osten auf.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie geht im Osten auf und im Westen unter.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-111",
+   "typ": "rf",
+   "aussage": "Stuttgart ist die Hauptstadt von Deutschland.",
+   "wahr": false,
+   "begruendung": "Falsch: Stuttgart ist die Landeshauptstadt von Baden-Württemberg, Berlin ist die Hauptstadt Deutschlands.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-112",
+   "typ": "rf",
+   "aussage": "Insekten haben sechs Beine.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Bienen, Käfer und Ameisen.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-113",
+   "typ": "rf",
+   "aussage": "Ein Magnet zieht Holz an.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Magnet zieht Dinge aus Eisen an.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-114",
+   "typ": "rf",
+   "aussage": "Das Herz pumpt Blut durch den Körper.",
+   "wahr": true,
+   "begruendung": "Richtig: Es schlägt ein Leben lang ohne Pause.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-115",
+   "typ": "rf",
+   "aussage": "Wasser gefriert bei 100 °C.",
+   "wahr": false,
+   "begruendung": "Falsch: Wasser gefriert bei 0 °C und siedet bei 100 °C.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-116",
+   "typ": "rf",
+   "aussage": "Die Tanne ist ein Nadelbaum.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie hat Nadeln statt Blätter.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-117",
+   "typ": "rf",
+   "aussage": "Auf einer Landkarte ist Norden immer unten.",
+   "wahr": false,
+   "begruendung": "Falsch: Meistens ist Norden oben.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-118",
+   "typ": "rf",
+   "aussage": "Fledermäuse sind Säugetiere.",
+   "wahr": true,
+   "begruendung": "Richtig: Ihre Jungen trinken Milch.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-119",
+   "typ": "rf",
+   "aussage": "Der Rhein fließt durch Berlin.",
+   "wahr": false,
+   "begruendung": "Falsch: Durch Berlin fließt die Spree; der Rhein fließt unter anderem an Baden-Württemberg entlang.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-120",
+   "typ": "rf",
+   "aussage": "Regen entsteht aus Wolken.",
+   "wahr": true,
+   "begruendung": "Richtig: In den Wolken werden die Tröpfchen größer und fallen herunter.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-121",
+   "typ": "luecke",
+   "titel": "Der Igel",
+   "text": "Der Igel hat viele [Stacheln]. Er frisst gern [Käfer] und Würmer. Im Winter hält er [Winterschlaf]. Dazu sucht er sich ein Versteck aus [Laub].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-122",
+   "typ": "luecke",
+   "titel": "Die Jahreszeiten",
+   "text": "Es gibt vier [Jahreszeiten]. Im [Frühling] blühen die ersten Blumen. Im [Sommer] ist es warm. Im [Herbst] fallen die Blätter. Im [Winter] kann es schneien.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-123",
+   "typ": "luecke",
+   "titel": "Sicher über die Straße",
+   "text": "An der [Ampel] warte ich bei [Rot]. Bei [Grün] darf ich gehen. Vorher schaue ich nach [links] und nach rechts.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-124",
+   "typ": "luecke",
+   "titel": "Die Pflanze",
+   "text": "Eine Pflanze hat [Wurzeln], einen Stängel und [Blätter]. Mit den Wurzeln nimmt sie [Wasser] auf. Zum Wachsen braucht sie auch [Licht].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-125",
+   "typ": "luecke",
+   "titel": "Gesunde Zähne",
+   "text": "Ich putze meine [Zähne] mindestens [zweimal] am Tag. Zu viel [Zucker] ist schlecht für die Zähne. Einmal im halben Jahr gehe ich zum [Zahnarzt].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-126",
+   "typ": "luecke",
+   "titel": "Vom Ei zum Frosch",
+   "text": "Der Frosch legt seinen [Laich] ins Wasser. Daraus schlüpfen [Kaulquappen]. Sie bekommen nach und nach [Beine]. Am Ende wird aus ihnen ein kleiner [Frosch].",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-127",
+   "typ": "luecke",
+   "titel": "Der Wasserkreislauf",
+   "text": "Die [Sonne] erwärmt das Wasser im Meer. Das Wasser [verdunstet] und steigt als Wasserdampf nach oben. Dort bilden sich [Wolken]. Wenn die Tropfen schwer werden, fällt [Regen] zur Erde.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-128",
+   "typ": "luecke",
+   "titel": "Die Himmelsrichtungen",
+   "text": "Es gibt vier Himmelsrichtungen: [Norden], Osten, [Süden] und Westen. Ein [Kompass] zeigt nach Norden. Die Sonne geht im [Osten] auf.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-129",
+   "typ": "luecke",
+   "titel": "Unser Körper",
+   "text": "Das [Herz] pumpt das Blut durch den Körper. Mit der [Lunge] atmen wir. Das [Skelett] gibt dem Körper Halt. Die [Muskeln] bewegen die Knochen.",
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-130",
+   "typ": "ordnen",
+   "titel": "Vom Samen zur Sonnenblume",
+   "schritte": [
+    "Der Samen liegt in der Erde.",
+    "Aus dem Samen wächst eine kleine Wurzel.",
+    "Ein Keimling schaut aus der Erde.",
+    "Die Pflanze wird groß und bekommt Blätter.",
+    "Die Sonnenblume blüht."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-131",
+   "typ": "ordnen",
+   "titel": "Vom Ei zum Schmetterling",
+   "schritte": [
+    "Der Schmetterling legt Eier auf ein Blatt.",
+    "Aus dem Ei schlüpft eine Raupe.",
+    "Die Raupe frisst und wird immer größer.",
+    "Die Raupe verpuppt sich.",
+    "Aus der Puppe schlüpft ein Schmetterling."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-132",
+   "typ": "ordnen",
+   "titel": "Mein Morgen",
+   "schritte": [
+    "Ich wache auf.",
+    "Ich wasche mich und putze die Zähne.",
+    "Ich ziehe mich an.",
+    "Ich frühstücke.",
+    "Ich gehe zur Schule."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-133",
+   "typ": "ordnen",
+   "titel": "Die Jahreszeiten (beginne mit dem Frühling)",
+   "schritte": [
+    "Frühling",
+    "Sommer",
+    "Herbst",
+    "Winter"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-134",
+   "typ": "ordnen",
+   "titel": "Vom Korn zum Brot",
+   "schritte": [
+    "Der Bauer sät das Getreide.",
+    "Das Getreide wächst auf dem Feld.",
+    "Das Getreide wird geerntet.",
+    "In der Mühle wird das Korn zu Mehl gemahlen.",
+    "Der Bäcker backt aus dem Mehl Brot."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-135",
+   "typ": "ordnen",
+   "titel": "Über die Straße",
+   "schritte": [
+    "Ich bleibe am Bordstein stehen.",
+    "Ich schaue nach links.",
+    "Ich schaue nach rechts.",
+    "Ich schaue noch einmal nach links.",
+    "Wenn die Straße frei ist, gehe ich zügig hinüber."
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-136",
+   "typ": "ordnen",
+   "titel": "Der Wasserkreislauf",
+   "schritte": [
+    "Die Sonne erwärmt das Wasser im Meer.",
+    "Das Wasser verdunstet.",
+    "Der Wasserdampf steigt auf und bildet Wolken.",
+    "Es regnet.",
+    "Das Wasser fließt in Bächen und Flüssen zurück ins Meer."
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-137",
+   "typ": "sortieren",
+   "titel": "Wo leben die Tiere?",
+   "gruppen": [
+    {
+     "name": "im Wald",
+     "items": [
+      "Reh",
+      "Fuchs",
+      "Eichhörnchen",
+      "Specht"
+     ]
+    },
+    {
+     "name": "im Wasser",
+     "items": [
+      "Fisch",
+      "Ente",
+      "Frosch",
+      "Schwan"
+     ]
+    },
+    {
+     "name": "auf dem Bauernhof",
+     "items": [
+      "Kuh",
+      "Schwein",
+      "Huhn",
+      "Pferd"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-138",
+   "typ": "sortieren",
+   "titel": "Obst oder Gemüse?",
+   "gruppen": [
+    {
+     "name": "Obst",
+     "items": [
+      "Apfel",
+      "Birne",
+      "Kirsche",
+      "Erdbeere",
+      "Banane"
+     ]
+    },
+    {
+     "name": "Gemüse",
+     "items": [
+      "Karotte",
+      "Gurke",
+      "Paprika",
+      "Brokkoli",
+      "Tomate (bei uns als Gemüse)"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-139",
+   "typ": "sortieren",
+   "titel": "Welche Tonne?",
+   "gruppen": [
+    {
+     "name": "Papier",
+     "items": [
+      "Zeitung",
+      "Karton",
+      "Heft"
+     ]
+    },
+    {
+     "name": "Gelber Sack",
+     "items": [
+      "Joghurtbecher",
+      "Plastikflasche ohne Pfand",
+      "Konservendose"
+     ]
+    },
+    {
+     "name": "Biomüll",
+     "items": [
+      "Apfelrest",
+      "Bananenschale",
+      "Teebeutel"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-140",
+   "typ": "sortieren",
+   "titel": "Was passt zu welcher Jahreszeit?",
+   "gruppen": [
+    {
+     "name": "Sommer",
+     "items": [
+      "Freibad",
+      "Eis essen",
+      "Sonnencreme"
+     ]
+    },
+    {
+     "name": "Winter",
+     "items": [
+      "Schlitten",
+      "Schneemann",
+      "Handschuhe"
+     ]
+    },
+    {
+     "name": "Herbst",
+     "items": [
+      "Drachen steigen lassen",
+      "bunte Blätter",
+      "Kastanien"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-141",
+   "typ": "sortieren",
+   "titel": "Wie bewegen sich die Tiere?",
+   "gruppen": [
+    {
+     "name": "fliegen",
+     "items": [
+      "Amsel",
+      "Biene",
+      "Fledermaus"
+     ]
+    },
+    {
+     "name": "schwimmen",
+     "items": [
+      "Forelle",
+      "Delfin",
+      "Hai"
+     ]
+    },
+    {
+     "name": "kriechen",
+     "items": [
+      "Schnecke",
+      "Regenwurm",
+      "Raupe"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-142",
+   "typ": "sortieren",
+   "titel": "Gesund oder lieber selten?",
+   "gruppen": [
+    {
+     "name": "oft essen",
+     "items": [
+      "Vollkornbrot",
+      "Apfel",
+      "Gemüse",
+      "Wasser"
+     ]
+    },
+    {
+     "name": "nur ab und zu",
+     "items": [
+      "Gummibärchen",
+      "Limonade",
+      "Chips",
+      "Schokolade"
+     ]
+    }
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-143",
+   "typ": "sortieren",
+   "titel": "Säugetier, Vogel oder Insekt?",
+   "gruppen": [
+    {
+     "name": "Säugetier",
+     "items": [
+      "Hund",
+      "Fledermaus",
+      "Wal",
+      "Maus"
+     ]
+    },
+    {
+     "name": "Vogel",
+     "items": [
+      "Amsel",
+      "Pinguin",
+      "Storch",
+      "Eule"
+     ]
+    },
+    {
+     "name": "Insekt",
+     "items": [
+      "Biene",
+      "Ameise",
+      "Marienkäfer",
+      "Fliege"
+     ]
+    }
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-144",
+   "typ": "thema",
+   "titel": "Der Igel",
+   "stichworte": [
+    "Stacheln",
+    "Winterschlaf",
+    "Laub",
+    "Käfer",
+    "nachtaktiv"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-145",
+   "typ": "thema",
+   "titel": "Mein Lieblingstier",
+   "stichworte": [
+    "Aussehen",
+    "Futter",
+    "Wohnort",
+    "Junge"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-146",
+   "typ": "thema",
+   "titel": "Der Herbst",
+   "stichworte": [
+    "Blätter",
+    "Kastanien",
+    "Wind",
+    "Drachen",
+    "Ernte"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-147",
+   "typ": "thema",
+   "titel": "Sicher im Straßenverkehr",
+   "stichworte": [
+    "Ampel",
+    "Zebrastreifen",
+    "Helm",
+    "Licht",
+    "schauen"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-148",
+   "typ": "thema",
+   "titel": "Gesundes Frühstück",
+   "stichworte": [
+    "Vollkornbrot",
+    "Obst",
+    "Milch",
+    "Wasser",
+    "Gemüse"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-149",
+   "typ": "thema",
+   "titel": "Der Wald",
+   "stichworte": [
+    "Bäume",
+    "Tiere",
+    "Pilze",
+    "Moos",
+    "Förster"
+   ],
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "su-150",
+   "typ": "thema",
+   "titel": "Baden-Württemberg",
+   "stichworte": [
+    "Stuttgart",
+    "Schwarzwald",
+    "Bodensee",
+    "Rhein",
+    "Neckar"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-151",
+   "typ": "thema",
+   "titel": "Der Wasserkreislauf",
+   "stichworte": [
+    "verdunsten",
+    "Wolken",
+    "Regen",
+    "Fluss",
+    "Meer"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-152",
+   "typ": "diskussion",
+   "frage": "Sollte jede Klasse ein Haustier haben?",
+   "impulse": [
+    "Wer kümmert sich in den Ferien?",
+    "Was braucht das Tier?",
+    "Was würde euch Freude machen?"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-153",
+   "typ": "diskussion",
+   "frage": "Wie können wir an unserer Schule weniger Müll machen?",
+   "impulse": [
+    "Brotdose statt Folie",
+    "Trinkflasche",
+    "Müll trennen"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-154",
+   "typ": "diskussion",
+   "frage": "Warum ist es wichtig, Regeln zu haben?",
+   "impulse": [
+    "in der Klasse",
+    "beim Spielen",
+    "im Straßenverkehr"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-155",
+   "typ": "diskussion",
+   "frage": "Was macht einen guten Freund oder eine gute Freundin aus?",
+   "impulse": [
+    "zuhören",
+    "helfen",
+    "teilen",
+    "ehrlich sein"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  },
+  {
+   "id": "su-156",
+   "typ": "diskussion",
+   "frage": "Wie kann jede und jeder von uns Tiere und Pflanzen schützen?",
+   "impulse": [
+    "Blumen für Bienen",
+    "keinen Müll liegen lassen",
+    "leise im Wald sein"
+   ],
+   "stufen": [
+    3,
+    4
+   ]
+  }
+ ]
+}

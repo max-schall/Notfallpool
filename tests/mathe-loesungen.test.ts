@@ -48,15 +48,21 @@ function pruefe(p: Pruef, wo: string): void {
   }
 }
 
-describe('Mathe-Lösungen werden nachgerechnet', () => {
-  const gens = alleGeneratoren().filter((g) => g.fach === 'mathe');
+/** Außerhalb von Mathe: Generatoren mit berechneten Lösungen (Klimadiagramm, Binärzahlen, Caesar, Zeitstrahl). */
+const RECHNENDE = ['geographie.klimadiagramm', 'informatik.binaer', 'informatik.caesar', 'geschichte.zeitstrahl'];
+
+describe('Berechnete Lösungen werden nachgerechnet', () => {
+  const gens = alleGeneratoren().filter((g) => g.fach === 'mathe' || RECHNENDE.includes(g.id));
+  it('alle rechnenden Sach-Generatoren sind registriert', () => {
+    for (const id of RECHNENDE) expect(gens.some((g) => g.id === id), id).toBe(true);
+  });
   for (const g of gens) {
     it(`${g.id}`, () => {
       const kombis = stufenVon(g).flatMap((stufe) => niveausFuer(g, stufe).map((niveau) => ({ stufe, niveau })));
       let geprueft = 0;
       for (let seed = 0; seed < SEEDS; seed++) {
         const k = kombis[seed % kombis.length]!;
-        const b = fuehreAus(g, { stufe: k.stufe, fach: 'mathe', dauer: 45, niveau: k.niveau, seed: seed * 104729, nummer: seed % 6 }, 10);
+        const b = fuehreAus(g, { stufe: k.stufe, fach: g.fach, dauer: 45, niveau: k.niveau, seed: seed * 104729, nummer: seed % 6 }, 10);
         const pr = b.pruefung as Pruef[] | undefined;
         expect(Array.isArray(pr) && pr.length > 0, `${g.id}: keine Prüfdaten`).toBe(true);
         for (const p of pr!) {

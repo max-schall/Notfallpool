@@ -1,0 +1,1448 @@
+{
+ "id": "informatik.wissen",
+ "titel": "Informatik: Wissen",
+ "fach": "informatik",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "inf-001",
+   "typ": "begriff",
+   "begriff": "Algorithmus",
+   "erklaerung": "Eindeutige Schritt-für-Schritt-Anleitung zur Lösung eines Problems.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-002",
+   "typ": "begriff",
+   "begriff": "Programm",
+   "erklaerung": "Algorithmus, der in einer Programmiersprache geschrieben ist.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-003",
+   "typ": "begriff",
+   "begriff": "Variable",
+   "erklaerung": "Benannter Speicherplatz für einen Wert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-004",
+   "typ": "begriff",
+   "begriff": "Schleife",
+   "erklaerung": "Anweisung, die Befehle mehrfach wiederholt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-005",
+   "typ": "begriff",
+   "begriff": "Verzweigung",
+   "erklaerung": "Anweisung, die je nach Bedingung unterschiedliche Befehle ausführt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-006",
+   "typ": "begriff",
+   "begriff": "Bit",
+   "erklaerung": "Kleinste Informationseinheit: 0 oder 1.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-007",
+   "typ": "begriff",
+   "begriff": "Byte",
+   "erklaerung": "Einheit aus 8 Bit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-008",
+   "typ": "begriff",
+   "begriff": "Binärsystem",
+   "erklaerung": "Zahlensystem mit nur den Ziffern 0 und 1.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-009",
+   "typ": "begriff",
+   "begriff": "Hardware",
+   "erklaerung": "Alle Geräteteile eines Computers, die man anfassen kann.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-010",
+   "typ": "begriff",
+   "begriff": "Software",
+   "erklaerung": "Programme und Daten eines Computers.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-011",
+   "typ": "begriff",
+   "begriff": "Prozessor",
+   "erklaerung": "Rechenwerk, das die Befehle eines Programms ausführt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-012",
+   "typ": "begriff",
+   "begriff": "Arbeitsspeicher",
+   "erklaerung": "Schneller Speicher für gerade laufende Programme; verliert ohne Strom seine Daten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-013",
+   "typ": "begriff",
+   "begriff": "Betriebssystem",
+   "erklaerung": "Grundprogramm, das Hardware und Programme verwaltet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-014",
+   "typ": "begriff",
+   "begriff": "Eingabegerät",
+   "erklaerung": "Gerät, mit dem Daten in den Computer gelangen, zum Beispiel eine Tastatur.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-015",
+   "typ": "begriff",
+   "begriff": "Ausgabegerät",
+   "erklaerung": "Gerät, das Daten ausgibt, zum Beispiel ein Bildschirm.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-016",
+   "typ": "begriff",
+   "begriff": "Netzwerk",
+   "erklaerung": "Verbundene Computer, die Daten austauschen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-017",
+   "typ": "begriff",
+   "begriff": "Internet",
+   "erklaerung": "Weltweites Netzwerk aus vielen Netzwerken.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-018",
+   "typ": "begriff",
+   "begriff": "IP-Adresse",
+   "erklaerung": "Nummer, über die ein Gerät im Netzwerk erreichbar ist.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-019",
+   "typ": "begriff",
+   "begriff": "Router",
+   "erklaerung": "Gerät, das Datenpakete zwischen Netzwerken weiterleitet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-020",
+   "typ": "begriff",
+   "begriff": "Verschlüsselung",
+   "erklaerung": "Umwandlung von Daten, sodass nur Berechtigte sie lesen können.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-021",
+   "typ": "begriff",
+   "begriff": "Passwort",
+   "erklaerung": "Geheime Zeichenfolge zum Schutz eines Zugangs.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-022",
+   "typ": "begriff",
+   "begriff": "Zwei-Faktor-Authentifizierung",
+   "erklaerung": "Anmeldung mit zwei unabhängigen Nachweisen, zum Beispiel Passwort und Code.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-023",
+   "typ": "begriff",
+   "begriff": "Phishing",
+   "erklaerung": "Betrugsversuch, bei dem Zugangsdaten über gefälschte Nachrichten erbeutet werden sollen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-024",
+   "typ": "begriff",
+   "begriff": "Datenschutz",
+   "erklaerung": "Schutz persönlicher Daten vor Missbrauch.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-025",
+   "typ": "begriff",
+   "begriff": "Urheberrecht",
+   "erklaerung": "Recht der Urheberin oder des Urhebers an einem eigenen Werk.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-026",
+   "typ": "begriff",
+   "begriff": "Cookie",
+   "erklaerung": "Kleine Datei, die eine Website im Browser speichert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-027",
+   "typ": "begriff",
+   "begriff": "Künstliche Intelligenz",
+   "erklaerung": "Systeme, die aus Daten lernen und Aufgaben scheinbar intelligent lösen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-028",
+   "typ": "begriff",
+   "begriff": "Debugging",
+   "erklaerung": "Suche und Behebung von Fehlern in einem Programm.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-029",
+   "typ": "quiz",
+   "frage": "Wie viele Bit hat ein Byte?",
+   "antwort": "8",
+   "falsch": [
+    "2",
+    "10"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-030",
+   "typ": "quiz",
+   "frage": "Welche Ziffern gibt es im Binärsystem?",
+   "antwort": "0 und 1",
+   "falsch": [
+    "0 bis 9",
+    "1 und 2"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-031",
+   "typ": "quiz",
+   "frage": "Wie schreibt man die Zahl 5 im Binärsystem?",
+   "antwort": "101",
+   "falsch": [
+    "110",
+    "111"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-032",
+   "typ": "quiz",
+   "frage": "Welche Dezimalzahl ist die Binärzahl 1000?",
+   "antwort": "8",
+   "falsch": [
+    "1000",
+    "4"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-033",
+   "typ": "quiz",
+   "frage": "Welche Dezimalzahl ist die Binärzahl 11?",
+   "antwort": "3",
+   "falsch": [
+    "11",
+    "2"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-034",
+   "typ": "quiz",
+   "frage": "Wie viele verschiedene Werte kann ein Bit annehmen?",
+   "antwort": "2",
+   "falsch": [
+    "8",
+    "10"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-035",
+   "typ": "quiz",
+   "frage": "Was ist ein Algorithmus?",
+   "antwort": "eine eindeutige Schritt-für-Schritt-Anleitung",
+   "falsch": [
+    "ein Computerteil",
+    "ein Virus"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-036",
+   "typ": "quiz",
+   "frage": "Was macht eine Schleife in einem Programm?",
+   "antwort": "Sie wiederholt Befehle.",
+   "falsch": [
+    "Sie beendet das Programm.",
+    "Sie speichert ein Bild."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-037",
+   "typ": "quiz",
+   "frage": "Was ist ein Eingabegerät?",
+   "antwort": "Tastatur",
+   "falsch": [
+    "Drucker",
+    "Lautsprecher"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-038",
+   "typ": "quiz",
+   "frage": "Was ist ein Ausgabegerät?",
+   "antwort": "Bildschirm",
+   "falsch": [
+    "Maus",
+    "Mikrofon"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-039",
+   "typ": "quiz",
+   "frage": "Was gehört zur Software?",
+   "antwort": "ein Textverarbeitungsprogramm",
+   "falsch": [
+    "die Festplatte",
+    "die Maus"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-040",
+   "typ": "quiz",
+   "frage": "Welches Bauteil führt die Befehle eines Programms aus?",
+   "antwort": "der Prozessor",
+   "falsch": [
+    "das Netzteil",
+    "das Gehäuse"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-041",
+   "typ": "quiz",
+   "frage": "Was passiert mit dem Arbeitsspeicher, wenn der Strom ausfällt?",
+   "antwort": "Er verliert seine Daten.",
+   "falsch": [
+    "Er speichert alles dauerhaft.",
+    "Er wird größer."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-042",
+   "typ": "quiz",
+   "frage": "Was ist ein sicheres Passwort?",
+   "antwort": "lang, mit Buchstaben, Zahlen und Sonderzeichen",
+   "falsch": [
+    "der eigene Vorname",
+    "123456"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-043",
+   "typ": "quiz",
+   "frage": "Was ist Phishing?",
+   "antwort": "ein Betrugsversuch, um Zugangsdaten zu stehlen",
+   "falsch": [
+    "ein Computerspiel",
+    "eine Programmiersprache"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-044",
+   "typ": "quiz",
+   "frage": "Wofür steht „www“?",
+   "antwort": "World Wide Web",
+   "falsch": [
+    "Wide World Wifi",
+    "Web Wide World"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-045",
+   "typ": "quiz",
+   "frage": "Was macht ein Router?",
+   "antwort": "Er leitet Daten zwischen Netzwerken weiter.",
+   "falsch": [
+    "Er druckt Dokumente.",
+    "Er kühlt den Computer."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-046",
+   "typ": "quiz",
+   "frage": "Wozu dient Verschlüsselung?",
+   "antwort": "damit nur Berechtigte Daten lesen können",
+   "falsch": [
+    "damit Daten schneller sind",
+    "damit Bilder bunter werden"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-047",
+   "typ": "quiz",
+   "frage": "Was ist Debugging?",
+   "antwort": "Fehlersuche in einem Programm",
+   "falsch": [
+    "Löschen aller Daten",
+    "Kauf neuer Hardware"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-048",
+   "typ": "quiz",
+   "frage": "Was zeigt das Schloss-Symbol in der Adresszeile des Browsers an?",
+   "antwort": "eine verschlüsselte Verbindung (HTTPS)",
+   "falsch": [
+    "dass die Seite kostenlos ist",
+    "dass die Seite gesperrt ist"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-049",
+   "typ": "quiz",
+   "frage": "Wie viele Byte sind ungefähr ein Kilobyte?",
+   "antwort": "1000",
+   "falsch": [
+    "100",
+    "1 000 000"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-050",
+   "typ": "quiz",
+   "frage": "Was ist größer?",
+   "antwort": "1 Gigabyte",
+   "falsch": [
+    "1 Megabyte",
+    "1 Kilobyte"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-051",
+   "typ": "quiz",
+   "frage": "Bei der Caesar-Verschlüsselung mit Verschiebung 1 wird aus A …",
+   "antwort": "B",
+   "falsch": [
+    "Z",
+    "C"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-052",
+   "typ": "quiz",
+   "frage": "Was ist eine Variable?",
+   "antwort": "ein benannter Speicherplatz für einen Wert",
+   "falsch": [
+    "ein Bildschirm",
+    "ein Kabel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-053",
+   "typ": "quiz",
+   "frage": "Was ist eine Verzweigung (wenn – dann – sonst)?",
+   "antwort": "Je nach Bedingung werden andere Befehle ausgeführt.",
+   "falsch": [
+    "Befehle werden immer wiederholt.",
+    "Das Programm stürzt ab."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-054",
+   "typ": "quiz",
+   "frage": "Was regelt das Urheberrecht?",
+   "antwort": "wer ein Werk nutzen und verbreiten darf",
+   "falsch": [
+    "wie schnell das Internet ist",
+    "welche Farbe ein Bildschirm hat"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-055",
+   "typ": "rf",
+   "aussage": "Ein Byte besteht aus 8 Bit.",
+   "wahr": true,
+   "begruendung": "Richtig: Damit kann man 256 verschiedene Werte darstellen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-056",
+   "typ": "rf",
+   "aussage": "Im Binärsystem gibt es die Ziffern 0 bis 9.",
+   "wahr": false,
+   "begruendung": "Falsch: Es gibt nur die Ziffern 0 und 1.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-057",
+   "typ": "rf",
+   "aussage": "Die Binärzahl 10 entspricht der Dezimalzahl 2.",
+   "wahr": true,
+   "begruendung": "Richtig: 1 · 2 + 0 · 1 = 2.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-058",
+   "typ": "rf",
+   "aussage": "Die Binärzahl 111 entspricht der Dezimalzahl 111.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie entspricht 4 + 2 + 1 = 7.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-059",
+   "typ": "rf",
+   "aussage": "Ein Algorithmus muss eindeutig sein.",
+   "wahr": true,
+   "begruendung": "Richtig: Jeder Schritt muss klar ausführbar sein.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-060",
+   "typ": "rf",
+   "aussage": "Hardware sind Programme auf dem Computer.",
+   "wahr": false,
+   "begruendung": "Falsch: Hardware sind die Geräteteile; Programme sind Software.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-061",
+   "typ": "rf",
+   "aussage": "Eine Tastatur ist ein Eingabegerät.",
+   "wahr": true,
+   "begruendung": "Richtig: Damit gibt man Daten ein.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-062",
+   "typ": "rf",
+   "aussage": "Ein Drucker ist ein Eingabegerät.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Drucker ist ein Ausgabegerät.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-063",
+   "typ": "rf",
+   "aussage": "Der Arbeitsspeicher verliert ohne Strom seine Daten.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb muss man Dateien auf einem dauerhaften Speicher sichern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-064",
+   "typ": "rf",
+   "aussage": "Ein kurzes Passwort wie „1234“ ist sicher.",
+   "wahr": false,
+   "begruendung": "Falsch: Kurze, einfache Passwörter lassen sich leicht erraten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-065",
+   "typ": "rf",
+   "aussage": "Man sollte nicht für alle Konten dasselbe Passwort benutzen.",
+   "wahr": true,
+   "begruendung": "Richtig: Sonst sind bei einem Datenleck alle Konten in Gefahr.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-066",
+   "typ": "rf",
+   "aussage": "Banken fragen per E-Mail regelmäßig nach der PIN.",
+   "wahr": false,
+   "begruendung": "Falsch: Seriöse Banken fragen niemals per E-Mail nach PIN oder Passwort.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-067",
+   "typ": "rf",
+   "aussage": "Bei der Zwei-Faktor-Authentifizierung braucht man zwei Nachweise.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Passwort und einen Code auf dem Handy.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-068",
+   "typ": "rf",
+   "aussage": "Alles, was im Internet steht, darf man frei verwenden.",
+   "wahr": false,
+   "begruendung": "Falsch: Viele Bilder, Texte und Musikstücke sind urheberrechtlich geschützt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-069",
+   "typ": "rf",
+   "aussage": "Fotos von anderen Personen darf man nicht ohne deren Einverständnis veröffentlichen.",
+   "wahr": true,
+   "begruendung": "Richtig: Jeder Mensch hat ein Recht am eigenen Bild.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-070",
+   "typ": "rf",
+   "aussage": "Gelöschte Beiträge im Internet sind immer komplett verschwunden.",
+   "wahr": false,
+   "begruendung": "Falsch: Andere können sie vorher gespeichert oder geteilt haben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-071",
+   "typ": "rf",
+   "aussage": "Eine Schleife wiederholt Befehle.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel „wiederhole 4-mal“.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-072",
+   "typ": "rf",
+   "aussage": "Ein Programm kann keine Fehler enthalten.",
+   "wahr": false,
+   "begruendung": "Falsch: Programme enthalten oft Fehler, die man durch Debugging findet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-073",
+   "typ": "rf",
+   "aussage": "HTTPS bedeutet, dass die Verbindung verschlüsselt ist.",
+   "wahr": true,
+   "begruendung": "Richtig: Das erkennt man oft am Schloss-Symbol.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-074",
+   "typ": "rf",
+   "aussage": "Ein Router ist ein Ausgabegerät wie ein Bildschirm.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Router leitet Datenpakete zwischen Netzwerken weiter.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-075",
+   "typ": "rf",
+   "aussage": "Ein Megabyte ist größer als ein Kilobyte.",
+   "wahr": true,
+   "begruendung": "Richtig: Ein Megabyte sind etwa 1000 Kilobyte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-076",
+   "typ": "rf",
+   "aussage": "Künstliche Intelligenz macht nie Fehler.",
+   "wahr": false,
+   "begruendung": "Falsch: KI-Systeme können Fehler machen; man sollte ihre Ergebnisse prüfen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-077",
+   "typ": "rf",
+   "aussage": "Das Betriebssystem verwaltet Hardware und Programme.",
+   "wahr": true,
+   "begruendung": "Richtig: Beispiele sind Windows, macOS, Linux oder Android.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-078",
+   "typ": "rf",
+   "aussage": "Bei der Caesar-Verschlüsselung werden Buchstaben zufällig vertauscht.",
+   "wahr": false,
+   "begruendung": "Falsch: Jeder Buchstabe wird um die gleiche Anzahl Stellen im Alphabet verschoben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-079",
+   "typ": "rf",
+   "aussage": "Jedes Gerät im Netzwerk braucht eine Adresse.",
+   "wahr": true,
+   "begruendung": "Richtig: Diese heißt IP-Adresse.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-080",
+   "typ": "rf",
+   "aussage": "Cookies sind kleine Programme, die immer Viren enthalten.",
+   "wahr": false,
+   "begruendung": "Falsch: Cookies sind kleine Textdateien; sie können aber zum Verfolgen genutzt werden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-081",
+   "typ": "luecke",
+   "titel": "Das EVA-Prinzip",
+   "text": "Ein Computer arbeitet nach dem [EVA-Prinzip]: [Eingabe], Verarbeitung, [Ausgabe]. Die Verarbeitung übernimmt der [Prozessor]. Eine Tastatur ist ein Eingabegerät, ein [Bildschirm] ist ein Ausgabegerät.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-082",
+   "typ": "luecke",
+   "titel": "Bits und Bytes",
+   "text": "Die kleinste Informationseinheit heißt [Bit]. Sie kann nur die Werte [0] und [1] annehmen. Acht Bit ergeben ein [Byte]. Das Zahlensystem mit nur zwei Ziffern heißt [Binärsystem].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-083",
+   "typ": "luecke",
+   "titel": "Algorithmen",
+   "text": "Ein [Algorithmus] ist eine eindeutige Handlungsanweisung. Soll etwas mehrfach geschehen, nutzt man eine [Schleife]. Soll je nach Bedingung etwas anderes geschehen, nutzt man eine [Verzweigung]. Werte speichert man in [Variablen].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-084",
+   "typ": "luecke",
+   "titel": "Sicher im Netz",
+   "text": "Ein sicheres [Passwort] ist lang und enthält verschiedene Zeichen. Noch sicherer ist die [Zwei-Faktor-Authentifizierung]. Gefälschte E-Mails, die nach Zugangsdaten fragen, nennt man [Phishing]. Eine verschlüsselte Verbindung erkennt man an [HTTPS].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-085",
+   "typ": "luecke",
+   "titel": "Das Internet",
+   "text": "Das Internet ist ein weltweites [Netzwerk]. Jedes Gerät hat eine [IP-Adresse]. Daten werden in kleinen [Paketen] verschickt. Ein [Router] leitet sie weiter.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-086",
+   "typ": "luecke",
+   "titel": "Hardware und Software",
+   "text": "Alle Teile eines Computers, die man anfassen kann, nennt man [Hardware]. Programme nennt man [Software]. Das wichtigste Grundprogramm ist das [Betriebssystem]. Gerade laufende Programme liegen im [Arbeitsspeicher].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-087",
+   "typ": "ordnen",
+   "titel": "Speichergrößen (von klein nach groß)",
+   "schritte": [
+    "Bit",
+    "Byte",
+    "Kilobyte",
+    "Megabyte",
+    "Gigabyte",
+    "Terabyte"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-088",
+   "typ": "ordnen",
+   "titel": "Algorithmus: Zähne putzen",
+   "schritte": [
+    "Zahnbürste nehmen",
+    "Zahnpasta auftragen",
+    "Zähne zwei Minuten putzen",
+    "Mund ausspülen",
+    "Zahnbürste abspülen und wegstellen"
+   ],
+   "auftrag": "Bringe die Anweisungen des Algorithmus in die richtige Reihenfolge.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-089",
+   "typ": "ordnen",
+   "titel": "Eine E-Mail wird verschickt",
+   "schritte": [
+    "Nachricht schreiben und Empfängeradresse eingeben",
+    "Auf „Senden“ klicken",
+    "Mailserver des Absenders nimmt die Nachricht an",
+    "Nachricht wird über das Internet weitergeleitet",
+    "Mailserver des Empfängers speichert die Nachricht",
+    "Empfänger ruft die Nachricht ab"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-090",
+   "typ": "ordnen",
+   "titel": "Ein Programm entwickeln",
+   "schritte": [
+    "Problem verstehen",
+    "Algorithmus planen",
+    "Programm schreiben",
+    "Programm testen",
+    "Fehler beheben (Debugging)"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-091",
+   "typ": "ordnen",
+   "titel": "Binärzahlen (von klein nach groß)",
+   "schritte": [
+    "1",
+    "10",
+    "11",
+    "101",
+    "1000",
+    "1010"
+   ],
+   "auftrag": "Ordne die Binärzahlen nach ihrem Wert von klein nach groß.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-092",
+   "typ": "ordnen",
+   "titel": "Einen Phishing-Versuch erkennen",
+   "schritte": [
+    "Absenderadresse genau prüfen",
+    "Auf Rechtschreibfehler und Druck („sofort!“) achten",
+    "Nicht auf Links klicken",
+    "Bei Unsicherheit über einen bekannten Weg nachfragen",
+    "Nachricht löschen oder melden"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-093",
+   "typ": "sortieren",
+   "titel": "Hardware oder Software?",
+   "gruppen": [
+    {
+     "name": "Hardware",
+     "items": [
+      "Prozessor",
+      "Festplatte",
+      "Tastatur",
+      "Monitor"
+     ]
+    },
+    {
+     "name": "Software",
+     "items": [
+      "Betriebssystem",
+      "Browser",
+      "Textverarbeitung",
+      "Spiel"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-094",
+   "typ": "sortieren",
+   "titel": "Eingabe- oder Ausgabegerät?",
+   "gruppen": [
+    {
+     "name": "Eingabe",
+     "items": [
+      "Maus",
+      "Mikrofon",
+      "Scanner",
+      "Webcam"
+     ]
+    },
+    {
+     "name": "Ausgabe",
+     "items": [
+      "Drucker",
+      "Lautsprecher",
+      "Bildschirm",
+      "Beamer"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-095",
+   "typ": "sortieren",
+   "titel": "Sicheres oder unsicheres Verhalten?",
+   "gruppen": [
+    {
+     "name": "sicher",
+     "items": [
+      "Updates installieren",
+      "starke Passwörter",
+      "Zwei-Faktor-Anmeldung"
+     ]
+    },
+    {
+     "name": "unsicher",
+     "items": [
+      "Passwort weitergeben",
+      "unbekannte Anhänge öffnen",
+      "überall dasselbe Passwort"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-096",
+   "typ": "sortieren",
+   "titel": "Schleife, Verzweigung oder Anweisung?",
+   "gruppen": [
+    {
+     "name": "Schleife",
+     "items": [
+      "wiederhole 10-mal",
+      "solange nicht am Ziel"
+     ]
+    },
+    {
+     "name": "Verzweigung",
+     "items": [
+      "wenn Wand",
+      "dann drehe",
+      "falls Punkte > 100"
+     ]
+    },
+    {
+     "name": "einfache Anweisung",
+     "items": [
+      "gehe 1 Schritt",
+      "setze Punkte auf 0"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-097",
+   "typ": "sortieren",
+   "titel": "Gerade oder ungerade? (Binärzahl)",
+   "gruppen": [
+    {
+     "name": "gerade",
+     "items": [
+      "10",
+      "100",
+      "110",
+      "1000"
+     ]
+    },
+    {
+     "name": "ungerade",
+     "items": [
+      "1",
+      "11",
+      "101",
+      "111"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-098",
+   "typ": "sortieren",
+   "titel": "Personenbezogene Daten oder nicht?",
+   "gruppen": [
+    {
+     "name": "personenbezogen",
+     "items": [
+      "Name",
+      "Wohnadresse",
+      "Geburtsdatum",
+      "Foto"
+     ]
+    },
+    {
+     "name": "nicht personenbezogen",
+     "items": [
+      "Wetter von gestern",
+      "Einwohnerzahl einer Stadt",
+      "Hauptstadt von Spanien"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-099",
+   "typ": "thema",
+   "titel": "Sicher im Internet",
+   "stichworte": [
+    "Passwörter",
+    "Phishing",
+    "Updates",
+    "Zwei-Faktor",
+    "Privatsphäre"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-100",
+   "typ": "thema",
+   "titel": "Das Binärsystem",
+   "stichworte": [
+    "Bit",
+    "Byte",
+    "Stellenwert",
+    "Zweierpotenzen",
+    "Umrechnung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-101",
+   "typ": "thema",
+   "titel": "Algorithmen im Alltag",
+   "stichworte": [
+    "Rezept",
+    "Wegbeschreibung",
+    "Anleitung",
+    "Schleife",
+    "Bedingung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-102",
+   "typ": "thema",
+   "titel": "Der Computer",
+   "stichworte": [
+    "Prozessor",
+    "Speicher",
+    "Eingabe",
+    "Ausgabe",
+    "Betriebssystem"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-103",
+   "typ": "thema",
+   "titel": "Künstliche Intelligenz",
+   "stichworte": [
+    "Daten",
+    "Lernen",
+    "Chancen",
+    "Grenzen",
+    "Verantwortung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-104",
+   "typ": "thema",
+   "titel": "Datenschutz",
+   "stichworte": [
+    "persönliche Daten",
+    "Einwilligung",
+    "Recht am eigenen Bild",
+    "Apps",
+    "Spuren"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-105",
+   "typ": "diskussion",
+   "frage": "Sollten Smartphones in der Schule erlaubt sein?",
+   "impulse": [
+    "Lernen",
+    "Ablenkung",
+    "Notfälle",
+    "Regeln"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-106",
+   "typ": "diskussion",
+   "frage": "Darf man KI für Hausaufgaben benutzen?",
+   "impulse": [
+    "Hilfe beim Lernen",
+    "Ehrlichkeit",
+    "eigenes Denken"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-107",
+   "typ": "diskussion",
+   "frage": "Wie viel Zeit am Bildschirm ist gesund?",
+   "impulse": [
+    "Freizeit",
+    "Schlaf",
+    "Bewegung",
+    "Freundschaften"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-108",
+   "typ": "diskussion",
+   "frage": "Sollten soziale Netzwerke erst ab 16 erlaubt sein?",
+   "impulse": [
+    "Schutz",
+    "Freiheit",
+    "Kontakt halten"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "inf-109",
+   "typ": "diskussion",
+   "frage": "Ist es in Ordnung, wenn Apps Daten über uns sammeln?",
+   "impulse": [
+    "kostenlose Dienste",
+    "Privatsphäre",
+    "Werbung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

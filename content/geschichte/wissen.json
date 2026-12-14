@@ -1,0 +1,1497 @@
+{
+ "id": "geschichte.wissen",
+ "titel": "Geschichte: Wissen",
+ "fach": "geschichte",
+ "stufen": [
+  5,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "ge-001",
+   "typ": "begriff",
+   "begriff": "Quelle",
+   "erklaerung": "Alles, woraus man etwas über die Vergangenheit erfahren kann.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-002",
+   "typ": "begriff",
+   "begriff": "Archäologie",
+   "erklaerung": "Wissenschaft, die Funde aus der Vergangenheit ausgräbt und untersucht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-003",
+   "typ": "begriff",
+   "begriff": "Zeitstrahl",
+   "erklaerung": "Linie, auf der Ereignisse in ihrer zeitlichen Reihenfolge eingetragen werden.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-004",
+   "typ": "begriff",
+   "begriff": "Steinzeit",
+   "erklaerung": "Frühe Epoche, in der Menschen Werkzeuge vor allem aus Stein herstellten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-005",
+   "typ": "begriff",
+   "begriff": "Jäger und Sammler",
+   "erklaerung": "Menschen, die von der Jagd und gesammelten Pflanzen lebten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-006",
+   "typ": "begriff",
+   "begriff": "Sesshaftigkeit",
+   "erklaerung": "Menschen bleiben an einem Ort und betreiben Ackerbau.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-007",
+   "typ": "begriff",
+   "begriff": "Hochkultur",
+   "erklaerung": "Gesellschaft mit Schrift, Städten und Verwaltung, zum Beispiel das alte Ägypten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-008",
+   "typ": "begriff",
+   "begriff": "Pharao",
+   "erklaerung": "Herrscher im alten Ägypten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-009",
+   "typ": "begriff",
+   "begriff": "Hieroglyphen",
+   "erklaerung": "Bilderschrift der alten Ägypter.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-010",
+   "typ": "begriff",
+   "begriff": "Polis",
+   "erklaerung": "Griechischer Stadtstaat, zum Beispiel Athen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-011",
+   "typ": "begriff",
+   "begriff": "Demokratie",
+   "erklaerung": "Herrschaft des Volkes, entstand in Grundzügen im antiken Athen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-012",
+   "typ": "begriff",
+   "begriff": "Römisches Reich",
+   "erklaerung": "Großreich, das von Rom aus regiert wurde.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-013",
+   "typ": "begriff",
+   "begriff": "Limes",
+   "erklaerung": "Grenzanlage der Römer, auch durch das heutige Baden-Württemberg.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-014",
+   "typ": "begriff",
+   "begriff": "Mittelalter",
+   "erklaerung": "Epoche zwischen Antike und Neuzeit (etwa 500 bis 1500).",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-015",
+   "typ": "begriff",
+   "begriff": "Lehnswesen",
+   "erklaerung": "Ordnung im Mittelalter, bei der Land gegen Treue und Dienste verliehen wurde.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-016",
+   "typ": "begriff",
+   "begriff": "Ritter",
+   "erklaerung": "Berittener Krieger im Mittelalter.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-017",
+   "typ": "begriff",
+   "begriff": "Zunft",
+   "erklaerung": "Zusammenschluss von Handwerkern in einer mittelalterlichen Stadt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-018",
+   "typ": "begriff",
+   "begriff": "Reformation",
+   "erklaerung": "Erneuerungsbewegung der Kirche im 16. Jahrhundert.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-019",
+   "typ": "begriff",
+   "begriff": "Buchdruck",
+   "erklaerung": "Erfindung von Johannes Gutenberg um 1450.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-020",
+   "typ": "begriff",
+   "begriff": "Absolutismus",
+   "erklaerung": "Herrschaftsform, in der ein König allein und uneingeschränkt herrscht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-021",
+   "typ": "begriff",
+   "begriff": "Französische Revolution",
+   "erklaerung": "Umsturz in Frankreich ab 1789.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-022",
+   "typ": "begriff",
+   "begriff": "Industrialisierung",
+   "erklaerung": "Übergang von Handarbeit zu Maschinenarbeit in Fabriken.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-023",
+   "typ": "begriff",
+   "begriff": "Weimarer Republik",
+   "erklaerung": "Erste deutsche Demokratie (1918/19 bis 1933).",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-024",
+   "typ": "begriff",
+   "begriff": "Nationalsozialismus",
+   "erklaerung": "Diktatur in Deutschland von 1933 bis 1945.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ge-025",
+   "typ": "begriff",
+   "begriff": "Holocaust",
+   "erklaerung": "Völkermord an den europäischen Jüdinnen und Juden durch die Nationalsozialisten.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ge-026",
+   "typ": "begriff",
+   "begriff": "Kalter Krieg",
+   "erklaerung": "Konflikt zwischen den USA und der Sowjetunion nach 1945 ohne direkten Krieg.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-027",
+   "typ": "begriff",
+   "begriff": "Mauerfall",
+   "erklaerung": "Öffnung der Berliner Mauer am 9. November 1989.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-028",
+   "typ": "begriff",
+   "begriff": "Wiedervereinigung",
+   "erklaerung": "Vereinigung der beiden deutschen Staaten am 3. Oktober 1990.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-029",
+   "typ": "quiz",
+   "frage": "Wer erfand um 1450 den Buchdruck mit beweglichen Lettern?",
+   "antwort": "Johannes Gutenberg",
+   "falsch": [
+    "Martin Luther",
+    "Karl der Große"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-030",
+   "typ": "quiz",
+   "frage": "Wie hießen die Herrscher im alten Ägypten?",
+   "antwort": "Pharaonen",
+   "falsch": [
+    "Kaiser",
+    "Konsuln"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-031",
+   "typ": "quiz",
+   "frage": "Welcher Fluss war die Lebensader des alten Ägypten?",
+   "antwort": "der Nil",
+   "falsch": [
+    "der Rhein",
+    "der Tiber"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-032",
+   "typ": "quiz",
+   "frage": "Wie heißt die Bilderschrift der alten Ägypter?",
+   "antwort": "Hieroglyphen",
+   "falsch": [
+    "Runen",
+    "Keilschrift"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-033",
+   "typ": "quiz",
+   "frage": "In welcher Stadt entstand in der Antike eine frühe Form der Demokratie?",
+   "antwort": "Athen",
+   "falsch": [
+    "Rom",
+    "Sparta"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-034",
+   "typ": "quiz",
+   "frage": "Wie hieß die Grenzanlage der Römer in Germanien?",
+   "antwort": "Limes",
+   "falsch": [
+    "Chinesische Mauer",
+    "Hadrianswall"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-035",
+   "typ": "quiz",
+   "frage": "Welche Epoche liegt etwa zwischen 500 und 1500?",
+   "antwort": "das Mittelalter",
+   "falsch": [
+    "die Antike",
+    "die Neuzeit"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-036",
+   "typ": "quiz",
+   "frage": "Wer wurde im Jahr 800 in Rom zum Kaiser gekrönt?",
+   "antwort": "Karl der Große",
+   "falsch": [
+    "Otto der Große",
+    "Friedrich Barbarossa"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-037",
+   "typ": "quiz",
+   "frage": "Wer veröffentlichte 1517 die 95 Thesen?",
+   "antwort": "Martin Luther",
+   "falsch": [
+    "Johannes Calvin",
+    "Johannes Gutenberg"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-038",
+   "typ": "quiz",
+   "frage": "Wann begann die Französische Revolution?",
+   "antwort": "1789",
+   "falsch": [
+    "1517",
+    "1871"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-039",
+   "typ": "quiz",
+   "frage": "Welche Maschine trieb die Industrialisierung besonders voran?",
+   "antwort": "die Dampfmaschine",
+   "falsch": [
+    "der Computer",
+    "das Fahrrad"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-040",
+   "typ": "quiz",
+   "frage": "Wann wurde das Deutsche Kaiserreich gegründet?",
+   "antwort": "1871",
+   "falsch": [
+    "1789",
+    "1918"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-041",
+   "typ": "quiz",
+   "frage": "Wann endete der Erste Weltkrieg?",
+   "antwort": "1918",
+   "falsch": [
+    "1914",
+    "1945"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-042",
+   "typ": "quiz",
+   "frage": "Wann begann der Zweite Weltkrieg?",
+   "antwort": "1939",
+   "falsch": [
+    "1933",
+    "1914"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-043",
+   "typ": "quiz",
+   "frage": "Wann endete der Zweite Weltkrieg in Europa?",
+   "antwort": "1945",
+   "falsch": [
+    "1949",
+    "1939"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-044",
+   "typ": "quiz",
+   "frage": "In welchem Jahr wurde die Bundesrepublik Deutschland gegründet?",
+   "antwort": "1949",
+   "falsch": [
+    "1945",
+    "1990"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-045",
+   "typ": "quiz",
+   "frage": "Wann wurde die Berliner Mauer gebaut?",
+   "antwort": "1961",
+   "falsch": [
+    "1949",
+    "1989"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-046",
+   "typ": "quiz",
+   "frage": "Wann fiel die Berliner Mauer?",
+   "antwort": "1989",
+   "falsch": [
+    "1990",
+    "1961"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-047",
+   "typ": "quiz",
+   "frage": "Seit wann ist Deutschland wiedervereinigt?",
+   "antwort": "seit dem 3. Oktober 1990",
+   "falsch": [
+    "seit 1949",
+    "seit 1945"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-048",
+   "typ": "quiz",
+   "frage": "Wie hieß die erste deutsche Demokratie?",
+   "antwort": "die Weimarer Republik",
+   "falsch": [
+    "das Kaiserreich",
+    "der Deutsche Bund"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-049",
+   "typ": "quiz",
+   "frage": "Wie nennt man den Völkermord an den europäischen Juden?",
+   "antwort": "Holocaust (Schoah)",
+   "falsch": [
+    "Reformation",
+    "Kalter Krieg"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ge-050",
+   "typ": "quiz",
+   "frage": "Wer erfand das Laufrad (Draisine) 1817 in Mannheim?",
+   "antwort": "Karl Drais",
+   "falsch": [
+    "Carl Benz",
+    "Gottlieb Daimler"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-051",
+   "typ": "quiz",
+   "frage": "Wer baute 1885/86 in Mannheim ein Automobil mit Verbrennungsmotor?",
+   "antwort": "Carl Benz",
+   "falsch": [
+    "Karl Drais",
+    "James Watt"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-052",
+   "typ": "quiz",
+   "frage": "Wie nennt man Menschen, die ein Handwerk in einer Zunft ausübten und noch keine Meister waren?",
+   "antwort": "Gesellen",
+   "falsch": [
+    "Ritter",
+    "Mönche"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-053",
+   "typ": "quiz",
+   "frage": "Wie heißt die Zeit, in der Menschen Werkzeuge vor allem aus Stein herstellten?",
+   "antwort": "Steinzeit",
+   "falsch": [
+    "Bronzezeit",
+    "Eisenzeit"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-054",
+   "typ": "quiz",
+   "frage": "Welche Stadt war das Zentrum des Römischen Reiches?",
+   "antwort": "Rom",
+   "falsch": [
+    "Athen",
+    "Karthago"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-055",
+   "typ": "rf",
+   "aussage": "Die alten Ägypter nutzten die Hieroglyphenschrift.",
+   "wahr": true,
+   "begruendung": "Richtig: Das ist eine Bilderschrift.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-056",
+   "typ": "rf",
+   "aussage": "Die Römer bauten den Limes, um Handel mit Germanien zu verbieten.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Limes diente vor allem der Grenzsicherung; an Durchgängen wurde gehandelt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-057",
+   "typ": "rf",
+   "aussage": "Im antiken Athen gab es eine frühe Form der Demokratie.",
+   "wahr": true,
+   "begruendung": "Richtig: Allerdings durften Frauen, Sklaven und Fremde nicht mitbestimmen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-058",
+   "typ": "rf",
+   "aussage": "Im antiken Athen durften alle Menschen wählen.",
+   "wahr": false,
+   "begruendung": "Falsch: Nur freie männliche Bürger durften mitbestimmen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-059",
+   "typ": "rf",
+   "aussage": "Johannes Gutenberg erfand um 1450 den Buchdruck mit beweglichen Lettern.",
+   "wahr": true,
+   "begruendung": "Richtig: Er arbeitete in Mainz.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-060",
+   "typ": "rf",
+   "aussage": "Martin Luther erfand den Buchdruck.",
+   "wahr": false,
+   "begruendung": "Falsch: Luther stieß 1517 die Reformation an; den Buchdruck erfand Gutenberg.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-061",
+   "typ": "rf",
+   "aussage": "Die Französische Revolution begann 1789.",
+   "wahr": true,
+   "begruendung": "Richtig: Mit dem Sturm auf die Bastille am 14. Juli 1789.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-062",
+   "typ": "rf",
+   "aussage": "Das Mittelalter begann im Jahr 1500.",
+   "wahr": false,
+   "begruendung": "Falsch: Es dauerte etwa von 500 bis 1500.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-063",
+   "typ": "rf",
+   "aussage": "Die Dampfmaschine war wichtig für die Industrialisierung.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie trieb Maschinen, Züge und Schiffe an.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-064",
+   "typ": "rf",
+   "aussage": "Während der Industrialisierung gab es keine Kinderarbeit.",
+   "wahr": false,
+   "begruendung": "Falsch: Viele Kinder mussten in Fabriken und Bergwerken arbeiten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-065",
+   "typ": "rf",
+   "aussage": "Die Weimarer Republik war die erste Demokratie in Deutschland.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie bestand von 1918/19 bis 1933.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-066",
+   "typ": "rf",
+   "aussage": "Der Zweite Weltkrieg begann 1914.",
+   "wahr": false,
+   "begruendung": "Falsch: 1914 begann der Erste Weltkrieg, der Zweite Weltkrieg begann 1939.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-067",
+   "typ": "rf",
+   "aussage": "Die Nationalsozialisten errichteten ab 1933 eine Diktatur.",
+   "wahr": true,
+   "begruendung": "Richtig: Grundrechte wurden abgeschafft, Gegner verfolgt.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ge-068",
+   "typ": "rf",
+   "aussage": "Der Holocaust ist eine Erfindung.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Holocaust ist durch unzählige Quellen und Zeugnisse belegt.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ge-069",
+   "typ": "rf",
+   "aussage": "Die Bundesrepublik Deutschland wurde 1949 gegründet.",
+   "wahr": true,
+   "begruendung": "Richtig: Im selben Jahr entstand auch die DDR.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-070",
+   "typ": "rf",
+   "aussage": "Die Berliner Mauer wurde 1989 gebaut.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie wurde 1961 gebaut und fiel am 9. November 1989.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-071",
+   "typ": "rf",
+   "aussage": "Am 3. Oktober feiert Deutschland den Tag der Deutschen Einheit.",
+   "wahr": true,
+   "begruendung": "Richtig: An diesem Tag 1990 wurde Deutschland wiedervereinigt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-072",
+   "typ": "rf",
+   "aussage": "Im Kalten Krieg kämpften die USA und die Sowjetunion direkt gegeneinander.",
+   "wahr": false,
+   "begruendung": "Falsch: Es gab keinen direkten Krieg zwischen ihnen, aber starke Spannungen und Wettrüsten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-073",
+   "typ": "rf",
+   "aussage": "Karl der Große wurde im Jahr 800 zum Kaiser gekrönt.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Krönung fand in Rom statt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-074",
+   "typ": "rf",
+   "aussage": "Ritter lebten in der Steinzeit.",
+   "wahr": false,
+   "begruendung": "Falsch: Ritter gab es im Mittelalter.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-075",
+   "typ": "rf",
+   "aussage": "Die Menschen der Jungsteinzeit wurden sesshaft.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie betrieben Ackerbau und hielten Tiere.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-076",
+   "typ": "rf",
+   "aussage": "Schriftliche Quellen sind die einzigen Quellen.",
+   "wahr": false,
+   "begruendung": "Falsch: Auch Gegenstände, Bauwerke, Bilder und Erzählungen sind Quellen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-077",
+   "typ": "rf",
+   "aussage": "Carl Benz baute in Mannheim eines der ersten Automobile.",
+   "wahr": true,
+   "begruendung": "Richtig: 1885/86 entstand sein Motorwagen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-078",
+   "typ": "rf",
+   "aussage": "Die Römer kamen nie in das Gebiet des heutigen Baden-Württemberg.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Teil des Landes gehörte zum Römischen Reich; der Limes verlief hindurch.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-079",
+   "typ": "rf",
+   "aussage": "In mittelalterlichen Städten schlossen sich Handwerker zu Zünften zusammen.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Zünfte regelten zum Beispiel Preise und Ausbildung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-080",
+   "typ": "rf",
+   "aussage": "Das Deutsche Kaiserreich wurde 1918 gegründet.",
+   "wahr": false,
+   "begruendung": "Falsch: Es wurde 1871 gegründet und endete 1918.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-081",
+   "typ": "luecke",
+   "titel": "Das alte Ägypten",
+   "text": "Das alte Ägypten entstand am Fluss [Nil]. Die Herrscher hießen [Pharaonen]. Für sie wurden riesige [Pyramiden] als Grabmäler gebaut. Die Ägypter schrieben mit [Hieroglyphen].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-082",
+   "typ": "luecke",
+   "titel": "Die Römer bei uns",
+   "text": "Vor fast 2000 Jahren gehörte ein Teil des heutigen Baden-Württembergs zum [Römischen Reich]. Die Römer sicherten ihre Grenze mit dem [Limes]. Hinter der Grenze lagen befestigte Lager, die [Kastelle]. Heute gehört der Limes zum [UNESCO-Welterbe].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-083",
+   "typ": "luecke",
+   "titel": "Leben im Mittelalter",
+   "text": "Im Mittelalter lebten die meisten Menschen als [Bauern] auf dem Land. Adlige wohnten oft auf [Burgen]. In den Städten schlossen sich Handwerker zu [Zünften] zusammen. Das Land wurde nach dem [Lehnswesen] verliehen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-084",
+   "typ": "luecke",
+   "titel": "Die Industrialisierung",
+   "text": "Mit der Erfindung der [Dampfmaschine] begann die Industrialisierung. In [Fabriken] arbeiteten viele Menschen an Maschinen. Die Arbeitszeiten waren sehr [lang], und auch [Kinder] mussten arbeiten. Mit der Eisenbahn wurden Waren schneller [transportiert].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-085",
+   "typ": "luecke",
+   "titel": "Deutschland nach 1945",
+   "text": "Nach dem Zweiten Weltkrieg wurde Deutschland in vier [Besatzungszonen] geteilt. 1949 entstanden die [Bundesrepublik] und die [DDR]. 1961 wurde die [Berliner Mauer] gebaut. Am 3. Oktober 1990 wurde Deutschland [wiedervereinigt].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-086",
+   "typ": "luecke",
+   "titel": "Die Steinzeit",
+   "text": "In der Altsteinzeit lebten die Menschen als [Jäger und Sammler]. Sie stellten Werkzeuge aus [Stein] her und nutzten das [Feuer]. In der Jungsteinzeit wurden sie [sesshaft] und betrieben [Ackerbau].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-087",
+   "typ": "ordnen",
+   "titel": "Epochen (von früh nach spät)",
+   "schritte": [
+    "Steinzeit",
+    "Antike",
+    "Mittelalter",
+    "Frühe Neuzeit",
+    "Moderne"
+   ],
+   "auftrag": "Ordne die Epochen auf einem Zeitstrahl von früh nach spät.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-088",
+   "typ": "ordnen",
+   "titel": "Ereignisse (von früh nach spät)",
+   "schritte": [
+    "Bau der Pyramiden von Gizeh",
+    "Gründung Roms (der Sage nach)",
+    "Kaiserkrönung Karls des Großen",
+    "Erfindung des Buchdrucks durch Gutenberg",
+    "Beginn der Französischen Revolution"
+   ],
+   "auftrag": "Zeitstrahl: Ordne die Ereignisse von früh nach spät.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-089",
+   "typ": "ordnen",
+   "titel": "Deutschland im 20. Jahrhundert",
+   "schritte": [
+    "Erster Weltkrieg beginnt (1914)",
+    "Gründung der Weimarer Republik (1918/19)",
+    "Die Nationalsozialisten kommen an die Macht (1933)",
+    "Ende des Zweiten Weltkriegs (1945)",
+    "Gründung der Bundesrepublik und der DDR (1949)"
+   ],
+   "auftrag": "Zeitstrahl: Ordne die Ereignisse von früh nach spät.",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ge-090",
+   "typ": "ordnen",
+   "titel": "Deutschland nach 1945",
+   "schritte": [
+    "Ende des Zweiten Weltkriegs",
+    "Gründung der Bundesrepublik Deutschland",
+    "Bau der Berliner Mauer",
+    "Fall der Berliner Mauer",
+    "Deutsche Wiedervereinigung"
+   ],
+   "auftrag": "Zeitstrahl: Ordne die Ereignisse von früh nach spät.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-091",
+   "typ": "ordnen",
+   "titel": "Erfindungen (von früh nach spät)",
+   "schritte": [
+    "Buchdruck mit beweglichen Lettern",
+    "Dampfmaschine (verbessert von James Watt)",
+    "Laufmaschine von Karl Drais",
+    "Automobil von Carl Benz",
+    "Personal Computer"
+   ],
+   "auftrag": "Zeitstrahl: Ordne die Erfindungen von früh nach spät.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-092",
+   "typ": "ordnen",
+   "titel": "Die Ständegesellschaft im Mittelalter (von oben nach unten)",
+   "schritte": [
+    "König",
+    "Fürsten und Bischöfe",
+    "Ritter und niedere Adlige",
+    "Bauern"
+   ],
+   "auftrag": "Ordne die Stände von oben nach unten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-093",
+   "typ": "sortieren",
+   "titel": "Welche Epoche?",
+   "gruppen": [
+    {
+     "name": "Antike",
+     "items": [
+      "Pharaonen",
+      "Olympische Spiele in Olympia",
+      "Limes"
+     ]
+    },
+    {
+     "name": "Mittelalter",
+     "items": [
+      "Ritterburg",
+      "Zunft",
+      "Lehnswesen"
+     ]
+    },
+    {
+     "name": "Neuzeit",
+     "items": [
+      "Buchdruck",
+      "Dampfmaschine",
+      "Französische Revolution"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-094",
+   "typ": "sortieren",
+   "titel": "Welche Quellenart?",
+   "gruppen": [
+    {
+     "name": "Sachquelle",
+     "items": [
+      "Münze",
+      "Werkzeug",
+      "Burgruine"
+     ]
+    },
+    {
+     "name": "Schriftquelle",
+     "items": [
+      "Urkunde",
+      "Brief",
+      "Tagebuch"
+     ]
+    },
+    {
+     "name": "Bildquelle",
+     "items": [
+      "Gemälde",
+      "Foto",
+      "Wandmalerei"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-095",
+   "typ": "sortieren",
+   "titel": "Altsteinzeit oder Jungsteinzeit?",
+   "gruppen": [
+    {
+     "name": "Altsteinzeit",
+     "items": [
+      "Jagd auf Mammuts",
+      "Höhlenmalerei",
+      "umherziehen"
+     ]
+    },
+    {
+     "name": "Jungsteinzeit",
+     "items": [
+      "Ackerbau",
+      "Viehhaltung",
+      "feste Häuser",
+      "Töpfern"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-096",
+   "typ": "sortieren",
+   "titel": "Demokratie oder Diktatur?",
+   "gruppen": [
+    {
+     "name": "Demokratie",
+     "items": [
+      "freie Wahlen",
+      "Pressefreiheit",
+      "unabhängige Gerichte"
+     ]
+    },
+    {
+     "name": "Diktatur",
+     "items": [
+      "keine freien Wahlen",
+      "Zensur",
+      "Verfolgung von Gegnern"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-097",
+   "typ": "sortieren",
+   "titel": "Wer lebte wo im Mittelalter?",
+   "gruppen": [
+    {
+     "name": "Burg",
+     "items": [
+      "Burgherr",
+      "Burgfräulein",
+      "Knappe"
+     ]
+    },
+    {
+     "name": "Kloster",
+     "items": [
+      "Mönch",
+      "Nonne",
+      "Abt"
+     ]
+    },
+    {
+     "name": "Stadt",
+     "items": [
+      "Handwerker",
+      "Kaufmann",
+      "Bürgermeister"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-098",
+   "typ": "sortieren",
+   "titel": "Vor oder nach 1945?",
+   "gruppen": [
+    {
+     "name": "vor 1945",
+     "items": [
+      "Weimarer Republik",
+      "Kaiserreich",
+      "Erster Weltkrieg"
+     ]
+    },
+    {
+     "name": "nach 1945",
+     "items": [
+      "Gründung der Bundesrepublik",
+      "Mauerbau",
+      "Wiedervereinigung"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-099",
+   "typ": "thema",
+   "titel": "Das alte Ägypten",
+   "stichworte": [
+    "Nil",
+    "Pharao",
+    "Pyramiden",
+    "Hieroglyphen",
+    "Mumien"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-100",
+   "typ": "thema",
+   "titel": "Die Römer",
+   "stichworte": [
+    "Rom",
+    "Limes",
+    "Legionäre",
+    "Straßen",
+    "Latein"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-101",
+   "typ": "thema",
+   "titel": "Leben auf einer Burg",
+   "stichworte": [
+    "Ritter",
+    "Burgfried",
+    "Knappe",
+    "Turnier",
+    "Alltag"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-102",
+   "typ": "thema",
+   "titel": "Die Industrialisierung",
+   "stichworte": [
+    "Dampfmaschine",
+    "Fabrik",
+    "Eisenbahn",
+    "Kinderarbeit",
+    "soziale Frage"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-103",
+   "typ": "thema",
+   "titel": "Die Steinzeit",
+   "stichworte": [
+    "Jäger und Sammler",
+    "Faustkeil",
+    "Feuer",
+    "Höhlenmalerei",
+    "Sesshaftigkeit"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-104",
+   "typ": "thema",
+   "titel": "Die deutsche Teilung",
+   "stichworte": [
+    "Mauer",
+    "BRD",
+    "DDR",
+    "Flucht",
+    "Wiedervereinigung"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-105",
+   "typ": "diskussion",
+   "frage": "Warum ist es wichtig, sich an die Verbrechen des Nationalsozialismus zu erinnern?",
+   "impulse": [
+    "Opfer nicht vergessen",
+    "aus der Geschichte lernen",
+    "Verantwortung heute"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "ge-106",
+   "typ": "diskussion",
+   "frage": "Welche Erfindung hat die Welt am meisten verändert?",
+   "impulse": [
+    "Buchdruck",
+    "Dampfmaschine",
+    "Elektrizität",
+    "Internet"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-107",
+   "typ": "diskussion",
+   "frage": "Hättest du lieber im Mittelalter auf einer Burg oder in einer Stadt gelebt?",
+   "impulse": [
+    "Sicherheit",
+    "Freiheit",
+    "Arbeit",
+    "Gesundheit"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-108",
+   "typ": "diskussion",
+   "frage": "Was können wir von der Demokratie im alten Athen lernen – und was nicht?",
+   "impulse": [
+    "Mitbestimmung",
+    "wer ausgeschlossen war",
+    "Versammlungen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-109",
+   "typ": "diskussion",
+   "frage": "Sollten Denkmäler für umstrittene Personen stehen bleiben?",
+   "impulse": [
+    "erinnern und erklären",
+    "ehren oder nicht",
+    "Infotafeln"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-110",
+   "typ": "rf",
+   "aussage": "Archäologen graben Funde aus der Vergangenheit aus und untersuchen sie.",
+   "wahr": true,
+   "begruendung": "Richtig: Funde wie Werkzeuge oder Scherben sind wichtige Sachquellen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-111",
+   "typ": "rf",
+   "aussage": "Die Pyramiden von Gizeh wurden im Mittelalter gebaut.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie wurden vor über 4000 Jahren im alten Ägypten gebaut.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "ge-112",
+   "typ": "diskussion",
+   "frage": "Welche Erfindung aus der Geschichte würdest du am wenigsten vermissen wollen – und warum?",
+   "impulse": [
+    "Rad",
+    "Schrift",
+    "Buchdruck",
+    "Strom"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  }
+ ]
+}

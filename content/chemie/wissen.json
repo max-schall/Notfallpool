@@ -1,0 +1,1361 @@
+{
+ "id": "chemie.wissen",
+ "titel": "Chemie: Wissen",
+ "fach": "chemie",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "nurTheorie": true,
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "ch-001",
+   "typ": "begriff",
+   "begriff": "Reinstoff",
+   "erklaerung": "Stoff, der nur aus einer einzigen Stoffart besteht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-002",
+   "typ": "begriff",
+   "begriff": "Gemisch",
+   "erklaerung": "Stoff, der aus mehreren Reinstoffen besteht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-003",
+   "typ": "begriff",
+   "begriff": "Element",
+   "erklaerung": "Reinstoff, der sich chemisch nicht weiter zerlegen lässt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-004",
+   "typ": "begriff",
+   "begriff": "Verbindung",
+   "erklaerung": "Reinstoff aus mindestens zwei verschiedenen Elementen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-005",
+   "typ": "begriff",
+   "begriff": "Atom",
+   "erklaerung": "Kleinstes Teilchen eines Elements.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-006",
+   "typ": "begriff",
+   "begriff": "Molekül",
+   "erklaerung": "Teilchen aus mehreren fest verbundenen Atomen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-007",
+   "typ": "begriff",
+   "begriff": "Atomkern",
+   "erklaerung": "Zentrum des Atoms mit Protonen und Neutronen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-008",
+   "typ": "begriff",
+   "begriff": "Elektron",
+   "erklaerung": "Negativ geladenes Teilchen in der Atomhülle.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-009",
+   "typ": "begriff",
+   "begriff": "Proton",
+   "erklaerung": "Positiv geladenes Teilchen im Atomkern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-010",
+   "typ": "begriff",
+   "begriff": "Neutron",
+   "erklaerung": "Ungeladenes Teilchen im Atomkern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-011",
+   "typ": "begriff",
+   "begriff": "Periodensystem",
+   "erklaerung": "Ordnung aller Elemente nach ihrer Protonenzahl.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-012",
+   "typ": "begriff",
+   "begriff": "Chemische Reaktion",
+   "erklaerung": "Vorgang, bei dem neue Stoffe mit neuen Eigenschaften entstehen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-013",
+   "typ": "begriff",
+   "begriff": "Edukte",
+   "erklaerung": "Ausgangsstoffe einer chemischen Reaktion.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-014",
+   "typ": "begriff",
+   "begriff": "Produkte",
+   "erklaerung": "Stoffe, die bei einer chemischen Reaktion entstehen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-015",
+   "typ": "begriff",
+   "begriff": "Oxidation",
+   "erklaerung": "Reaktion eines Stoffes mit Sauerstoff (im einfachen Sinn).",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-016",
+   "typ": "begriff",
+   "begriff": "Säure",
+   "erklaerung": "Stoff, dessen Lösung einen pH-Wert unter 7 hat.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-017",
+   "typ": "begriff",
+   "begriff": "Lauge",
+   "erklaerung": "Lösung mit einem pH-Wert über 7.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-018",
+   "typ": "begriff",
+   "begriff": "Neutralisation",
+   "erklaerung": "Reaktion einer Säure mit einer Lauge zu Wasser und einem Salz.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-019",
+   "typ": "begriff",
+   "begriff": "pH-Wert",
+   "erklaerung": "Maß dafür, wie sauer oder basisch eine Lösung ist.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-020",
+   "typ": "begriff",
+   "begriff": "Indikator",
+   "erklaerung": "Stoff, der durch seine Farbe anzeigt, ob eine Lösung sauer oder basisch ist.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-021",
+   "typ": "begriff",
+   "begriff": "Ion",
+   "erklaerung": "Elektrisch geladenes Teilchen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-022",
+   "typ": "begriff",
+   "begriff": "Metall",
+   "erklaerung": "Element, das glänzt, Strom und Wärme gut leitet und verformbar ist.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-023",
+   "typ": "begriff",
+   "begriff": "Edelgas",
+   "erklaerung": "Sehr reaktionsträges Element der 8. Hauptgruppe, zum Beispiel Helium.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-024",
+   "typ": "begriff",
+   "begriff": "Katalysator",
+   "erklaerung": "Stoff, der eine Reaktion beschleunigt, ohne selbst verbraucht zu werden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-025",
+   "typ": "begriff",
+   "begriff": "Lösung",
+   "erklaerung": "Gemisch, in dem ein Stoff in einem anderen gleichmäßig verteilt ist.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-026",
+   "typ": "begriff",
+   "begriff": "Dichte",
+   "erklaerung": "Masse eines Stoffes pro Volumen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-027",
+   "typ": "begriff",
+   "begriff": "Siedetemperatur",
+   "erklaerung": "Temperatur, bei der ein Stoff vom flüssigen in den gasförmigen Zustand übergeht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-028",
+   "typ": "begriff",
+   "begriff": "Schmelztemperatur",
+   "erklaerung": "Temperatur, bei der ein fester Stoff flüssig wird.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-029",
+   "typ": "quiz",
+   "frage": "Was ist das chemische Zeichen für Sauerstoff?",
+   "antwort": "O",
+   "falsch": [
+    "S",
+    "Sa"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-030",
+   "typ": "quiz",
+   "frage": "Was ist das chemische Zeichen für Eisen?",
+   "antwort": "Fe",
+   "falsch": [
+    "Ei",
+    "E"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-031",
+   "typ": "quiz",
+   "frage": "Was ist das chemische Zeichen für Natrium?",
+   "antwort": "Na",
+   "falsch": [
+    "N",
+    "So"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-032",
+   "typ": "quiz",
+   "frage": "Welches Element hat das Zeichen H?",
+   "antwort": "Wasserstoff",
+   "falsch": [
+    "Helium",
+    "Quecksilber"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-033",
+   "typ": "quiz",
+   "frage": "Welches Element hat das Zeichen C?",
+   "antwort": "Kohlenstoff",
+   "falsch": [
+    "Calcium",
+    "Kupfer"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-034",
+   "typ": "quiz",
+   "frage": "Welches Element hat das Zeichen Au?",
+   "antwort": "Gold",
+   "falsch": [
+    "Silber",
+    "Aluminium"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-035",
+   "typ": "quiz",
+   "frage": "Wie lautet die Formel von Wasser?",
+   "antwort": "H₂O",
+   "falsch": [
+    "CO₂",
+    "O₂"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-036",
+   "typ": "quiz",
+   "frage": "Wie lautet die Formel von Kohlenstoffdioxid?",
+   "antwort": "CO₂",
+   "falsch": [
+    "CO",
+    "H₂O"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-037",
+   "typ": "quiz",
+   "frage": "Welchen pH-Wert hat reines Wasser?",
+   "antwort": "7",
+   "falsch": [
+    "0",
+    "14"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-038",
+   "typ": "quiz",
+   "frage": "Ist eine Lösung mit pH 2 sauer oder basisch?",
+   "antwort": "sauer",
+   "falsch": [
+    "basisch",
+    "neutral"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-039",
+   "typ": "quiz",
+   "frage": "Wie heißt das Salz, das in Kochsalz hauptsächlich enthalten ist?",
+   "antwort": "Natriumchlorid",
+   "falsch": [
+    "Calciumcarbonat",
+    "Kaliumnitrat"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-040",
+   "typ": "quiz",
+   "frage": "Welches Gas macht etwa 21 % der Luft aus?",
+   "antwort": "Sauerstoff",
+   "falsch": [
+    "Stickstoff",
+    "Kohlenstoffdioxid"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-041",
+   "typ": "quiz",
+   "frage": "Welches Gas macht etwa 78 % der Luft aus?",
+   "antwort": "Stickstoff",
+   "falsch": [
+    "Sauerstoff",
+    "Argon"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-042",
+   "typ": "quiz",
+   "frage": "Welche Ladung hat ein Elektron?",
+   "antwort": "negativ",
+   "falsch": [
+    "positiv",
+    "keine"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-043",
+   "typ": "quiz",
+   "frage": "Wo befinden sich die Protonen?",
+   "antwort": "im Atomkern",
+   "falsch": [
+    "in der Atomhülle",
+    "außerhalb des Atoms"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-044",
+   "typ": "quiz",
+   "frage": "Wonach sind die Elemente im Periodensystem geordnet?",
+   "antwort": "nach der Protonenzahl (Ordnungszahl)",
+   "falsch": [
+    "nach dem Alphabet",
+    "nach der Farbe"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-045",
+   "typ": "quiz",
+   "frage": "Zu welcher Gruppe gehören Helium und Neon?",
+   "antwort": "Edelgase",
+   "falsch": [
+    "Alkalimetalle",
+    "Halogene"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-046",
+   "typ": "quiz",
+   "frage": "Welches Metall ist bei Zimmertemperatur flüssig?",
+   "antwort": "Quecksilber",
+   "falsch": [
+    "Eisen",
+    "Zink"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-047",
+   "typ": "quiz",
+   "frage": "Was entsteht bei der Neutralisation einer Säure mit einer Lauge?",
+   "antwort": "Wasser und ein Salz",
+   "falsch": [
+    "nur Gas",
+    "Metall"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-048",
+   "typ": "quiz",
+   "frage": "Wie nennt man die Ausgangsstoffe einer chemischen Reaktion?",
+   "antwort": "Edukte",
+   "falsch": [
+    "Produkte",
+    "Katalysatoren"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-049",
+   "typ": "quiz",
+   "frage": "Was entsteht, wenn Eisen lange mit Wasser und Sauerstoff in Kontakt ist?",
+   "antwort": "Rost",
+   "falsch": [
+    "Gold",
+    "Salz"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-050",
+   "typ": "quiz",
+   "frage": "Welches Trennverfahren nutzt man, um Sand von Wasser zu trennen?",
+   "antwort": "Filtrieren",
+   "falsch": [
+    "Magnettrennung",
+    "Sieben"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-051",
+   "typ": "quiz",
+   "frage": "Wie heißt ein Gemisch aus zwei Flüssigkeiten, die sich nicht lösen, z. B. Öl in Wasser fein verteilt?",
+   "antwort": "Emulsion",
+   "falsch": [
+    "Legierung",
+    "Lösung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-052",
+   "typ": "quiz",
+   "frage": "Was ist eine Legierung?",
+   "antwort": "ein Gemisch aus Metallen",
+   "falsch": [
+    "ein Gas",
+    "eine Säure"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-053",
+   "typ": "quiz",
+   "frage": "Woraus besteht Bronze?",
+   "antwort": "Kupfer und Zinn",
+   "falsch": [
+    "Eisen und Kohlenstoff",
+    "Gold und Silber"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-054",
+   "typ": "quiz",
+   "frage": "Welches Element ist Hauptbestandteil von Diamant?",
+   "antwort": "Kohlenstoff",
+   "falsch": [
+    "Silicium",
+    "Sauerstoff"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-055",
+   "typ": "rf",
+   "aussage": "Wasser ist eine Verbindung aus Wasserstoff und Sauerstoff.",
+   "wahr": true,
+   "begruendung": "Richtig: Formel H₂O.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-056",
+   "typ": "rf",
+   "aussage": "Luft ist ein Reinstoff.",
+   "wahr": false,
+   "begruendung": "Falsch: Luft ist ein Gemisch, vor allem aus Stickstoff und Sauerstoff.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-057",
+   "typ": "rf",
+   "aussage": "Bei einer chemischen Reaktion entstehen neue Stoffe.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Produkte haben andere Eigenschaften als die Edukte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-058",
+   "typ": "rf",
+   "aussage": "Das Schmelzen von Eis ist eine chemische Reaktion.",
+   "wahr": false,
+   "begruendung": "Falsch: Es ist eine Zustandsänderung; der Stoff bleibt Wasser.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-059",
+   "typ": "rf",
+   "aussage": "Elektronen sind negativ geladen.",
+   "wahr": true,
+   "begruendung": "Richtig: Protonen sind positiv, Neutronen ungeladen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-060",
+   "typ": "rf",
+   "aussage": "Neutronen sind positiv geladen.",
+   "wahr": false,
+   "begruendung": "Falsch: Neutronen sind ungeladen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-061",
+   "typ": "rf",
+   "aussage": "Ein Atom ist nach außen elektrisch neutral.",
+   "wahr": true,
+   "begruendung": "Richtig: Es hat gleich viele Protonen wie Elektronen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-062",
+   "typ": "rf",
+   "aussage": "Säuren haben einen pH-Wert über 7.",
+   "wahr": false,
+   "begruendung": "Falsch: Säuren haben einen pH-Wert unter 7, Laugen über 7.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-063",
+   "typ": "rf",
+   "aussage": "Edelgase reagieren kaum mit anderen Stoffen.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb nennt man sie reaktionsträge.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-064",
+   "typ": "rf",
+   "aussage": "Alle Metalle sind magnetisch.",
+   "wahr": false,
+   "begruendung": "Falsch: Nur einige, zum Beispiel Eisen, Nickel und Cobalt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-065",
+   "typ": "rf",
+   "aussage": "Bei der Verbrennung reagiert ein Stoff mit Sauerstoff.",
+   "wahr": true,
+   "begruendung": "Richtig: Das ist eine Oxidation.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-066",
+   "typ": "rf",
+   "aussage": "Bei einer chemischen Reaktion geht Masse verloren.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Gesamtmasse bleibt erhalten (Gesetz von der Erhaltung der Masse).",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-067",
+   "typ": "rf",
+   "aussage": "Salzwasser ist eine Lösung.",
+   "wahr": true,
+   "begruendung": "Richtig: Das Salz ist im Wasser gleichmäßig verteilt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-068",
+   "typ": "rf",
+   "aussage": "Gold rostet an der Luft schnell.",
+   "wahr": false,
+   "begruendung": "Falsch: Gold ist ein Edelmetall und reagiert kaum mit Luft.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-069",
+   "typ": "rf",
+   "aussage": "Das Periodensystem ordnet die Elemente nach ihrer Ordnungszahl.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Ordnungszahl ist die Zahl der Protonen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-070",
+   "typ": "rf",
+   "aussage": "Kohlenstoffdioxid hat die Formel CO.",
+   "wahr": false,
+   "begruendung": "Falsch: CO ist Kohlenstoffmonoxid, Kohlenstoffdioxid ist CO₂.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-071",
+   "typ": "rf",
+   "aussage": "Ein Katalysator wird bei der Reaktion nicht verbraucht.",
+   "wahr": true,
+   "begruendung": "Richtig: Er beschleunigt die Reaktion nur.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-072",
+   "typ": "rf",
+   "aussage": "Ein Gemisch lässt sich nicht trennen.",
+   "wahr": false,
+   "begruendung": "Falsch: Gemische lassen sich durch Verfahren wie Filtrieren oder Destillieren trennen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-073",
+   "typ": "rf",
+   "aussage": "Quecksilber ist bei Zimmertemperatur flüssig.",
+   "wahr": true,
+   "begruendung": "Richtig: Es ist das einzige Metall mit dieser Eigenschaft.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-074",
+   "typ": "rf",
+   "aussage": "Stickstoff macht nur etwa 1 % der Luft aus.",
+   "wahr": false,
+   "begruendung": "Falsch: Stickstoff macht etwa 78 % der Luft aus.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-075",
+   "typ": "rf",
+   "aussage": "Ionen sind elektrisch geladene Teilchen.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie entstehen, wenn Atome Elektronen abgeben oder aufnehmen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-076",
+   "typ": "rf",
+   "aussage": "Ein Element besteht aus verschiedenen Atomsorten.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Element besteht aus nur einer Atomsorte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-077",
+   "typ": "rf",
+   "aussage": "Essig und Zitronensaft sind sauer.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie enthalten Säuren und haben einen pH-Wert unter 7.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-078",
+   "typ": "rf",
+   "aussage": "Seifenlauge ist sauer.",
+   "wahr": false,
+   "begruendung": "Falsch: Seifenlauge ist basisch (pH über 7).",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-079",
+   "typ": "rf",
+   "aussage": "Kochsalz besteht aus Natrium- und Chlorid-Ionen.",
+   "wahr": true,
+   "begruendung": "Richtig: Chemisch heißt es Natriumchlorid (NaCl).",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-080",
+   "typ": "rf",
+   "aussage": "Diamant und Graphit sind völlig verschiedene Elemente.",
+   "wahr": false,
+   "begruendung": "Falsch: Beide bestehen aus Kohlenstoff, nur anders angeordnet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-081",
+   "typ": "luecke",
+   "titel": "Der Atombau",
+   "text": "Ein Atom besteht aus dem [Atomkern] und der [Atomhülle]. Im Kern befinden sich die positiv geladenen [Protonen] und die ungeladenen [Neutronen]. In der Hülle bewegen sich die negativ geladenen [Elektronen].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-082",
+   "typ": "luecke",
+   "titel": "Säuren und Laugen",
+   "text": "Wie sauer eine Lösung ist, gibt der [pH-Wert] an. Reines Wasser hat den pH-Wert [7]. Säuren haben einen pH-Wert [unter] 7, Laugen einen pH-Wert [über] 7. Reagieren eine Säure und eine Lauge miteinander, spricht man von [Neutralisation].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-083",
+   "typ": "luecke",
+   "titel": "Stoffe und Gemische",
+   "text": "Ein [Reinstoff] besteht aus nur einer Stoffart. Lässt er sich nicht weiter zerlegen, ist er ein [Element]. Besteht er aus mehreren Elementen, ist er eine [Verbindung]. Mehrere Reinstoffe zusammen bilden ein [Gemisch].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-084",
+   "typ": "luecke",
+   "titel": "Chemische Reaktionen",
+   "text": "Bei einer chemischen Reaktion entstehen aus den [Edukten] neue Stoffe, die [Produkte]. Die Gesamtmasse bleibt dabei [erhalten]. Ein [Katalysator] kann die Reaktion beschleunigen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-085",
+   "typ": "luecke",
+   "titel": "Die Luft",
+   "text": "Luft ist ein [Gemisch]. Sie besteht zu etwa 78 % aus [Stickstoff] und zu etwa 21 % aus [Sauerstoff]. Den kleinen Rest bilden vor allem [Argon] und [Kohlenstoffdioxid].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-086",
+   "typ": "luecke",
+   "titel": "Metalle",
+   "text": "Metalle [glänzen], leiten [Strom] und Wärme gut und lassen sich [verformen]. Ein Gemisch aus Metallen heißt [Legierung], zum Beispiel Bronze aus Kupfer und [Zinn].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-087",
+   "typ": "ordnen",
+   "titel": "Von klein nach groß",
+   "schritte": [
+    "Elektron",
+    "Atom",
+    "Molekül",
+    "Kristall eines Stoffes"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-088",
+   "typ": "ordnen",
+   "titel": "Teilchenmodell: vom Eis zum Dampf",
+   "schritte": [
+    "Teilchen sind fest an ihren Plätzen (Eis).",
+    "Die Teilchen schwingen stärker.",
+    "Die Teilchen verlassen ihre festen Plätze (Wasser).",
+    "Die Teilchen bewegen sich frei und weit auseinander (Wasserdampf)."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-089",
+   "typ": "ordnen",
+   "titel": "Vom Erz zum Eisen (stark vereinfacht)",
+   "schritte": [
+    "Eisenerz wird abgebaut.",
+    "Das Erz kommt mit Koks in den Hochofen.",
+    "Im Hochofen wird dem Erz der Sauerstoff entzogen.",
+    "Flüssiges Roheisen fließt unten aus dem Ofen.",
+    "Aus Roheisen wird Stahl hergestellt."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-090",
+   "typ": "ordnen",
+   "titel": "pH-Skala von sauer nach basisch",
+   "schritte": [
+    "Magensäure (pH etwa 1–2)",
+    "Zitronensaft (pH etwa 2–3)",
+    "reines Wasser (pH 7)",
+    "Seifenlauge (pH etwa 9–10)",
+    "Abflussreiniger (pH etwa 13–14)"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-091",
+   "typ": "ordnen",
+   "titel": "Gewinnung von Trinkwasser (vereinfacht)",
+   "schritte": [
+    "Rohwasser wird aus Grundwasser oder einem See entnommen.",
+    "Grobe Teile werden durch Rechen und Siebe entfernt.",
+    "Das Wasser fließt durch Sand- und Kiesfilter.",
+    "Das Wasser wird geprüft.",
+    "Das Trinkwasser fließt durch Leitungen zu den Haushalten."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-092",
+   "typ": "sortieren",
+   "titel": "Reinstoff oder Gemisch?",
+   "gruppen": [
+    {
+     "name": "Reinstoff",
+     "items": [
+      "destilliertes Wasser",
+      "Gold",
+      "Sauerstoff",
+      "Kochsalz"
+     ]
+    },
+    {
+     "name": "Gemisch",
+     "items": [
+      "Luft",
+      "Meerwasser",
+      "Milch",
+      "Granit"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-093",
+   "typ": "sortieren",
+   "titel": "Element oder Verbindung?",
+   "gruppen": [
+    {
+     "name": "Element",
+     "items": [
+      "Eisen",
+      "Sauerstoff",
+      "Kohlenstoff",
+      "Helium"
+     ]
+    },
+    {
+     "name": "Verbindung",
+     "items": [
+      "Wasser",
+      "Kohlenstoffdioxid",
+      "Kochsalz",
+      "Zucker"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-094",
+   "typ": "sortieren",
+   "titel": "Sauer, neutral oder basisch?",
+   "gruppen": [
+    {
+     "name": "sauer",
+     "items": [
+      "Essig",
+      "Zitronensaft",
+      "Cola"
+     ]
+    },
+    {
+     "name": "neutral",
+     "items": [
+      "reines Wasser",
+      "Kochsalzlösung"
+     ]
+    },
+    {
+     "name": "basisch",
+     "items": [
+      "Seifenlauge",
+      "Backpulverlösung",
+      "Kalkwasser"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-095",
+   "typ": "sortieren",
+   "titel": "Metall oder Nichtmetall?",
+   "gruppen": [
+    {
+     "name": "Metall",
+     "items": [
+      "Kupfer",
+      "Aluminium",
+      "Magnesium",
+      "Zink"
+     ]
+    },
+    {
+     "name": "Nichtmetall",
+     "items": [
+      "Schwefel",
+      "Stickstoff",
+      "Kohlenstoff",
+      "Chlor"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-096",
+   "typ": "sortieren",
+   "titel": "Physikalischer Vorgang oder chemische Reaktion?",
+   "gruppen": [
+    {
+     "name": "nur Zustandsänderung",
+     "items": [
+      "Eis schmilzt",
+      "Wasser verdunstet",
+      "Zucker löst sich"
+     ]
+    },
+    {
+     "name": "chemische Reaktion",
+     "items": [
+      "Eisen rostet",
+      "Holz verbrennt",
+      "Milch wird sauer"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-097",
+   "typ": "sortieren",
+   "titel": "Welches Trennverfahren?",
+   "gruppen": [
+    {
+     "name": "Filtrieren",
+     "items": [
+      "Sand aus Wasser",
+      "Kaffeesatz aus Kaffee"
+     ]
+    },
+    {
+     "name": "Destillieren",
+     "items": [
+      "Trinkwasser aus Meerwasser",
+      "Alkohol aus Wein"
+     ]
+    },
+    {
+     "name": "Magnettrennung",
+     "items": [
+      "Eisenspäne aus Sand",
+      "Eisenteile aus Hausmüll"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-098",
+   "typ": "thema",
+   "titel": "Das Periodensystem",
+   "stichworte": [
+    "Ordnungszahl",
+    "Hauptgruppen",
+    "Perioden",
+    "Metalle",
+    "Edelgase"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-099",
+   "typ": "thema",
+   "titel": "Säuren im Alltag",
+   "stichworte": [
+    "Essig",
+    "Zitronensäure",
+    "Magensäure",
+    "pH-Wert",
+    "Indikator"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-100",
+   "typ": "thema",
+   "titel": "Der Atombau",
+   "stichworte": [
+    "Protonen",
+    "Neutronen",
+    "Elektronen",
+    "Kern",
+    "Hülle",
+    "Schalen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-101",
+   "typ": "thema",
+   "titel": "Verbrennung",
+   "stichworte": [
+    "Brennstoff",
+    "Sauerstoff",
+    "Zündtemperatur",
+    "Brandschutz",
+    "Kohlenstoffdioxid"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-102",
+   "typ": "thema",
+   "titel": "Wasser",
+   "stichworte": [
+    "H₂O",
+    "Aggregatzustände",
+    "Lösungsmittel",
+    "Trinkwasser",
+    "Kreislauf"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ch-103",
+   "typ": "thema",
+   "titel": "Metalle",
+   "stichworte": [
+    "Eisen",
+    "Kupfer",
+    "Aluminium",
+    "Legierung",
+    "Rost",
+    "Recycling"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

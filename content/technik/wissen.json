@@ -1,0 +1,1381 @@
+{
+ "id": "technik.wissen",
+ "titel": "Technik: Wissen",
+ "fach": "technik",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "nurTheorie": true,
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "te-001",
+   "typ": "begriff",
+   "begriff": "Werkstoff",
+   "erklaerung": "Material, aus dem etwas hergestellt wird, zum Beispiel Holz oder Metall.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-002",
+   "typ": "begriff",
+   "begriff": "Holzwerkstoff",
+   "erklaerung": "Aus Holzteilen hergestelltes Material, zum Beispiel Sperrholz.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-003",
+   "typ": "begriff",
+   "begriff": "Thermoplast",
+   "erklaerung": "Kunststoff, der bei Wärme weich wird und sich verformen lässt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-004",
+   "typ": "begriff",
+   "begriff": "Duroplast",
+   "erklaerung": "Kunststoff, der nach dem Aushärten hart bleibt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-005",
+   "typ": "begriff",
+   "begriff": "Legierung",
+   "erklaerung": "Mischung aus zwei oder mehr Metallen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-006",
+   "typ": "begriff",
+   "begriff": "Technische Zeichnung",
+   "erklaerung": "Genaue, genormte Zeichnung eines Werkstücks.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-007",
+   "typ": "begriff",
+   "begriff": "Maßstab",
+   "erklaerung": "Verhältnis zwischen Zeichnung und Wirklichkeit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-008",
+   "typ": "begriff",
+   "begriff": "Bemaßung",
+   "erklaerung": "Angabe der Maße in einer technischen Zeichnung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-009",
+   "typ": "begriff",
+   "begriff": "Dreitafelprojektion",
+   "erklaerung": "Darstellung eines Körpers in Vorderansicht, Draufsicht und Seitenansicht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-010",
+   "typ": "begriff",
+   "begriff": "Fertigungsverfahren",
+   "erklaerung": "Art, wie ein Werkstück hergestellt wird.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-011",
+   "typ": "begriff",
+   "begriff": "Fügen",
+   "erklaerung": "Teile dauerhaft oder lösbar verbinden, zum Beispiel kleben oder schrauben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-012",
+   "typ": "begriff",
+   "begriff": "Trennen",
+   "erklaerung": "Teile voneinander lösen oder Material abtragen, zum Beispiel sägen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-013",
+   "typ": "begriff",
+   "begriff": "Umformen",
+   "erklaerung": "Form eines Werkstoffs ändern, ohne Material wegzunehmen, zum Beispiel biegen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-014",
+   "typ": "begriff",
+   "begriff": "Getriebe",
+   "erklaerung": "Bauteil, das Drehbewegungen überträgt und verändert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-015",
+   "typ": "begriff",
+   "begriff": "Übersetzung",
+   "erklaerung": "Verhältnis der Drehzahlen zweier Zahnräder.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-016",
+   "typ": "begriff",
+   "begriff": "Zahnrad",
+   "erklaerung": "Rad mit Zähnen, das Drehbewegungen überträgt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-017",
+   "typ": "begriff",
+   "begriff": "Hebel",
+   "erklaerung": "Starrer Körper, der um einen Drehpunkt kraftsparend wirken kann.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-018",
+   "typ": "begriff",
+   "begriff": "Sensor",
+   "erklaerung": "Bauteil, das eine Größe wie Licht oder Temperatur erfasst.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-019",
+   "typ": "begriff",
+   "begriff": "Aktor",
+   "erklaerung": "Bauteil, das etwas bewirkt, zum Beispiel ein Motor.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-020",
+   "typ": "begriff",
+   "begriff": "Steuerung",
+   "erklaerung": "Ablauf, bei dem Eingaben ohne Rückmeldung zu Ausgaben führen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-021",
+   "typ": "begriff",
+   "begriff": "Regelung",
+   "erklaerung": "Ablauf mit Rückmeldung, bei dem ein Sollwert gehalten wird.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-022",
+   "typ": "begriff",
+   "begriff": "EVA-Prinzip",
+   "erklaerung": "Eingabe – Verarbeitung – Ausgabe.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-023",
+   "typ": "begriff",
+   "begriff": "Diode",
+   "erklaerung": "Bauteil, das Strom nur in eine Richtung durchlässt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-024",
+   "typ": "begriff",
+   "begriff": "LED",
+   "erklaerung": "Leuchtdiode, sparsame Lichtquelle.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-025",
+   "typ": "begriff",
+   "begriff": "Widerstand",
+   "erklaerung": "Bauteil, das den Strom begrenzt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-026",
+   "typ": "begriff",
+   "begriff": "Recycling",
+   "erklaerung": "Wiederverwertung von Materialien.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-027",
+   "typ": "begriff",
+   "begriff": "Ergonomie",
+   "erklaerung": "Anpassung von Arbeitsplätzen und Geräten an den Menschen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-028",
+   "typ": "begriff",
+   "begriff": "Prototyp",
+   "erklaerung": "Erstes funktionsfähiges Muster eines Produkts.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-029",
+   "typ": "quiz",
+   "frage": "Welcher Werkstoff ist ein Metall?",
+   "antwort": "Aluminium",
+   "falsch": [
+    "Sperrholz",
+    "Acrylglas"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-030",
+   "typ": "quiz",
+   "frage": "Wie heißt Kunststoff, der bei Wärme weich wird?",
+   "antwort": "Thermoplast",
+   "falsch": [
+    "Duroplast",
+    "Elastomer"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-031",
+   "typ": "quiz",
+   "frage": "Welche Ansicht gehört nicht zur Dreitafelprojektion?",
+   "antwort": "Rückansicht",
+   "falsch": [
+    "Vorderansicht",
+    "Draufsicht"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-032",
+   "typ": "quiz",
+   "frage": "Was bedeutet der Maßstab 1:2?",
+   "antwort": "Die Zeichnung ist halb so groß wie das Original.",
+   "falsch": [
+    "Die Zeichnung ist doppelt so groß.",
+    "Sie ist gleich groß."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-033",
+   "typ": "quiz",
+   "frage": "Was bedeutet der Maßstab 2:1?",
+   "antwort": "Die Zeichnung ist doppelt so groß wie das Original.",
+   "falsch": [
+    "Halb so groß.",
+    "Gleich groß."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-034",
+   "typ": "quiz",
+   "frage": "In welcher Einheit werden Maße in technischen Zeichnungen meist angegeben?",
+   "antwort": "Millimeter",
+   "falsch": [
+    "Zentimeter",
+    "Meter"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-035",
+   "typ": "quiz",
+   "frage": "Zu welcher Hauptgruppe der Fertigungsverfahren gehört Schrauben?",
+   "antwort": "Fügen",
+   "falsch": [
+    "Trennen",
+    "Umformen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-036",
+   "typ": "quiz",
+   "frage": "Zu welcher Hauptgruppe gehört Sägen?",
+   "antwort": "Trennen",
+   "falsch": [
+    "Fügen",
+    "Beschichten"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-037",
+   "typ": "quiz",
+   "frage": "Zu welcher Hauptgruppe gehört Biegen?",
+   "antwort": "Umformen",
+   "falsch": [
+    "Fügen",
+    "Trennen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-038",
+   "typ": "quiz",
+   "frage": "Ein kleines Zahnrad treibt ein großes an. Was passiert mit der Drehzahl?",
+   "antwort": "Sie wird kleiner.",
+   "falsch": [
+    "Sie wird größer.",
+    "Sie bleibt gleich."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-039",
+   "typ": "quiz",
+   "frage": "Was ist ein Sensor?",
+   "antwort": "ein Bauteil, das etwas misst oder erfasst",
+   "falsch": [
+    "ein Motor",
+    "eine Batterie"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-040",
+   "typ": "quiz",
+   "frage": "Was ist ein Aktor?",
+   "antwort": "ein Bauteil, das etwas bewegt oder bewirkt",
+   "falsch": [
+    "ein Messfühler",
+    "ein Kabel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-041",
+   "typ": "quiz",
+   "frage": "Wofür steht EVA?",
+   "antwort": "Eingabe, Verarbeitung, Ausgabe",
+   "falsch": [
+    "Energie, Volt, Ampere",
+    "Entwurf, Version, Ablauf"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-042",
+   "typ": "quiz",
+   "frage": "Was ist der Unterschied zwischen Steuerung und Regelung?",
+   "antwort": "Die Regelung hat eine Rückmeldung.",
+   "falsch": [
+    "Die Steuerung hat eine Rückmeldung.",
+    "Es gibt keinen Unterschied."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-043",
+   "typ": "quiz",
+   "frage": "Was ist ein Beispiel für eine Regelung?",
+   "antwort": "Heizung mit Thermostat",
+   "falsch": [
+    "Lichtschalter",
+    "Klingelknopf"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-044",
+   "typ": "quiz",
+   "frage": "Was macht eine Diode?",
+   "antwort": "Sie lässt Strom nur in eine Richtung durch.",
+   "falsch": [
+    "Sie speichert Strom lange.",
+    "Sie erhöht die Spannung."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-045",
+   "typ": "quiz",
+   "frage": "Wofür steht LED?",
+   "antwort": "Leuchtdiode (light-emitting diode)",
+   "falsch": [
+    "lange elektrische Drahtlampe",
+    "Lampe extra dunkel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-046",
+   "typ": "quiz",
+   "frage": "Warum braucht eine LED meist einen Vorwiderstand?",
+   "antwort": "um die Stromstärke zu begrenzen",
+   "falsch": [
+    "um heller zu leuchten",
+    "damit sie blinkt"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-047",
+   "typ": "quiz",
+   "frage": "Welcher Kunststoff gehört zu den Thermoplasten?",
+   "antwort": "Polyethylen (PE)",
+   "falsch": [
+    "Bakelit",
+    "Epoxidharz"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-048",
+   "typ": "quiz",
+   "frage": "Was ist ein Prototyp?",
+   "antwort": "ein erstes Muster eines Produkts",
+   "falsch": [
+    "ein fertiges Massenprodukt",
+    "eine Werkzeugmaschine"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-049",
+   "typ": "quiz",
+   "frage": "Was gibt das Symbol ⌀ in einer technischen Zeichnung an?",
+   "antwort": "den Durchmesser",
+   "falsch": [
+    "den Radius",
+    "die Tiefe"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-050",
+   "typ": "quiz",
+   "frage": "Was ist Ergonomie?",
+   "antwort": "die Anpassung der Arbeit an den Menschen",
+   "falsch": [
+    "eine Kunststoffart",
+    "ein Getriebe"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-051",
+   "typ": "quiz",
+   "frage": "Welches Material eignet sich gut zum Recycling?",
+   "antwort": "Aluminium",
+   "falsch": [
+    "Verbundverpackung aus vielen Schichten",
+    "verschmutzte Mischabfälle"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-052",
+   "typ": "quiz",
+   "frage": "Welche Energieform liefert eine Solarzelle?",
+   "antwort": "elektrische Energie",
+   "falsch": [
+    "chemische Energie",
+    "Lageenergie"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-053",
+   "typ": "quiz",
+   "frage": "Was ist ein Kettengetriebe?",
+   "antwort": "Zwei Zahnräder werden über eine Kette verbunden, z. B. beim Fahrrad.",
+   "falsch": [
+    "Ein Riemen ohne Zähne",
+    "Ein Hebel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-054",
+   "typ": "quiz",
+   "frage": "Welche Linienart zeigt in technischen Zeichnungen verdeckte Kanten?",
+   "antwort": "Strichlinie",
+   "falsch": [
+    "breite Volllinie",
+    "Strichpunktlinie"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-055",
+   "typ": "rf",
+   "aussage": "Holz ist ein nachwachsender Rohstoff.",
+   "wahr": true,
+   "begruendung": "Richtig: Es wächst in Wäldern nach.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-056",
+   "typ": "rf",
+   "aussage": "Duroplaste werden bei Wärme wieder weich.",
+   "wahr": false,
+   "begruendung": "Falsch: Das tun Thermoplaste; Duroplaste bleiben hart.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-057",
+   "typ": "rf",
+   "aussage": "Schrauben ist ein lösbares Fügeverfahren.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Verbindung kann wieder gelöst werden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-058",
+   "typ": "rf",
+   "aussage": "Kleben ist eine lösbare Verbindung.",
+   "wahr": false,
+   "begruendung": "Falsch: Kleben ist meist eine unlösbare Verbindung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-059",
+   "typ": "rf",
+   "aussage": "Im Maßstab 1:10 ist die Zeichnung zehnmal kleiner als das Original.",
+   "wahr": true,
+   "begruendung": "Richtig: 1 cm in der Zeichnung sind 10 cm in Wirklichkeit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-060",
+   "typ": "rf",
+   "aussage": "Maße in technischen Zeichnungen werden meist in Metern angegeben.",
+   "wahr": false,
+   "begruendung": "Falsch: Meist in Millimetern, ohne die Einheit dazuzuschreiben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-061",
+   "typ": "rf",
+   "aussage": "Ein großes Zahnrad, das ein kleines antreibt, erhöht die Drehzahl.",
+   "wahr": true,
+   "begruendung": "Richtig: Das kleine Rad dreht sich schneller.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-062",
+   "typ": "rf",
+   "aussage": "Eine Steuerung hat immer eine Rückmeldung.",
+   "wahr": false,
+   "begruendung": "Falsch: Das ist bei der Regelung so; die Steuerung arbeitet ohne Rückmeldung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-063",
+   "typ": "rf",
+   "aussage": "Ein Thermostat in der Heizung ist Teil einer Regelung.",
+   "wahr": true,
+   "begruendung": "Richtig: Es vergleicht die Ist-Temperatur mit der Soll-Temperatur.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-064",
+   "typ": "rf",
+   "aussage": "Ein Motor ist ein Sensor.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Motor ist ein Aktor.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-065",
+   "typ": "rf",
+   "aussage": "Ein Lichtsensor kann eine Straßenlaterne automatisch einschalten.",
+   "wahr": true,
+   "begruendung": "Richtig: Er erfasst die Helligkeit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-066",
+   "typ": "rf",
+   "aussage": "Eine Diode lässt Strom in beide Richtungen durch.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie lässt ihn nur in eine Richtung durch.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-067",
+   "typ": "rf",
+   "aussage": "LEDs verbrauchen weniger Energie als Glühlampen.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie wandeln mehr Energie in Licht und weniger in Wärme um.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-068",
+   "typ": "rf",
+   "aussage": "Aluminium lässt sich nicht recyceln.",
+   "wahr": false,
+   "begruendung": "Falsch: Aluminium lässt sich sehr gut und oft recyceln.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-069",
+   "typ": "rf",
+   "aussage": "Ergonomie soll Belastungen am Arbeitsplatz verringern.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel durch passende Stuhl- und Tischhöhe.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-070",
+   "typ": "rf",
+   "aussage": "In der Draufsicht sieht man ein Werkstück von vorne.",
+   "wahr": false,
+   "begruendung": "Falsch: In der Draufsicht sieht man es von oben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-071",
+   "typ": "rf",
+   "aussage": "Biegen gehört zum Umformen.",
+   "wahr": true,
+   "begruendung": "Richtig: Das Material wird nicht abgetragen, nur verformt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-072",
+   "typ": "rf",
+   "aussage": "Sägen gehört zum Fügen.",
+   "wahr": false,
+   "begruendung": "Falsch: Sägen gehört zum Trennen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-073",
+   "typ": "rf",
+   "aussage": "Ein Prototyp dient zum Testen einer Idee.",
+   "wahr": true,
+   "begruendung": "Richtig: Danach wird das Produkt verbessert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-074",
+   "typ": "rf",
+   "aussage": "Stahl ist ein Kunststoff.",
+   "wahr": false,
+   "begruendung": "Falsch: Stahl ist eine Eisenlegierung, also ein Metall.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-075",
+   "typ": "rf",
+   "aussage": "Beim Fahrrad überträgt eine Kette die Kraft vom Kettenblatt zum Ritzel.",
+   "wahr": true,
+   "begruendung": "Richtig: Das ist ein Kettengetriebe.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-076",
+   "typ": "rf",
+   "aussage": "Verdeckte Kanten werden als breite Volllinien gezeichnet.",
+   "wahr": false,
+   "begruendung": "Falsch: Verdeckte Kanten zeichnet man als Strichlinien.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-077",
+   "typ": "rf",
+   "aussage": "Solarzellen wandeln Licht in elektrische Energie um.",
+   "wahr": true,
+   "begruendung": "Richtig: Das nennt man Fotovoltaik.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-078",
+   "typ": "rf",
+   "aussage": "Das EVA-Prinzip gilt nur für Computer.",
+   "wahr": false,
+   "begruendung": "Falsch: Es gilt auch für viele andere technische Systeme, zum Beispiel eine Ampelanlage.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-079",
+   "typ": "rf",
+   "aussage": "Sperrholz ist ein Holzwerkstoff.",
+   "wahr": true,
+   "begruendung": "Richtig: Es besteht aus verleimten Holzschichten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-080",
+   "typ": "rf",
+   "aussage": "Ein Hebel kann keine Kraft sparen.",
+   "wahr": false,
+   "begruendung": "Falsch: Mit einem langen Kraftarm braucht man weniger Kraft.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-081",
+   "typ": "luecke",
+   "titel": "Werkstoffe",
+   "text": "Werkstoffe teilt man in [Holz], [Metalle] und [Kunststoffe] ein. Kunststoffe, die bei Wärme weich werden, heißen [Thermoplaste]. Eine Mischung aus Metallen nennt man [Legierung].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-082",
+   "typ": "luecke",
+   "titel": "Technisches Zeichnen",
+   "text": "In einer technischen Zeichnung werden Maße meist in [Millimetern] angegeben. Bei der Dreitafelprojektion zeichnet man die [Vorderansicht], die [Draufsicht] und die [Seitenansicht]. Verdeckte Kanten zeichnet man als [Strichlinie].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-083",
+   "typ": "luecke",
+   "titel": "Steuern und Regeln",
+   "text": "Viele technische Systeme arbeiten nach dem [EVA-Prinzip]. Ein [Sensor] erfasst zum Beispiel die Temperatur. Ein [Aktor] wie ein Motor setzt den Befehl um. Gibt es eine Rückmeldung, spricht man von einer [Regelung].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-084",
+   "typ": "luecke",
+   "titel": "Getriebe",
+   "text": "Ein [Getriebe] überträgt Drehbewegungen. Treibt ein kleines Zahnrad ein großes an, wird die Drehzahl [kleiner], die Kraft aber [größer]. Beim Fahrrad verbindet eine [Kette] die Zahnräder.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-085",
+   "typ": "luecke",
+   "titel": "Fertigungsverfahren",
+   "text": "Beim [Trennen] wird Material abgetragen, zum Beispiel durch Sägen. Beim [Fügen] werden Teile verbunden, zum Beispiel durch Schrauben oder Kleben. Beim [Umformen] wird die Form verändert, ohne Material wegzunehmen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-086",
+   "typ": "luecke",
+   "titel": "Die Leuchtdiode",
+   "text": "Eine [LED] ist eine Leuchtdiode. Sie lässt den Strom nur in [eine] Richtung durch. Damit sie nicht zerstört wird, schaltet man einen [Vorwiderstand] in Reihe. LEDs sind sparsamer als [Glühlampen].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-087",
+   "typ": "ordnen",
+   "titel": "Vom Problem zum Produkt",
+   "schritte": [
+    "Problem erkennen und beschreiben",
+    "Anforderungen festlegen",
+    "Ideen sammeln und skizzieren",
+    "Lösung auswählen und planen",
+    "Prototyp herstellen",
+    "Testen und verbessern"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-088",
+   "typ": "ordnen",
+   "titel": "EVA bei einer automatischen Straßenlaterne",
+   "schritte": [
+    "Eingabe: Der Lichtsensor misst, dass es dunkel wird.",
+    "Verarbeitung: Die Steuerung vergleicht den Wert mit dem Schwellenwert.",
+    "Ausgabe: Die Lampe wird eingeschaltet."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-089",
+   "typ": "ordnen",
+   "titel": "Lebensweg eines Produkts",
+   "schritte": [
+    "Rohstoffgewinnung",
+    "Herstellung",
+    "Transport und Verkauf",
+    "Nutzung",
+    "Entsorgung oder Recycling"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-090",
+   "typ": "ordnen",
+   "titel": "Arbeitsplanung (in der richtigen Reihenfolge)",
+   "schritte": [
+    "Zeichnung lesen",
+    "Material und Werkzeug auswählen",
+    "Arbeitsschritte festlegen",
+    "Werkstück herstellen",
+    "Ergebnis mit der Zeichnung vergleichen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-091",
+   "typ": "ordnen",
+   "titel": "Vom Baum zum Brett",
+   "schritte": [
+    "Baum fällen",
+    "Stamm entasten und transportieren",
+    "Stamm im Sägewerk zu Brettern schneiden",
+    "Bretter trocknen lassen",
+    "Bretter hobeln"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-092",
+   "typ": "ordnen",
+   "titel": "Heizungsregelung",
+   "schritte": [
+    "Thermostat misst die Raumtemperatur (Istwert).",
+    "Istwert wird mit der gewünschten Temperatur (Sollwert) verglichen.",
+    "Ist es zu kalt, öffnet das Ventil.",
+    "Warmes Wasser fließt durch den Heizkörper.",
+    "Der Raum wird wärmer, das Thermostat misst erneut."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-093",
+   "typ": "sortieren",
+   "titel": "Welcher Werkstoff?",
+   "gruppen": [
+    {
+     "name": "Holz/Holzwerkstoff",
+     "items": [
+      "Fichte",
+      "Buche",
+      "Sperrholz",
+      "Spanplatte"
+     ]
+    },
+    {
+     "name": "Metall",
+     "items": [
+      "Stahl",
+      "Aluminium",
+      "Kupfer",
+      "Messing"
+     ]
+    },
+    {
+     "name": "Kunststoff",
+     "items": [
+      "Acrylglas",
+      "PVC",
+      "Polyethylen",
+      "Polystyrol"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-094",
+   "typ": "sortieren",
+   "titel": "Welches Fertigungsverfahren?",
+   "gruppen": [
+    {
+     "name": "Trennen",
+     "items": [
+      "Sägen",
+      "Bohren",
+      "Feilen"
+     ]
+    },
+    {
+     "name": "Fügen",
+     "items": [
+      "Schrauben",
+      "Kleben",
+      "Nageln"
+     ]
+    },
+    {
+     "name": "Umformen",
+     "items": [
+      "Biegen",
+      "Walzen",
+      "Schmieden"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-095",
+   "typ": "sortieren",
+   "titel": "Sensor oder Aktor?",
+   "gruppen": [
+    {
+     "name": "Sensor",
+     "items": [
+      "Lichtsensor",
+      "Temperaturfühler",
+      "Taster",
+      "Bewegungsmelder"
+     ]
+    },
+    {
+     "name": "Aktor",
+     "items": [
+      "Motor",
+      "Lampe",
+      "Summer",
+      "Ventil"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-096",
+   "typ": "sortieren",
+   "titel": "Steuerung oder Regelung?",
+   "gruppen": [
+    {
+     "name": "Steuerung",
+     "items": [
+      "Lichtschalter",
+      "Toaster mit Zeituhr",
+      "Türklingel"
+     ]
+    },
+    {
+     "name": "Regelung",
+     "items": [
+      "Heizung mit Thermostat",
+      "Tempomat im Auto",
+      "Kühlschrank mit Thermostat"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-097",
+   "typ": "sortieren",
+   "titel": "Lösbare oder unlösbare Verbindung?",
+   "gruppen": [
+    {
+     "name": "lösbar",
+     "items": [
+      "Schraube",
+      "Steckverbindung",
+      "Klemme"
+     ]
+    },
+    {
+     "name": "unlösbar",
+     "items": [
+      "Kleben",
+      "Schweißen",
+      "Nieten"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-098",
+   "typ": "sortieren",
+   "titel": "Erneuerbar oder nicht erneuerbar?",
+   "gruppen": [
+    {
+     "name": "erneuerbar",
+     "items": [
+      "Sonne",
+      "Wind",
+      "Wasserkraft",
+      "Holz"
+     ]
+    },
+    {
+     "name": "nicht erneuerbar",
+     "items": [
+      "Erdöl",
+      "Erdgas",
+      "Kohle",
+      "Uran"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-099",
+   "typ": "thema",
+   "titel": "Werkstoffe",
+   "stichworte": [
+    "Holz",
+    "Metall",
+    "Kunststoff",
+    "Eigenschaften",
+    "Verwendung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-100",
+   "typ": "thema",
+   "titel": "Technisches Zeichnen",
+   "stichworte": [
+    "Maßstab",
+    "Bemaßung",
+    "Ansichten",
+    "Linienarten",
+    "Normen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-101",
+   "typ": "thema",
+   "titel": "Steuern und Regeln",
+   "stichworte": [
+    "EVA",
+    "Sensor",
+    "Aktor",
+    "Rückmeldung",
+    "Thermostat"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-102",
+   "typ": "thema",
+   "titel": "Getriebe",
+   "stichworte": [
+    "Zahnrad",
+    "Kette",
+    "Riemen",
+    "Übersetzung",
+    "Drehzahl"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-103",
+   "typ": "thema",
+   "titel": "Elektronische Bauteile",
+   "stichworte": [
+    "LED",
+    "Widerstand",
+    "Diode",
+    "Schalter",
+    "Schaltplan"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "te-104",
+   "typ": "thema",
+   "titel": "Nachhaltige Produkte",
+   "stichworte": [
+    "Recycling",
+    "Reparatur",
+    "Lebensdauer",
+    "Materialauswahl",
+    "Energie"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

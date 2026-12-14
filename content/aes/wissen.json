@@ -1,0 +1,1446 @@
+{
+ "id": "aes.wissen",
+ "titel": "AES (Alltagskultur, Ernährung, Soziales): Wissen",
+ "fach": "aes",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "nurTheorie": true,
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "aes-001",
+   "typ": "begriff",
+   "begriff": "Nährstoffe",
+   "erklaerung": "Bestandteile der Nahrung, die der Körper braucht: Kohlenhydrate, Fette, Eiweiße.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-002",
+   "typ": "begriff",
+   "begriff": "Kohlenhydrate",
+   "erklaerung": "Hauptenergielieferanten, zum Beispiel in Brot, Nudeln und Kartoffeln.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-003",
+   "typ": "begriff",
+   "begriff": "Eiweiße",
+   "erklaerung": "Baustoffe für Muskeln und Zellen, zum Beispiel in Hülsenfrüchten, Milchprodukten und Fleisch.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-004",
+   "typ": "begriff",
+   "begriff": "Fette",
+   "erklaerung": "Energiereiche Nährstoffe, die auch beim Aufnehmen bestimmter Vitamine helfen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-005",
+   "typ": "begriff",
+   "begriff": "Vitamine",
+   "erklaerung": "Lebensnotwendige Stoffe in kleinen Mengen, zum Beispiel Vitamin C.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-006",
+   "typ": "begriff",
+   "begriff": "Mineralstoffe",
+   "erklaerung": "Lebensnotwendige anorganische Stoffe, zum Beispiel Calcium und Eisen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-007",
+   "typ": "begriff",
+   "begriff": "Ballaststoffe",
+   "erklaerung": "Unverdauliche Pflanzenfasern, die die Verdauung fördern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-008",
+   "typ": "begriff",
+   "begriff": "Ernährungspyramide",
+   "erklaerung": "Darstellung, wie viel man von welchen Lebensmittelgruppen essen sollte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-009",
+   "typ": "begriff",
+   "begriff": "Mindesthaltbarkeitsdatum",
+   "erklaerung": "Datum, bis zu dem ein Lebensmittel bei richtiger Lagerung mindestens gut bleibt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-010",
+   "typ": "begriff",
+   "begriff": "Verbrauchsdatum",
+   "erklaerung": "Datum, nach dem leicht verderbliche Lebensmittel nicht mehr gegessen werden sollten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-011",
+   "typ": "begriff",
+   "begriff": "Zutatenliste",
+   "erklaerung": "Liste auf der Verpackung, geordnet nach Menge, von viel nach wenig.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-012",
+   "typ": "begriff",
+   "begriff": "Lebensmittelhygiene",
+   "erklaerung": "Regeln, damit Lebensmittel nicht durch Keime verderben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-013",
+   "typ": "begriff",
+   "begriff": "Regional",
+   "erklaerung": "Aus der näheren Umgebung stammend.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-014",
+   "typ": "begriff",
+   "begriff": "Saisonal",
+   "erklaerung": "Zur passenden Jahreszeit geerntet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-015",
+   "typ": "begriff",
+   "begriff": "Bio-Siegel",
+   "erklaerung": "Kennzeichen für Lebensmittel aus ökologischer Landwirtschaft.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-016",
+   "typ": "begriff",
+   "begriff": "Fairer Handel",
+   "erklaerung": "Handel, bei dem Erzeugerinnen und Erzeuger faire Preise erhalten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-017",
+   "typ": "begriff",
+   "begriff": "Konsum",
+   "erklaerung": "Kauf und Verbrauch von Waren und Dienstleistungen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-018",
+   "typ": "begriff",
+   "begriff": "Nachhaltigkeit",
+   "erklaerung": "So handeln, dass auch spätere Generationen gut leben können.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-019",
+   "typ": "begriff",
+   "begriff": "Lebensmittelverschwendung",
+   "erklaerung": "Wegwerfen von Lebensmitteln, die noch essbar wären.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-020",
+   "typ": "begriff",
+   "begriff": "Ökologischer Fußabdruck",
+   "erklaerung": "Maß dafür, wie viel Natur ein Mensch für seinen Lebensstil braucht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-021",
+   "typ": "begriff",
+   "begriff": "Haushalt",
+   "erklaerung": "Gemeinschaft, die zusammen wohnt und wirtschaftet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-022",
+   "typ": "begriff",
+   "begriff": "Budget",
+   "erklaerung": "Geld, das einem Haushalt für einen Zeitraum zur Verfügung steht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-023",
+   "typ": "begriff",
+   "begriff": "Textilsiegel",
+   "erklaerung": "Kennzeichen für Kleidung, die unter bestimmten Bedingungen hergestellt wurde.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-024",
+   "typ": "begriff",
+   "begriff": "Pflegesymbol",
+   "erklaerung": "Zeichen im Etikett, das zeigt, wie Kleidung gewaschen und gepflegt wird.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-025",
+   "typ": "begriff",
+   "begriff": "Esskultur",
+   "erklaerung": "Gewohnheiten und Regeln rund um das Essen in einer Gemeinschaft.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-026",
+   "typ": "begriff",
+   "begriff": "Allergie",
+   "erklaerung": "Überempfindliche Reaktion des Immunsystems, zum Beispiel auf Nüsse.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-027",
+   "typ": "begriff",
+   "begriff": "Unverträglichkeit",
+   "erklaerung": "Der Körper kann einen Stoff schlecht verarbeiten, zum Beispiel Laktose.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-028",
+   "typ": "begriff",
+   "begriff": "Lebensstil",
+   "erklaerung": "Art und Weise, wie ein Mensch lebt, isst und seine Freizeit gestaltet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-029",
+   "typ": "quiz",
+   "frage": "Welcher Nährstoff ist der wichtigste Energielieferant?",
+   "antwort": "Kohlenhydrate",
+   "falsch": [
+    "Mineralstoffe",
+    "Wasser"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-030",
+   "typ": "quiz",
+   "frage": "Welches Lebensmittel enthält besonders viel Eiweiß?",
+   "antwort": "Linsen",
+   "falsch": [
+    "Gurke",
+    "Apfel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-031",
+   "typ": "quiz",
+   "frage": "Welches Vitamin steckt reichlich in Paprika und Zitrusfrüchten?",
+   "antwort": "Vitamin C",
+   "falsch": [
+    "Vitamin D",
+    "Vitamin B12"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-032",
+   "typ": "quiz",
+   "frage": "Welcher Mineralstoff ist wichtig für Knochen und Zähne?",
+   "antwort": "Calcium",
+   "falsch": [
+    "Eisen",
+    "Jod"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-033",
+   "typ": "quiz",
+   "frage": "Was steht an der Spitze der Ernährungspyramide (am wenigsten essen)?",
+   "antwort": "Süßigkeiten und Knabbereien",
+   "falsch": [
+    "Gemüse",
+    "Getränke"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-034",
+   "typ": "quiz",
+   "frage": "Was steht an der Basis der Ernährungspyramide (am meisten)?",
+   "antwort": "Getränke, vor allem Wasser",
+   "falsch": [
+    "Fleisch",
+    "Süßigkeiten"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-035",
+   "typ": "quiz",
+   "frage": "Wie viel sollten Jugendliche ungefähr täglich trinken?",
+   "antwort": "etwa 1,5 Liter",
+   "falsch": [
+    "etwa 0,2 Liter",
+    "etwa 6 Liter"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-036",
+   "typ": "quiz",
+   "frage": "Welches Getränk ist der beste Durstlöscher?",
+   "antwort": "Wasser",
+   "falsch": [
+    "Limonade",
+    "Energydrink"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-037",
+   "typ": "quiz",
+   "frage": "Was bedeutet das Mindesthaltbarkeitsdatum?",
+   "antwort": "Bis dahin ist das Produkt mindestens gut; danach oft noch essbar.",
+   "falsch": [
+    "Danach ist es sofort giftig.",
+    "Es ist das Herstellungsdatum."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-038",
+   "typ": "quiz",
+   "frage": "Wie ist die Zutatenliste geordnet?",
+   "antwort": "nach Menge, von viel nach wenig",
+   "falsch": [
+    "alphabetisch",
+    "nach Farbe"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-039",
+   "typ": "quiz",
+   "frage": "Wofür sorgen Ballaststoffe?",
+   "antwort": "eine gute Verdauung",
+   "falsch": [
+    "schnellere Muskeln",
+    "bessere Augen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-040",
+   "typ": "quiz",
+   "frage": "Was bedeutet „saisonal“?",
+   "antwort": "passend zur Erntezeit",
+   "falsch": [
+    "aus dem Ausland",
+    "tiefgekühlt"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-041",
+   "typ": "quiz",
+   "frage": "Welches Obst ist in Deutschland im Herbst Saison?",
+   "antwort": "Äpfel",
+   "falsch": [
+    "Erdbeeren",
+    "Spargel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-042",
+   "typ": "quiz",
+   "frage": "Was bedeutet „regional“?",
+   "antwort": "aus der Umgebung",
+   "falsch": [
+    "aus Übersee",
+    "aus dem Labor"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-043",
+   "typ": "quiz",
+   "frage": "Warum soll man sich vor dem Kochen die Hände waschen?",
+   "antwort": "um Keime nicht auf Lebensmittel zu übertragen",
+   "falsch": [
+    "damit das Essen schneller gar wird",
+    "damit die Hände warm sind"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-044",
+   "typ": "quiz",
+   "frage": "Wo bewahrt man Hackfleisch auf?",
+   "antwort": "im Kühlschrank",
+   "falsch": [
+    "im Vorratsschrank",
+    "auf der Fensterbank"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-045",
+   "typ": "quiz",
+   "frage": "Was ist Laktoseintoleranz?",
+   "antwort": "eine Unverträglichkeit von Milchzucker",
+   "falsch": [
+    "eine Nussallergie",
+    "eine Vitaminkrankheit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-046",
+   "typ": "quiz",
+   "frage": "Was zeigt ein Pflegesymbol mit einer Wanne und der Zahl 30?",
+   "antwort": "Waschen bei höchstens 30 °C",
+   "falsch": [
+    "Bügeln bei 30 °C",
+    "30 Minuten trocknen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-047",
+   "typ": "quiz",
+   "frage": "Was gehört zu einem ausgewogenen Frühstück?",
+   "antwort": "Vollkornbrot, Obst und Milchprodukt",
+   "falsch": [
+    "Chips und Cola",
+    "nur ein Energydrink"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-048",
+   "typ": "quiz",
+   "frage": "Was ist ein ökologischer Fußabdruck?",
+   "antwort": "ein Maß für den Naturverbrauch eines Menschen",
+   "falsch": [
+    "ein Abdruck im Wald",
+    "eine Schuhgröße"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-049",
+   "typ": "quiz",
+   "frage": "Was kann man gegen Lebensmittelverschwendung tun?",
+   "antwort": "Einkauf planen und Reste verwerten",
+   "falsch": [
+    "mehr kaufen als nötig",
+    "alles nach dem MHD wegwerfen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-050",
+   "typ": "quiz",
+   "frage": "Welche Lebensmittel sind gute Eisenlieferanten?",
+   "antwort": "Hülsenfrüchte und Vollkorn",
+   "falsch": [
+    "Zucker und Weißbrot",
+    "Butter und Sahne"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-051",
+   "typ": "quiz",
+   "frage": "Wofür ist Vitamin D wichtig und wie entsteht es zum Teil?",
+   "antwort": "für die Knochen; es wird bei Sonnenlicht in der Haut gebildet",
+   "falsch": [
+    "für die Haare; es entsteht beim Schlafen",
+    "für die Augen; es entsteht beim Sport"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-052",
+   "typ": "quiz",
+   "frage": "Wie heißt das Siegel für Lebensmittel aus ökologischer Landwirtschaft?",
+   "antwort": "Bio-Siegel",
+   "falsch": [
+    "CE-Zeichen",
+    "Grüner Punkt"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-053",
+   "typ": "quiz",
+   "frage": "Was ist eine Lebensmittelallergie?",
+   "antwort": "eine Reaktion des Immunsystems auf ein Lebensmittel",
+   "falsch": [
+    "Hunger am Abend",
+    "eine Vorliebe"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-054",
+   "typ": "quiz",
+   "frage": "Wie viele Portionen Obst und Gemüse am Tag werden oft empfohlen?",
+   "antwort": "fünf",
+   "falsch": [
+    "eine",
+    "zwölf"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-055",
+   "typ": "rf",
+   "aussage": "Wasser ist der beste Durstlöscher.",
+   "wahr": true,
+   "begruendung": "Richtig: Es enthält keinen Zucker und keine Kalorien.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-056",
+   "typ": "rf",
+   "aussage": "Energydrinks sind für Kinder und Jugendliche gesund.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie enthalten viel Koffein und oft viel Zucker.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-057",
+   "typ": "rf",
+   "aussage": "Kohlenhydrate liefern Energie.",
+   "wahr": true,
+   "begruendung": "Richtig: Besonders Vollkornprodukte sättigen lange.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-058",
+   "typ": "rf",
+   "aussage": "Fett ist für den Körper völlig unnötig.",
+   "wahr": false,
+   "begruendung": "Falsch: Fett liefert Energie und hilft bei der Aufnahme mancher Vitamine.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-059",
+   "typ": "rf",
+   "aussage": "Lebensmittel sind nach dem Mindesthaltbarkeitsdatum oft noch genießbar.",
+   "wahr": true,
+   "begruendung": "Richtig: Man sollte prüfen: anschauen, riechen, probieren.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-060",
+   "typ": "rf",
+   "aussage": "Nach dem Mindesthaltbarkeitsdatum muss man alles sofort wegwerfen.",
+   "wahr": false,
+   "begruendung": "Falsch: Das MHD ist kein Wegwerfdatum; anders ist es beim Verbrauchsdatum.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-061",
+   "typ": "rf",
+   "aussage": "Auf der Zutatenliste steht die Zutat mit der größten Menge zuerst.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Liste ist nach Gewichtsanteil sortiert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-062",
+   "typ": "rf",
+   "aussage": "Erdbeeren aus der Region gibt es in Deutschland im Dezember.",
+   "wahr": false,
+   "begruendung": "Falsch: Regionale Erdbeeren gibt es vor allem im Frühsommer.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-063",
+   "typ": "rf",
+   "aussage": "Saisonale und regionale Lebensmittel haben oft kurze Transportwege.",
+   "wahr": true,
+   "begruendung": "Richtig: Das kann das Klima schonen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-064",
+   "typ": "rf",
+   "aussage": "Ballaststoffe sind schädlich für die Verdauung.",
+   "wahr": false,
+   "begruendung": "Falsch: Ballaststoffe fördern die Verdauung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-065",
+   "typ": "rf",
+   "aussage": "Rohes Fleisch und Salat sollte man nicht auf demselben Brett schneiden, ohne es zu reinigen.",
+   "wahr": true,
+   "begruendung": "Richtig: Sonst können Keime übertragen werden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-066",
+   "typ": "rf",
+   "aussage": "Hackfleisch kann man tagelang ungekühlt lagern.",
+   "wahr": false,
+   "begruendung": "Falsch: Hackfleisch ist leicht verderblich und muss gekühlt und schnell verbraucht werden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-067",
+   "typ": "rf",
+   "aussage": "Vitamin C steckt zum Beispiel in Paprika, Kiwi und Orangen.",
+   "wahr": true,
+   "begruendung": "Richtig: Es unterstützt unter anderem die Abwehrkräfte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-068",
+   "typ": "rf",
+   "aussage": "Calcium ist vor allem für die Augen wichtig.",
+   "wahr": false,
+   "begruendung": "Falsch: Calcium ist besonders wichtig für Knochen und Zähne.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-069",
+   "typ": "rf",
+   "aussage": "Ein Frühstück kann helfen, sich in der Schule besser zu konzentrieren.",
+   "wahr": true,
+   "begruendung": "Richtig: Der Körper bekommt Energie für den Vormittag.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-070",
+   "typ": "rf",
+   "aussage": "Wer viel Sport treibt, braucht nichts zu trinken.",
+   "wahr": false,
+   "begruendung": "Falsch: Gerade beim Sport braucht der Körper viel Flüssigkeit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-071",
+   "typ": "rf",
+   "aussage": "Pflegesymbole zeigen, wie man Kleidung richtig wäscht.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel die maximale Waschtemperatur.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-072",
+   "typ": "rf",
+   "aussage": "Fairer Handel bedeutet, dass Produkte immer kostenlos sind.",
+   "wahr": false,
+   "begruendung": "Falsch: Fairer Handel bedeutet faire Preise und Arbeitsbedingungen für die Erzeugerinnen und Erzeuger.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-073",
+   "typ": "rf",
+   "aussage": "In Deutschland werden jedes Jahr viele Lebensmittel weggeworfen, die noch essbar wären.",
+   "wahr": true,
+   "begruendung": "Richtig: Ein großer Teil davon in privaten Haushalten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-074",
+   "typ": "rf",
+   "aussage": "Eine Allergie und eine Unverträglichkeit sind genau dasselbe.",
+   "wahr": false,
+   "begruendung": "Falsch: Bei einer Allergie reagiert das Immunsystem, bei einer Unverträglichkeit meist die Verdauung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-075",
+   "typ": "rf",
+   "aussage": "Hülsenfrüchte wie Linsen und Bohnen enthalten viel Eiweiß.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie sind eine gute pflanzliche Eiweißquelle.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-076",
+   "typ": "rf",
+   "aussage": "Zucker steht an der Basis der Ernährungspyramide.",
+   "wahr": false,
+   "begruendung": "Falsch: Süßes steht an der Spitze, man sollte es also nur wenig essen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-077",
+   "typ": "rf",
+   "aussage": "Esskultur unterscheidet sich zwischen Familien und Ländern.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Essenszeiten, Gerichte und Tischsitten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-078",
+   "typ": "rf",
+   "aussage": "Kleidung, die man nicht mehr trägt, kann man nur wegwerfen.",
+   "wahr": false,
+   "begruendung": "Falsch: Man kann sie tauschen, verschenken, spenden oder umnähen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-079",
+   "typ": "rf",
+   "aussage": "Ein Einkaufszettel hilft gegen unnötige Käufe.",
+   "wahr": true,
+   "begruendung": "Richtig: Man kauft gezielter ein.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-080",
+   "typ": "rf",
+   "aussage": "Ein Bio-Siegel sagt etwas über den Zuckergehalt aus.",
+   "wahr": false,
+   "begruendung": "Falsch: Es zeigt die ökologische Erzeugung, nicht den Nährwert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-081",
+   "typ": "luecke",
+   "titel": "Die Nährstoffe",
+   "text": "Die drei Hauptnährstoffe sind [Kohlenhydrate], [Fette] und [Eiweiße]. Außerdem braucht der Körper [Vitamine] und Mineralstoffe. [Ballaststoffe] fördern die Verdauung. Am wichtigsten ist aber genug [Wasser].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-082",
+   "typ": "luecke",
+   "titel": "Die Ernährungspyramide",
+   "text": "An der Basis der Ernährungspyramide stehen [Getränke], vor allem Wasser. Darüber kommen [Gemüse] und Obst. Ganz oben an der Spitze stehen [Süßigkeiten], von denen man nur [wenig] essen sollte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-083",
+   "typ": "luecke",
+   "titel": "Hygiene in der Küche",
+   "text": "Vor dem Kochen wäscht man sich die [Hände]. Lange Haare bindet man [zusammen]. Leicht verderbliche Lebensmittel lagert man im [Kühlschrank]. Für rohes Fleisch nutzt man ein eigenes [Brett].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-084",
+   "typ": "luecke",
+   "titel": "Lebensmittel kennzeichnen",
+   "text": "Auf der Verpackung steht die [Zutatenliste]. Die Zutat mit der größten Menge steht [zuerst]. Das [Mindesthaltbarkeitsdatum] gibt an, wie lange ein Produkt mindestens gut bleibt. Bei Hackfleisch steht dagegen ein [Verbrauchsdatum].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-085",
+   "typ": "luecke",
+   "titel": "Nachhaltig einkaufen",
+   "text": "Wer [regionale] Lebensmittel kauft, unterstützt Betriebe in der Nähe. [Saisonale] Lebensmittel passen zur Erntezeit. Das [Bio-Siegel] kennzeichnet ökologische Landwirtschaft. Ein [Einkaufszettel] hilft gegen Verschwendung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-086",
+   "typ": "luecke",
+   "titel": "Kleidung",
+   "text": "Viele Kleidungsstücke werden weit entfernt [hergestellt]. Textilsiegel zeigen, ob dabei bestimmte [Standards] eingehalten wurden. [Pflegesymbole] im Etikett zeigen, wie man die Kleidung wäscht. Wer Kleidung länger trägt oder [tauscht], schont Ressourcen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-087",
+   "typ": "ordnen",
+   "titel": "Ernährungspyramide (von unten nach oben)",
+   "schritte": [
+    "Getränke",
+    "Gemüse und Obst",
+    "Getreide, Brot und Kartoffeln",
+    "Milchprodukte, Fisch, Fleisch, Eier",
+    "Fette und Öle",
+    "Süßes und Knabbereien"
+   ],
+   "auftrag": "Ordne die Stufen der Ernährungspyramide von unten (viel) nach oben (wenig).",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-088",
+   "typ": "ordnen",
+   "titel": "Vom Feld auf den Teller: Brot",
+   "schritte": [
+    "Getreide wird angebaut",
+    "Getreide wird geerntet",
+    "Getreide wird zu Mehl gemahlen",
+    "Teig wird hergestellt",
+    "Brot wird gebacken und verkauft"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-089",
+   "typ": "ordnen",
+   "titel": "Einen Einkauf planen",
+   "schritte": [
+    "Vorräte kontrollieren",
+    "Speiseplan für die Woche überlegen",
+    "Einkaufszettel schreiben",
+    "Angebote vergleichen",
+    "Einkaufen und richtig lagern"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-090",
+   "typ": "ordnen",
+   "titel": "Arbeiten in der Küche (Hygiene)",
+   "schritte": [
+    "Haare zusammenbinden und Schürze anziehen",
+    "Hände gründlich waschen",
+    "Arbeitsplatz vorbereiten",
+    "Lebensmittel waschen und vorbereiten",
+    "Arbeitsplatz aufräumen und reinigen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-091",
+   "typ": "ordnen",
+   "titel": "Der Weg einer Jeans",
+   "schritte": [
+    "Baumwollanbau",
+    "Spinnen zu Garn",
+    "Weben und Färben des Stoffes",
+    "Nähen der Jeans",
+    "Transport und Verkauf"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-092",
+   "typ": "ordnen",
+   "titel": "Wäsche waschen",
+   "schritte": [
+    "Pflegesymbole lesen",
+    "Wäsche nach Farben und Temperatur sortieren",
+    "Taschen leeren",
+    "Waschmittel dosieren und Programm wählen",
+    "Wäsche aufhängen oder trocknen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-093",
+   "typ": "sortieren",
+   "titel": "Welcher Hauptnährstoff überwiegt?",
+   "gruppen": [
+    {
+     "name": "Kohlenhydrate",
+     "items": [
+      "Nudeln",
+      "Reis",
+      "Kartoffeln",
+      "Brot"
+     ]
+    },
+    {
+     "name": "Eiweiß",
+     "items": [
+      "Linsen",
+      "Quark",
+      "Ei",
+      "Fisch"
+     ]
+    },
+    {
+     "name": "Fett",
+     "items": [
+      "Butter",
+      "Öl",
+      "Nüsse",
+      "Sahne"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-094",
+   "typ": "sortieren",
+   "titel": "Kühlschrank oder Vorratsschrank?",
+   "gruppen": [
+    {
+     "name": "Kühlschrank",
+     "items": [
+      "Joghurt",
+      "Hackfleisch",
+      "Butter",
+      "Fisch"
+     ]
+    },
+    {
+     "name": "Vorratsschrank",
+     "items": [
+      "Nudeln",
+      "Reis",
+      "Mehl",
+      "Konserven"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-095",
+   "typ": "sortieren",
+   "titel": "Saisonkalender (Deutschland)",
+   "gruppen": [
+    {
+     "name": "Frühling/Sommer",
+     "items": [
+      "Spargel",
+      "Erdbeeren",
+      "Kirschen"
+     ]
+    },
+    {
+     "name": "Herbst/Winter",
+     "items": [
+      "Kürbis",
+      "Grünkohl",
+      "Äpfel aus dem Lager"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-096",
+   "typ": "sortieren",
+   "titel": "Gesunder Durstlöscher oder Zuckerfalle?",
+   "gruppen": [
+    {
+     "name": "Durstlöscher",
+     "items": [
+      "Wasser",
+      "ungesüßter Tee",
+      "Saftschorle (stark verdünnt)"
+     ]
+    },
+    {
+     "name": "Zuckerfalle",
+     "items": [
+      "Limonade",
+      "Cola",
+      "Eistee",
+      "Energydrink"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-097",
+   "typ": "sortieren",
+   "titel": "Nachhaltig oder weniger nachhaltig?",
+   "gruppen": [
+    {
+     "name": "nachhaltiger",
+     "items": [
+      "regional einkaufen",
+      "Reste verwerten",
+      "Kleidung tauschen"
+     ]
+    },
+    {
+     "name": "weniger nachhaltig",
+     "items": [
+      "Einwegverpackungen",
+      "Lebensmittel wegwerfen",
+      "Flugobst im Winter"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-098",
+   "typ": "sortieren",
+   "titel": "Vitamin oder Mineralstoff?",
+   "gruppen": [
+    {
+     "name": "Vitamin",
+     "items": [
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin A"
+     ]
+    },
+    {
+     "name": "Mineralstoff",
+     "items": [
+      "Calcium",
+      "Eisen",
+      "Magnesium"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-099",
+   "typ": "thema",
+   "titel": "Gesunde Ernährung",
+   "stichworte": [
+    "Nährstoffe",
+    "Ernährungspyramide",
+    "Getränke",
+    "Frühstück",
+    "Snacks"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-100",
+   "typ": "thema",
+   "titel": "Lebensmittel kennzeichnen",
+   "stichworte": [
+    "Zutatenliste",
+    "MHD",
+    "Verbrauchsdatum",
+    "Siegel",
+    "Nährwerttabelle"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-101",
+   "typ": "thema",
+   "titel": "Nachhaltiger Konsum",
+   "stichworte": [
+    "regional",
+    "saisonal",
+    "Verpackung",
+    "Verschwendung",
+    "fairer Handel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-102",
+   "typ": "thema",
+   "titel": "Kleidung",
+   "stichworte": [
+    "Herstellung",
+    "Siegel",
+    "Pflegesymbole",
+    "Tauschen",
+    "Mode"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-103",
+   "typ": "thema",
+   "titel": "Esskultur",
+   "stichworte": [
+    "Familie",
+    "Feste",
+    "Länder",
+    "Tischsitten",
+    "Gemeinschaft"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-104",
+   "typ": "thema",
+   "titel": "Hygiene in der Küche",
+   "stichworte": [
+    "Hände",
+    "Keime",
+    "Kühlung",
+    "Schneidebretter",
+    "Reinigung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-105",
+   "typ": "diskussion",
+   "frage": "Sollten Süßigkeiten in der Schule verboten sein?",
+   "impulse": [
+    "Gesundheit",
+    "eigene Entscheidung",
+    "Schulkiosk"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-106",
+   "typ": "diskussion",
+   "frage": "Sollte es an Schulen ein kostenloses Mittagessen für alle geben?",
+   "impulse": [
+    "Gerechtigkeit",
+    "Kosten",
+    "Gemeinschaft"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-107",
+   "typ": "diskussion",
+   "frage": "Ist es in Ordnung, Lebensmittel nach dem Mindesthaltbarkeitsdatum zu essen?",
+   "impulse": [
+    "Verschwendung",
+    "Sicherheit",
+    "prüfen statt wegwerfen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-108",
+   "typ": "diskussion",
+   "frage": "Billige Kleidung – wer zahlt den wahren Preis?",
+   "impulse": [
+    "Arbeitsbedingungen",
+    "Umwelt",
+    "Taschengeld"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "aes-109",
+   "typ": "diskussion",
+   "frage": "Vegetarisch, vegan oder mit Fleisch – sollte jede und jeder selbst entscheiden?",
+   "impulse": [
+    "Gesundheit",
+    "Tierwohl",
+    "Klima",
+    "Freiheit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

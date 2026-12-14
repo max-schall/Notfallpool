@@ -1,0 +1,1461 @@
+{
+ "id": "geographie.wissen",
+ "titel": "Geographie: Wissen",
+ "fach": "geographie",
+ "stufen": [
+  5,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "geo-001",
+   "typ": "begriff",
+   "begriff": "Kontinent",
+   "erklaerung": "Großer zusammenhängender Erdteil, zum Beispiel Afrika.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-002",
+   "typ": "begriff",
+   "begriff": "Ozean",
+   "erklaerung": "Sehr großes Meer zwischen den Kontinenten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-003",
+   "typ": "begriff",
+   "begriff": "Äquator",
+   "erklaerung": "Gedachte Linie, die die Erde in Nord- und Südhalbkugel teilt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-004",
+   "typ": "begriff",
+   "begriff": "Breitenkreis",
+   "erklaerung": "Gedachter Kreis parallel zum Äquator.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-005",
+   "typ": "begriff",
+   "begriff": "Längenhalbkreis",
+   "erklaerung": "Gedachte Linie vom Nordpol zum Südpol.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-006",
+   "typ": "begriff",
+   "begriff": "Nullmeridian",
+   "erklaerung": "Längenhalbkreis durch Greenwich bei London.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-007",
+   "typ": "begriff",
+   "begriff": "Gradnetz",
+   "erklaerung": "Netz aus Breiten- und Längenkreisen zur Ortsbestimmung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-008",
+   "typ": "begriff",
+   "begriff": "Maßstab",
+   "erklaerung": "Gibt an, wie stark eine Karte verkleinert ist.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-009",
+   "typ": "begriff",
+   "begriff": "Legende",
+   "erklaerung": "Erklärung der Zeichen und Farben einer Karte.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-010",
+   "typ": "begriff",
+   "begriff": "Physische Karte",
+   "erklaerung": "Karte, die Höhen, Gewässer und Landschaften zeigt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-011",
+   "typ": "begriff",
+   "begriff": "Thematische Karte",
+   "erklaerung": "Karte zu einem bestimmten Thema, zum Beispiel Bevölkerung.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-012",
+   "typ": "begriff",
+   "begriff": "Klima",
+   "erklaerung": "Durchschnittliches Wetter an einem Ort über viele Jahre.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-013",
+   "typ": "begriff",
+   "begriff": "Wetter",
+   "erklaerung": "Zustand der Luft an einem Ort zu einem bestimmten Zeitpunkt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-014",
+   "typ": "begriff",
+   "begriff": "Klimadiagramm",
+   "erklaerung": "Grafik mit Temperatur und Niederschlag eines Ortes im Jahresverlauf.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-015",
+   "typ": "begriff",
+   "begriff": "Niederschlag",
+   "erklaerung": "Wasser, das aus der Luft fällt: Regen, Schnee, Hagel.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-016",
+   "typ": "begriff",
+   "begriff": "Vulkan",
+   "erklaerung": "Stelle, an der Magma aus dem Erdinneren an die Oberfläche tritt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-017",
+   "typ": "begriff",
+   "begriff": "Erdbeben",
+   "erklaerung": "Erschütterung der Erdoberfläche, meist durch Bewegung der Erdplatten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-018",
+   "typ": "begriff",
+   "begriff": "Plattentektonik",
+   "erklaerung": "Lehre von der Bewegung der Erdplatten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-019",
+   "typ": "begriff",
+   "begriff": "Gletscher",
+   "erklaerung": "Langsam fließende Eismasse.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-020",
+   "typ": "begriff",
+   "begriff": "Delta",
+   "erklaerung": "Mündungsgebiet eines Flusses, das sich in mehrere Arme teilt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-021",
+   "typ": "begriff",
+   "begriff": "Erosion",
+   "erklaerung": "Abtragung von Gestein und Boden durch Wasser, Wind oder Eis.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-022",
+   "typ": "begriff",
+   "begriff": "Infrastruktur",
+   "erklaerung": "Straßen, Bahnlinien, Leitungen und andere Einrichtungen für das Zusammenleben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-023",
+   "typ": "begriff",
+   "begriff": "Bevölkerungsdichte",
+   "erklaerung": "Einwohner pro Quadratkilometer.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-024",
+   "typ": "begriff",
+   "begriff": "Verstädterung",
+   "erklaerung": "Immer mehr Menschen ziehen in Städte.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-025",
+   "typ": "begriff",
+   "begriff": "Tourismus",
+   "erklaerung": "Reisen und Urlaub als Wirtschaftszweig.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-026",
+   "typ": "begriff",
+   "begriff": "Landwirtschaft",
+   "erklaerung": "Anbau von Pflanzen und Haltung von Nutztieren.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-027",
+   "typ": "begriff",
+   "begriff": "Tropischer Regenwald",
+   "erklaerung": "Immergrüner Wald in der Nähe des Äquators mit viel Regen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-028",
+   "typ": "begriff",
+   "begriff": "Wüste",
+   "erklaerung": "Gebiet mit sehr wenig Niederschlag und wenig Pflanzen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-029",
+   "typ": "quiz",
+   "frage": "Wie viele Kontinente gibt es (nach der üblichen Zählung in Deutschland)?",
+   "antwort": "sieben",
+   "falsch": [
+    "fünf",
+    "zehn"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-030",
+   "typ": "quiz",
+   "frage": "Welcher ist der größte Ozean?",
+   "antwort": "der Pazifische Ozean",
+   "falsch": [
+    "der Atlantische Ozean",
+    "der Indische Ozean"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-031",
+   "typ": "quiz",
+   "frage": "Welcher Kontinent ist der größte?",
+   "antwort": "Asien",
+   "falsch": [
+    "Afrika",
+    "Europa"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-032",
+   "typ": "quiz",
+   "frage": "Auf welchem Kontinent liegt Ägypten?",
+   "antwort": "Afrika",
+   "falsch": [
+    "Asien",
+    "Europa"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-033",
+   "typ": "quiz",
+   "frage": "Welcher Fluss ist der längste Deutschlands (innerhalb Deutschlands)?",
+   "antwort": "der Rhein",
+   "falsch": [
+    "die Donau",
+    "der Main"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-034",
+   "typ": "quiz",
+   "frage": "Wie heißt der höchste Berg Deutschlands?",
+   "antwort": "die Zugspitze",
+   "falsch": [
+    "der Feldberg",
+    "der Brocken"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-035",
+   "typ": "quiz",
+   "frage": "Wie heißt der höchste Berg Baden-Württembergs?",
+   "antwort": "der Feldberg",
+   "falsch": [
+    "die Zugspitze",
+    "der Säntis"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-036",
+   "typ": "quiz",
+   "frage": "An welchem See grenzen Deutschland, Österreich und die Schweiz?",
+   "antwort": "Bodensee",
+   "falsch": [
+    "Chiemsee",
+    "Müritz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-037",
+   "typ": "quiz",
+   "frage": "Wie heißt der höchste Berg der Erde?",
+   "antwort": "Mount Everest",
+   "falsch": [
+    "Mont Blanc",
+    "Kilimandscharo"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-038",
+   "typ": "quiz",
+   "frage": "Welcher Fluss mündet ins Schwarze Meer?",
+   "antwort": "die Donau",
+   "falsch": [
+    "der Rhein",
+    "die Elbe"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-039",
+   "typ": "quiz",
+   "frage": "In welchem Gebirge liegt die Zugspitze?",
+   "antwort": "in den Alpen",
+   "falsch": [
+    "im Schwarzwald",
+    "im Harz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-040",
+   "typ": "quiz",
+   "frage": "Wie heißt die Hauptstadt von Frankreich?",
+   "antwort": "Paris",
+   "falsch": [
+    "Lyon",
+    "Marseille"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-041",
+   "typ": "quiz",
+   "frage": "Wie heißt die Hauptstadt von Italien?",
+   "antwort": "Rom",
+   "falsch": [
+    "Mailand",
+    "Neapel"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-042",
+   "typ": "quiz",
+   "frage": "Wie heißt die Hauptstadt von Spanien?",
+   "antwort": "Madrid",
+   "falsch": [
+    "Barcelona",
+    "Sevilla"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-043",
+   "typ": "quiz",
+   "frage": "Wie heißt die Hauptstadt von Polen?",
+   "antwort": "Warschau",
+   "falsch": [
+    "Krakau",
+    "Danzig"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-044",
+   "typ": "quiz",
+   "frage": "Wie viele Bundesländer hat Deutschland?",
+   "antwort": "16",
+   "falsch": [
+    "12",
+    "20"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-045",
+   "typ": "quiz",
+   "frage": "Welche Linie teilt die Erde in Nord- und Südhalbkugel?",
+   "antwort": "der Äquator",
+   "falsch": [
+    "der Nullmeridian",
+    "der Polarkreis"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-046",
+   "typ": "quiz",
+   "frage": "Durch welche Stadt verläuft der Nullmeridian?",
+   "antwort": "Greenwich (London)",
+   "falsch": [
+    "Paris",
+    "Berlin"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-047",
+   "typ": "quiz",
+   "frage": "Was zeigt ein Klimadiagramm?",
+   "antwort": "Temperatur und Niederschlag im Jahresverlauf",
+   "falsch": [
+    "Einwohnerzahlen",
+    "Höhenlinien"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-048",
+   "typ": "quiz",
+   "frage": "Wo liegt der größte tropische Regenwald der Erde?",
+   "antwort": "im Amazonasgebiet",
+   "falsch": [
+    "in Grönland",
+    "in der Sahara"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-049",
+   "typ": "quiz",
+   "frage": "Welche ist die größte Trockenwüste Afrikas?",
+   "antwort": "die Sahara",
+   "falsch": [
+    "die Gobi",
+    "die Atacama"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-050",
+   "typ": "quiz",
+   "frage": "Wodurch entstehen die meisten Erdbeben?",
+   "antwort": "durch Bewegungen der Erdplatten",
+   "falsch": [
+    "durch starken Wind",
+    "durch den Mond allein"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-051",
+   "typ": "quiz",
+   "frage": "Welche Stadt ist die Landeshauptstadt von Bayern?",
+   "antwort": "München",
+   "falsch": [
+    "Nürnberg",
+    "Augsburg"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-052",
+   "typ": "quiz",
+   "frage": "An welchem Fluss liegt Stuttgart?",
+   "antwort": "am Neckar",
+   "falsch": [
+    "an der Donau",
+    "am Main"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-053",
+   "typ": "quiz",
+   "frage": "Was gibt der Maßstab 1 : 100 000 an?",
+   "antwort": "1 cm auf der Karte sind 1 km in Wirklichkeit.",
+   "falsch": [
+    "1 cm sind 100 m.",
+    "1 cm sind 100 km."
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-054",
+   "typ": "quiz",
+   "frage": "Welches Gebirge liegt im Südwesten Baden-Württembergs?",
+   "antwort": "der Schwarzwald",
+   "falsch": [
+    "der Harz",
+    "das Erzgebirge"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-055",
+   "typ": "rf",
+   "aussage": "Asien ist der größte Kontinent.",
+   "wahr": true,
+   "begruendung": "Richtig: Sowohl nach Fläche als auch nach Einwohnerzahl.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-056",
+   "typ": "rf",
+   "aussage": "Der Äquator verläuft durch Deutschland.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Äquator verläuft unter anderem durch Afrika, Südamerika und Südostasien.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-057",
+   "typ": "rf",
+   "aussage": "Der Pazifik ist der größte Ozean.",
+   "wahr": true,
+   "begruendung": "Richtig: Er ist größer als alle Landflächen der Erde zusammen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-058",
+   "typ": "rf",
+   "aussage": "Die Zugspitze ist der höchste Berg Europas.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie ist der höchste Berg Deutschlands.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-059",
+   "typ": "rf",
+   "aussage": "Der Bodensee liegt an der Grenze von Deutschland, Österreich und der Schweiz.",
+   "wahr": true,
+   "begruendung": "Richtig: Er wird vom Rhein durchflossen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-060",
+   "typ": "rf",
+   "aussage": "Klima und Wetter bedeuten dasselbe.",
+   "wahr": false,
+   "begruendung": "Falsch: Wetter ist der kurzfristige Zustand, Klima der langjährige Durchschnitt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-061",
+   "typ": "rf",
+   "aussage": "Im tropischen Regenwald regnet es fast täglich.",
+   "wahr": true,
+   "begruendung": "Richtig: Es ist das ganze Jahr warm und feucht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-062",
+   "typ": "rf",
+   "aussage": "In Wüsten regnet es nie.",
+   "wahr": false,
+   "begruendung": "Falsch: Es regnet sehr selten und wenig, aber nicht nie.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-063",
+   "typ": "rf",
+   "aussage": "Die Donau mündet ins Schwarze Meer.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie fließt durch viele Länder Europas.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-064",
+   "typ": "rf",
+   "aussage": "Der Rhein mündet ins Mittelmeer.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Rhein mündet in den Niederlanden in die Nordsee.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-065",
+   "typ": "rf",
+   "aussage": "Erdbeben entstehen meist an den Grenzen von Erdplatten.",
+   "wahr": true,
+   "begruendung": "Richtig: Dort bewegen sich die Platten gegeneinander.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-066",
+   "typ": "rf",
+   "aussage": "Vulkane gibt es nur in Europa.",
+   "wahr": false,
+   "begruendung": "Falsch: Vulkane gibt es auf allen Kontinenten, besonders rund um den Pazifik.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-067",
+   "typ": "rf",
+   "aussage": "Deutschland hat 16 Bundesländer.",
+   "wahr": true,
+   "begruendung": "Richtig: Darunter drei Stadtstaaten: Berlin, Hamburg und Bremen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-068",
+   "typ": "rf",
+   "aussage": "Stuttgart liegt an der Donau.",
+   "wahr": false,
+   "begruendung": "Falsch: Stuttgart liegt am Neckar.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-069",
+   "typ": "rf",
+   "aussage": "Der Feldberg im Schwarzwald ist der höchste Berg Baden-Württembergs.",
+   "wahr": true,
+   "begruendung": "Richtig: Er ist knapp 1500 m hoch.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-070",
+   "typ": "rf",
+   "aussage": "Auf einer Karte im Maßstab 1:50 000 entspricht 1 cm genau 50 km.",
+   "wahr": false,
+   "begruendung": "Falsch: 1 cm entspricht 50 000 cm = 500 m.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-071",
+   "typ": "rf",
+   "aussage": "Gletscher bestehen aus Eis, das langsam fließt.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie entstehen aus Schnee, der über Jahre zu Eis wird.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-072",
+   "typ": "rf",
+   "aussage": "Auf der Südhalbkugel ist im Dezember Winter.",
+   "wahr": false,
+   "begruendung": "Falsch: Dann ist dort Sommer, weil die Jahreszeiten umgekehrt sind.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-073",
+   "typ": "rf",
+   "aussage": "Die Sahara ist die größte Trockenwüste Afrikas.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie liegt im Norden Afrikas.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-074",
+   "typ": "rf",
+   "aussage": "Die Antarktis ist ein Ozean.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Antarktis ist ein Kontinent, der von Eis bedeckt ist.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-075",
+   "typ": "rf",
+   "aussage": "Der Nullmeridian verläuft durch Greenwich.",
+   "wahr": true,
+   "begruendung": "Richtig: Greenwich ist ein Stadtteil von London.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-076",
+   "typ": "rf",
+   "aussage": "Gebirge sind schon immer so hoch gewesen, wie sie heute sind.",
+   "wahr": false,
+   "begruendung": "Falsch: Gebirge entstehen über Millionen Jahre und werden durch Erosion auch wieder abgetragen.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-077",
+   "typ": "rf",
+   "aussage": "Ein Delta entsteht an einer Flussmündung.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel das Nildelta.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-078",
+   "typ": "rf",
+   "aussage": "Die Bevölkerungsdichte gibt an, wie viele Menschen insgesamt in einem Land leben.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie gibt an, wie viele Menschen pro Quadratkilometer leben.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-079",
+   "typ": "rf",
+   "aussage": "Der tropische Regenwald hat eine sehr große Artenvielfalt.",
+   "wahr": true,
+   "begruendung": "Richtig: Dort leben sehr viele Tier- und Pflanzenarten.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-080",
+   "typ": "rf",
+   "aussage": "Paris liegt an der Themse.",
+   "wahr": false,
+   "begruendung": "Falsch: Paris liegt an der Seine; die Themse fließt durch London.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-081",
+   "typ": "luecke",
+   "titel": "Die Erde",
+   "text": "Die Erde hat sieben [Kontinente] und drei große [Ozeane]. Der größte Kontinent ist [Asien], der größte Ozean der [Pazifik]. Der [Äquator] teilt die Erde in eine Nord- und eine Südhalbkugel.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-082",
+   "typ": "luecke",
+   "titel": "Das Gradnetz",
+   "text": "Um Orte genau zu bestimmen, nutzt man das [Gradnetz]. Es besteht aus [Breitenkreisen] und [Längenhalbkreisen]. Der wichtigste Breitenkreis ist der [Äquator], der wichtigste Längenhalbkreis der [Nullmeridian].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-083",
+   "typ": "luecke",
+   "titel": "Baden-Württemberg",
+   "text": "Baden-Württemberg liegt im [Südwesten] Deutschlands. Die Landeshauptstadt ist [Stuttgart]. Im Westen bildet der [Rhein] die Grenze zu Frankreich. Der höchste Berg ist der [Feldberg] im Schwarzwald. Im Süden liegt der [Bodensee].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-084",
+   "typ": "luecke",
+   "titel": "Wetter und Klima",
+   "text": "Das [Wetter] beschreibt den Zustand der Luft zu einem bestimmten Zeitpunkt. Das [Klima] ist der Durchschnitt über viele Jahre. In einem [Klimadiagramm] werden Temperatur und [Niederschlag] eines Ortes dargestellt.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-085",
+   "typ": "luecke",
+   "titel": "Vulkane und Erdbeben",
+   "text": "Die Erdkruste besteht aus großen [Platten], die sich langsam bewegen. An ihren Grenzen kommt es häufig zu [Erdbeben]. Dort, wo [Magma] an die Oberfläche tritt, entstehen [Vulkane].",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-086",
+   "typ": "luecke",
+   "titel": "Der tropische Regenwald",
+   "text": "Der tropische Regenwald liegt in der Nähe des [Äquators]. Dort ist es das ganze Jahr [warm] und es regnet sehr [viel]. Der größte Regenwald liegt im [Amazonasgebiet] in Südamerika. Durch [Abholzung] ist er bedroht.",
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-087",
+   "typ": "ordnen",
+   "titel": "Kontinente nach Fläche (vom größten zum kleinsten)",
+   "schritte": [
+    "Asien",
+    "Afrika",
+    "Nordamerika",
+    "Südamerika",
+    "Antarktika",
+    "Europa",
+    "Australien"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-088",
+   "typ": "ordnen",
+   "titel": "Der Weg des Rheins (von der Quelle zur Mündung)",
+   "schritte": [
+    "Quelle in den Schweizer Alpen",
+    "Bodensee",
+    "Rheinfall bei Schaffhausen",
+    "Basel",
+    "Oberrheinische Tiefebene (Grenze zu Frankreich)",
+    "Köln",
+    "Mündung in die Nordsee (Niederlande)"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-089",
+   "typ": "ordnen",
+   "titel": "Vom Großen zum Kleinen",
+   "schritte": [
+    "Kontinent",
+    "Staat",
+    "Bundesland",
+    "Landkreis",
+    "Gemeinde"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-090",
+   "typ": "ordnen",
+   "titel": "Wie ein Vulkan ausbricht (vereinfacht)",
+   "schritte": [
+    "Gestein schmilzt tief in der Erde zu Magma.",
+    "Magma sammelt sich in einer Magmakammer.",
+    "Der Druck in der Kammer steigt.",
+    "Magma steigt durch den Schlot nach oben.",
+    "Lava, Asche und Gase treten aus."
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-091",
+   "typ": "ordnen",
+   "titel": "Höhe der Berge (vom niedrigsten zum höchsten)",
+   "schritte": [
+    "Feldberg (Schwarzwald)",
+    "Zugspitze (Alpen)",
+    "Mont Blanc (Alpen)",
+    "Kilimandscharo (Afrika)",
+    "Mount Everest (Himalaya)"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-092",
+   "typ": "ordnen",
+   "titel": "Wasser auf dem Weg ins Meer",
+   "schritte": [
+    "Regen fällt im Gebirge",
+    "Quelle",
+    "Bach",
+    "Fluss",
+    "Strom",
+    "Mündung ins Meer"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-093",
+   "typ": "sortieren",
+   "titel": "Welcher Kontinent?",
+   "gruppen": [
+    {
+     "name": "Europa",
+     "items": [
+      "Frankreich",
+      "Polen",
+      "Norwegen"
+     ]
+    },
+    {
+     "name": "Afrika",
+     "items": [
+      "Ägypten",
+      "Kenia",
+      "Nigeria"
+     ]
+    },
+    {
+     "name": "Asien",
+     "items": [
+      "Japan",
+      "Indien",
+      "China"
+     ]
+    },
+    {
+     "name": "Südamerika",
+     "items": [
+      "Brasilien",
+      "Argentinien",
+      "Peru"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-094",
+   "typ": "sortieren",
+   "titel": "Gebirge oder Fluss?",
+   "gruppen": [
+    {
+     "name": "Gebirge",
+     "items": [
+      "Alpen",
+      "Schwarzwald",
+      "Schwäbische Alb",
+      "Himalaya"
+     ]
+    },
+    {
+     "name": "Fluss",
+     "items": [
+      "Neckar",
+      "Donau",
+      "Nil",
+      "Amazonas"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-095",
+   "typ": "sortieren",
+   "titel": "Land oder Hauptstadt?",
+   "gruppen": [
+    {
+     "name": "Land",
+     "items": [
+      "Frankreich",
+      "Österreich",
+      "Tschechien",
+      "Ungarn"
+     ]
+    },
+    {
+     "name": "Hauptstadt",
+     "items": [
+      "Paris",
+      "Wien",
+      "Prag",
+      "Budapest"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-096",
+   "typ": "sortieren",
+   "titel": "Wetter oder Klima?",
+   "gruppen": [
+    {
+     "name": "Wetter",
+     "items": [
+      "Heute regnet es in Ulm.",
+      "Morgen wird es sonnig."
+     ]
+    },
+    {
+     "name": "Klima",
+     "items": [
+      "In der Sahara ist es das ganze Jahr trocken.",
+      "In Deutschland ist es meist gemäßigt."
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-097",
+   "typ": "sortieren",
+   "titel": "Naturkraft oder Mensch?",
+   "gruppen": [
+    {
+     "name": "Naturkraft",
+     "items": [
+      "Erosion",
+      "Vulkanausbruch",
+      "Erdbeben"
+     ]
+    },
+    {
+     "name": "Mensch",
+     "items": [
+      "Abholzung",
+      "Straßenbau",
+      "Verstädterung"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-098",
+   "typ": "sortieren",
+   "titel": "Wirtschaftsbereiche",
+   "gruppen": [
+    {
+     "name": "Landwirtschaft",
+     "items": [
+      "Ackerbau",
+      "Viehzucht",
+      "Weinbau"
+     ]
+    },
+    {
+     "name": "Industrie",
+     "items": [
+      "Autobau",
+      "Maschinenbau",
+      "Chemiewerk"
+     ]
+    },
+    {
+     "name": "Dienstleistung",
+     "items": [
+      "Tourismus",
+      "Handel",
+      "Bank"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-099",
+   "typ": "thema",
+   "titel": "Baden-Württemberg",
+   "stichworte": [
+    "Stuttgart",
+    "Schwarzwald",
+    "Bodensee",
+    "Rhein",
+    "Neckar",
+    "Schwäbische Alb"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-100",
+   "typ": "thema",
+   "titel": "Die Alpen",
+   "stichworte": [
+    "Gebirge",
+    "Gletscher",
+    "Tourismus",
+    "Almwirtschaft",
+    "Lawinen"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-101",
+   "typ": "thema",
+   "titel": "Der tropische Regenwald",
+   "stichworte": [
+    "Äquator",
+    "Stockwerkbau",
+    "Artenvielfalt",
+    "Abholzung",
+    "Schutz"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-102",
+   "typ": "thema",
+   "titel": "Vulkane",
+   "stichworte": [
+    "Magma",
+    "Lava",
+    "Plattengrenze",
+    "Ausbruch",
+    "Ätna"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-103",
+   "typ": "thema",
+   "titel": "Die Wüste",
+   "stichworte": [
+    "Sahara",
+    "Oase",
+    "Trockenheit",
+    "Anpassung",
+    "Temperaturunterschiede"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-104",
+   "typ": "thema",
+   "titel": "Ein europäisches Land",
+   "stichworte": [
+    "Hauptstadt",
+    "Lage",
+    "Sprache",
+    "Landschaft",
+    "Sehenswürdigkeiten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-105",
+   "typ": "diskussion",
+   "frage": "Sollten Ferienflüge teurer werden, um das Klima zu schützen?",
+   "impulse": [
+    "Klimaschutz",
+    "Urlaub für alle",
+    "Bahn als Alternative"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-106",
+   "typ": "diskussion",
+   "frage": "Stadt oder Land – wo lebt es sich besser?",
+   "impulse": [
+    "Wege und Verkehr",
+    "Natur",
+    "Freizeitangebote",
+    "Wohnkosten"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-107",
+   "typ": "diskussion",
+   "frage": "Darf man im Regenwald Bäume fällen, um Felder anzulegen?",
+   "impulse": [
+    "Menschen brauchen Nahrung und Arbeit",
+    "Artenvielfalt",
+    "Klima"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-108",
+   "typ": "diskussion",
+   "frage": "Ist Tourismus gut oder schlecht für ein Urlaubsgebiet?",
+   "impulse": [
+    "Arbeitsplätze",
+    "Verkehr und Müll",
+    "Natur"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "geo-109",
+   "typ": "diskussion",
+   "frage": "Was kann unsere Gemeinde tun, damit weniger Autos fahren?",
+   "impulse": [
+    "Busse und Bahnen",
+    "Radwege",
+    "Einkaufen in der Nähe"
+   ],
+   "stufen": [
+    5,
+    10
+   ]
+  }
+ ]
+}

@@ -51,7 +51,7 @@ registriere({
     return {
       aufgabe: {
         auftrag: klein
-          ? 'Lies den Text leise. Dann lies ihn deinem Nachbarn vor. Beantworte die Fragen.'
+          ? 'Lies den Text leise. Dann lies ihn der Person neben dir vor. Beantworte die Fragen.'
           : `Lies den ${t!.art === 'Sachtext' ? 'Sachtext' : 'Text'} aufmerksam. Beantworte dann die Fragen in ganzen Sätzen in deinem Heft.`,
         inhalt,
       },
@@ -83,7 +83,7 @@ registriere({
     return {
       aufgabe: {
         auftrag: 'Lies jeden Satz genau. Male zu jedem Satz ein Bild in dein Heft.',
-        sicherung: 'Zeige deinem Nachbarn deine Bilder. Passt alles zum Satz?',
+        sicherung: 'Zeige der Person neben dir deine Bilder. Passt alles zum Satz?',
         zusatz: 'Fertig? Schreibe einen eigenen Satz und male ihn auch.',
         inhalt: [{ t: 'liste', nummeriert: true, items: s.map((x) => x.satz) }],
       },

@@ -1,0 +1,1388 @@
+{
+ "id": "physik.wissen",
+ "titel": "Physik: Wissen",
+ "fach": "physik",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "nurTheorie": true,
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "ph-001",
+   "typ": "begriff",
+   "begriff": "Kraft",
+   "erklaerung": "Ursache dafür, dass ein Körper seine Bewegung oder Form ändert; Einheit Newton.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-002",
+   "typ": "begriff",
+   "begriff": "Masse",
+   "erklaerung": "Wie schwer und träge ein Körper ist; Einheit Kilogramm.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-003",
+   "typ": "begriff",
+   "begriff": "Gewichtskraft",
+   "erklaerung": "Kraft, mit der die Erde einen Körper anzieht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-004",
+   "typ": "begriff",
+   "begriff": "Geschwindigkeit",
+   "erklaerung": "Zurückgelegter Weg geteilt durch die benötigte Zeit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-005",
+   "typ": "begriff",
+   "begriff": "Beschleunigung",
+   "erklaerung": "Änderung der Geschwindigkeit pro Zeit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-006",
+   "typ": "begriff",
+   "begriff": "Reibung",
+   "erklaerung": "Kraft, die einer Bewegung entgegenwirkt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-007",
+   "typ": "begriff",
+   "begriff": "Energie",
+   "erklaerung": "Fähigkeit, Arbeit zu verrichten; Einheit Joule.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-008",
+   "typ": "begriff",
+   "begriff": "Energieerhaltung",
+   "erklaerung": "Energie geht nicht verloren, sie wird nur umgewandelt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-009",
+   "typ": "begriff",
+   "begriff": "Leistung",
+   "erklaerung": "Verrichtete Arbeit pro Zeit; Einheit Watt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-010",
+   "typ": "begriff",
+   "begriff": "Hebel",
+   "erklaerung": "Starre Stange, die sich um einen Drehpunkt dreht und Kräfte verändert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-011",
+   "typ": "begriff",
+   "begriff": "Druck",
+   "erklaerung": "Kraft pro Fläche; Einheit Pascal.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-012",
+   "typ": "begriff",
+   "begriff": "Dichte",
+   "erklaerung": "Masse pro Volumen eines Stoffes.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-013",
+   "typ": "begriff",
+   "begriff": "Auftrieb",
+   "erklaerung": "Nach oben gerichtete Kraft in Flüssigkeiten und Gasen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-014",
+   "typ": "begriff",
+   "begriff": "Elektrische Spannung",
+   "erklaerung": "Antrieb für den elektrischen Strom; Einheit Volt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-015",
+   "typ": "begriff",
+   "begriff": "Elektrische Stromstärke",
+   "erklaerung": "Wie viel Ladung pro Sekunde fließt; Einheit Ampere.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-016",
+   "typ": "begriff",
+   "begriff": "Elektrischer Widerstand",
+   "erklaerung": "Wie stark ein Bauteil den Strom hemmt; Einheit Ohm.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-017",
+   "typ": "begriff",
+   "begriff": "Reihenschaltung",
+   "erklaerung": "Bauteile liegen hintereinander in einem einzigen Stromkreis.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-018",
+   "typ": "begriff",
+   "begriff": "Parallelschaltung",
+   "erklaerung": "Bauteile liegen in verschiedenen Zweigen nebeneinander.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-019",
+   "typ": "begriff",
+   "begriff": "Kurzschluss",
+   "erklaerung": "Strom fließt ohne Verbraucher fast ungehindert; gefährlich.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-020",
+   "typ": "begriff",
+   "begriff": "Sicherung",
+   "erklaerung": "Bauteil, das den Stromkreis bei zu großer Stromstärke unterbricht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-021",
+   "typ": "begriff",
+   "begriff": "Reflexion",
+   "erklaerung": "Licht wird an einer Oberfläche zurückgeworfen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-022",
+   "typ": "begriff",
+   "begriff": "Brechung",
+   "erklaerung": "Licht ändert beim Übergang in einen anderen Stoff seine Richtung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-023",
+   "typ": "begriff",
+   "begriff": "Sammellinse",
+   "erklaerung": "Linse, die Lichtstrahlen in einem Brennpunkt bündelt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-024",
+   "typ": "begriff",
+   "begriff": "Schall",
+   "erklaerung": "Schwingungen, die sich zum Beispiel in Luft ausbreiten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-025",
+   "typ": "begriff",
+   "begriff": "Frequenz",
+   "erklaerung": "Anzahl der Schwingungen pro Sekunde; Einheit Hertz.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-026",
+   "typ": "begriff",
+   "begriff": "Temperatur",
+   "erklaerung": "Maß dafür, wie warm oder kalt ein Körper ist.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-027",
+   "typ": "begriff",
+   "begriff": "Wärmeleitung",
+   "erklaerung": "Wärme wird innerhalb eines Stoffes weitergegeben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-028",
+   "typ": "begriff",
+   "begriff": "Radioaktivität",
+   "erklaerung": "Atomkerne zerfallen und senden dabei Strahlung aus.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-029",
+   "typ": "quiz",
+   "frage": "In welcher Einheit misst man Kräfte?",
+   "antwort": "Newton",
+   "falsch": [
+    "Kilogramm",
+    "Watt"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-030",
+   "typ": "quiz",
+   "frage": "In welcher Einheit misst man die elektrische Spannung?",
+   "antwort": "Volt",
+   "falsch": [
+    "Ampere",
+    "Ohm"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-031",
+   "typ": "quiz",
+   "frage": "In welcher Einheit misst man die Stromstärke?",
+   "antwort": "Ampere",
+   "falsch": [
+    "Volt",
+    "Joule"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-032",
+   "typ": "quiz",
+   "frage": "In welcher Einheit misst man den elektrischen Widerstand?",
+   "antwort": "Ohm",
+   "falsch": [
+    "Watt",
+    "Hertz"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-033",
+   "typ": "quiz",
+   "frage": "In welcher Einheit misst man Energie?",
+   "antwort": "Joule",
+   "falsch": [
+    "Newton",
+    "Pascal"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-034",
+   "typ": "quiz",
+   "frage": "In welcher Einheit misst man die Leistung?",
+   "antwort": "Watt",
+   "falsch": [
+    "Volt",
+    "Meter"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-035",
+   "typ": "quiz",
+   "frage": "Wie lautet die Formel für die Geschwindigkeit?",
+   "antwort": "v = s : t",
+   "falsch": [
+    "v = t : s",
+    "v = s · t"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-036",
+   "typ": "quiz",
+   "frage": "Ein Auto fährt 100 km in 2 Stunden. Wie schnell ist es im Durchschnitt?",
+   "antwort": "50 km/h",
+   "falsch": [
+    "200 km/h",
+    "102 km/h"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-037",
+   "typ": "quiz",
+   "frage": "Wie groß ist die Lichtgeschwindigkeit ungefähr?",
+   "antwort": "300 000 km pro Sekunde",
+   "falsch": [
+    "300 km pro Stunde",
+    "3 000 km pro Sekunde"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-038",
+   "typ": "quiz",
+   "frage": "Wie schnell breitet sich Schall in Luft ungefähr aus?",
+   "antwort": "etwa 340 m pro Sekunde",
+   "falsch": [
+    "etwa 3 m pro Sekunde",
+    "etwa 300 000 km pro Sekunde"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-039",
+   "typ": "quiz",
+   "frage": "Was passiert mit Licht an einem Spiegel?",
+   "antwort": "Es wird reflektiert.",
+   "falsch": [
+    "Es wird gebrochen.",
+    "Es verschwindet."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-040",
+   "typ": "quiz",
+   "frage": "Wie heißt der Punkt, in dem eine Sammellinse parallele Strahlen bündelt?",
+   "antwort": "Brennpunkt",
+   "falsch": [
+    "Drehpunkt",
+    "Schwerpunkt"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-041",
+   "typ": "quiz",
+   "frage": "Wie lautet das ohmsche Gesetz?",
+   "antwort": "U = R · I",
+   "falsch": [
+    "U = R : I",
+    "P = m · g"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-042",
+   "typ": "quiz",
+   "frage": "Was passiert in einer Reihenschaltung, wenn eine Lampe kaputtgeht?",
+   "antwort": "Alle Lampen gehen aus.",
+   "falsch": [
+    "Nur diese Lampe geht aus.",
+    "Die anderen leuchten heller."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-043",
+   "typ": "quiz",
+   "frage": "Wie sind die Steckdosen im Haushalt geschaltet?",
+   "antwort": "parallel",
+   "falsch": [
+    "in Reihe",
+    "gar nicht verbunden"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-044",
+   "typ": "quiz",
+   "frage": "Welche Spannung hat eine Haushaltssteckdose in Deutschland?",
+   "antwort": "230 Volt",
+   "falsch": [
+    "12 Volt",
+    "1,5 Volt"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-045",
+   "typ": "quiz",
+   "frage": "Wovon hängt die Gewichtskraft eines Körpers ab?",
+   "antwort": "von seiner Masse und dem Ortsfaktor",
+   "falsch": [
+    "nur von seiner Farbe",
+    "von seiner Temperatur"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-046",
+   "typ": "quiz",
+   "frage": "Warum schwimmt Holz auf Wasser?",
+   "antwort": "Seine Dichte ist kleiner als die von Wasser.",
+   "falsch": [
+    "Holz ist leichter als Luft.",
+    "Holz ist magnetisch."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-047",
+   "typ": "quiz",
+   "frage": "Was ist eine Energieumwandlung bei einer Glühlampe?",
+   "antwort": "elektrische Energie in Licht und Wärme",
+   "falsch": [
+    "Licht in Bewegung",
+    "Wärme in Strom"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-048",
+   "typ": "quiz",
+   "frage": "Wie heißt die Energie eines bewegten Körpers?",
+   "antwort": "Bewegungsenergie (kinetische Energie)",
+   "falsch": [
+    "Lageenergie",
+    "chemische Energie"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-049",
+   "typ": "quiz",
+   "frage": "Was gibt die Frequenz eines Tons an?",
+   "antwort": "wie hoch oder tief er klingt",
+   "falsch": [
+    "wie laut er ist",
+    "wie lange er dauert"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-050",
+   "typ": "quiz",
+   "frage": "Welche Art der Wärmeübertragung gibt es auch im leeren Weltraum?",
+   "antwort": "Wärmestrahlung",
+   "falsch": [
+    "Wärmeleitung",
+    "Wärmeströmung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-051",
+   "typ": "quiz",
+   "frage": "Bei welcher Temperatur siedet Wasser bei normalem Luftdruck?",
+   "antwort": "100 °C",
+   "falsch": [
+    "50 °C",
+    "0 °C"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-052",
+   "typ": "quiz",
+   "frage": "Wer formulierte die Bewegungsgesetze und das Gravitationsgesetz?",
+   "antwort": "Isaac Newton",
+   "falsch": [
+    "Charles Darwin",
+    "Alessandro Volta"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-053",
+   "typ": "quiz",
+   "frage": "Was schützt bei einem Fehler im Stromkreis vor einem Brand?",
+   "antwort": "die Sicherung",
+   "falsch": [
+    "der Schalter",
+    "die Lampe"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-054",
+   "typ": "quiz",
+   "frage": "Welche Strahlung kann man mit den Augen sehen?",
+   "antwort": "sichtbares Licht",
+   "falsch": [
+    "Röntgenstrahlung",
+    "Ultraschall"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-055",
+   "typ": "rf",
+   "aussage": "Kräfte misst man in Newton.",
+   "wahr": true,
+   "begruendung": "Richtig: Benannt nach Isaac Newton.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-056",
+   "typ": "rf",
+   "aussage": "Masse und Gewichtskraft sind dasselbe.",
+   "wahr": false,
+   "begruendung": "Falsch: Masse misst man in Kilogramm, Gewichtskraft in Newton; auf dem Mond ist die Gewichtskraft kleiner, die Masse gleich.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-057",
+   "typ": "rf",
+   "aussage": "Energie kann nicht verloren gehen, sie wird umgewandelt.",
+   "wahr": true,
+   "begruendung": "Richtig: Das ist der Energieerhaltungssatz.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-058",
+   "typ": "rf",
+   "aussage": "Auf dem Mond hat ein Mensch eine kleinere Masse als auf der Erde.",
+   "wahr": false,
+   "begruendung": "Falsch: Die Masse ist gleich, nur die Gewichtskraft ist kleiner.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-059",
+   "typ": "rf",
+   "aussage": "Licht breitet sich geradlinig aus.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb entstehen Schatten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-060",
+   "typ": "rf",
+   "aussage": "Schall breitet sich auch im luftleeren Raum aus.",
+   "wahr": false,
+   "begruendung": "Falsch: Schall braucht einen Stoff, zum Beispiel Luft oder Wasser.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-061",
+   "typ": "rf",
+   "aussage": "Licht ist viel schneller als Schall.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb sieht man den Blitz, bevor man den Donner hört.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-062",
+   "typ": "rf",
+   "aussage": "In einer Parallelschaltung fließt durch alle Bauteile immer derselbe Strom.",
+   "wahr": false,
+   "begruendung": "Falsch: Das gilt für die Reihenschaltung; bei der Parallelschaltung liegt an allen Zweigen dieselbe Spannung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-063",
+   "typ": "rf",
+   "aussage": "Je größer der Widerstand bei gleicher Spannung, desto kleiner die Stromstärke.",
+   "wahr": true,
+   "begruendung": "Richtig: Das folgt aus U = R · I.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-064",
+   "typ": "rf",
+   "aussage": "Kupfer ist ein Isolator.",
+   "wahr": false,
+   "begruendung": "Falsch: Kupfer ist ein sehr guter Leiter.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-065",
+   "typ": "rf",
+   "aussage": "Ein Kurzschluss kann einen Brand verursachen.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Stromstärke wird sehr groß und die Leitungen werden heiß.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-066",
+   "typ": "rf",
+   "aussage": "Mit einem längeren Hebelarm braucht man mehr Kraft.",
+   "wahr": false,
+   "begruendung": "Falsch: Mit einem längeren Hebelarm braucht man weniger Kraft.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-067",
+   "typ": "rf",
+   "aussage": "Gegenstände mit kleinerer Dichte als Wasser schwimmen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Holz oder Eis.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-068",
+   "typ": "rf",
+   "aussage": "Ein Eisenschiff kann nicht schwimmen.",
+   "wahr": false,
+   "begruendung": "Falsch: Durch den großen Hohlraum ist die mittlere Dichte des Schiffes kleiner als die von Wasser.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-069",
+   "typ": "rf",
+   "aussage": "Reibung kann Bewegungsenergie in Wärme umwandeln.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb werden Bremsen warm.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-070",
+   "typ": "rf",
+   "aussage": "Hohe Töne haben eine niedrige Frequenz.",
+   "wahr": false,
+   "begruendung": "Falsch: Hohe Töne haben eine hohe Frequenz.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-071",
+   "typ": "rf",
+   "aussage": "Ein Spiegel reflektiert Licht nach dem Reflexionsgesetz.",
+   "wahr": true,
+   "begruendung": "Richtig: Einfallswinkel = Reflexionswinkel.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-072",
+   "typ": "rf",
+   "aussage": "Weißes Licht besteht nur aus einer Farbe.",
+   "wahr": false,
+   "begruendung": "Falsch: Es besteht aus allen Regenbogenfarben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-073",
+   "typ": "rf",
+   "aussage": "Je schneller ein Körper ist, desto mehr Bewegungsenergie hat er.",
+   "wahr": true,
+   "begruendung": "Richtig: Bei gleicher Masse.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-074",
+   "typ": "rf",
+   "aussage": "Wärme fließt von selbst vom kalten zum warmen Körper.",
+   "wahr": false,
+   "begruendung": "Falsch: Wärme fließt von selbst immer vom wärmeren zum kälteren Körper.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-075",
+   "typ": "rf",
+   "aussage": "Metalle leiten Wärme gut.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb fühlt sich Metall oft kälter an als Holz.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-076",
+   "typ": "rf",
+   "aussage": "Die Spannung einer Haushaltssteckdose beträgt 12 Volt.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie beträgt in Deutschland 230 Volt – lebensgefährlich!",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-077",
+   "typ": "rf",
+   "aussage": "Sammellinsen sind in der Mitte dicker als am Rand.",
+   "wahr": true,
+   "begruendung": "Richtig: Zerstreuungslinsen sind in der Mitte dünner.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-078",
+   "typ": "rf",
+   "aussage": "Radioaktive Strahlung kann man sehen und riechen.",
+   "wahr": false,
+   "begruendung": "Falsch: Man kann sie mit den Sinnen nicht wahrnehmen, nur mit Messgeräten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-079",
+   "typ": "rf",
+   "aussage": "Leistung ist Energie pro Zeit.",
+   "wahr": true,
+   "begruendung": "Richtig: Einheit Watt (1 W = 1 J pro Sekunde).",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-080",
+   "typ": "rf",
+   "aussage": "Eine Sicherung erhöht die Stromstärke.",
+   "wahr": false,
+   "begruendung": "Falsch: Sie unterbricht den Stromkreis, wenn die Stromstärke zu groß wird.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-081",
+   "typ": "luecke",
+   "titel": "Der elektrische Stromkreis",
+   "text": "Damit Strom fließt, braucht man eine [Spannungsquelle], zum Beispiel eine Batterie, und einen [geschlossenen] Stromkreis. Die Spannung misst man in [Volt], die Stromstärke in [Ampere]. Den Zusammenhang beschreibt das [ohmsche Gesetz].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-082",
+   "typ": "luecke",
+   "titel": "Licht",
+   "text": "Licht breitet sich [geradlinig] aus. Trifft es auf einen Spiegel, wird es [reflektiert]. Geht es von Luft in Wasser über, ändert es seine Richtung; das nennt man [Brechung]. Eine [Sammellinse] bündelt Licht im Brennpunkt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-083",
+   "typ": "luecke",
+   "titel": "Kräfte",
+   "text": "Kräfte misst man in [Newton]. Eine Kraft kann die [Form] oder die [Bewegung] eines Körpers ändern. Die Kraft, mit der die Erde einen Körper anzieht, heißt [Gewichtskraft]. Die Kraft, die eine Bewegung bremst, heißt [Reibung].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-084",
+   "typ": "luecke",
+   "titel": "Energie",
+   "text": "Energie misst man in [Joule]. Sie kann nicht verloren gehen, sondern wird nur [umgewandelt]. Ein fallender Ball wandelt [Lageenergie] in [Bewegungsenergie] um. Bei jeder Umwandlung entsteht auch etwas [Wärme].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-085",
+   "typ": "luecke",
+   "titel": "Schall",
+   "text": "Schall entsteht durch [Schwingungen]. Er braucht einen Stoff wie Luft, um sich auszubreiten; im [Vakuum] gibt es keinen Schall. Die Zahl der Schwingungen pro Sekunde heißt [Frequenz] und wird in [Hertz] gemessen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-086",
+   "typ": "luecke",
+   "titel": "Schwimmen und Sinken",
+   "text": "Ob ein Körper im Wasser schwimmt, hängt von seiner [Dichte] ab. Ist sie [kleiner] als die von Wasser, schwimmt er. Die nach oben wirkende Kraft heißt [Auftrieb].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-087",
+   "typ": "ordnen",
+   "titel": "Energieumwandlung im Wasserkraftwerk",
+   "schritte": [
+    "Wasser ist im Stausee gespeichert (Lageenergie).",
+    "Das Wasser strömt nach unten (Bewegungsenergie).",
+    "Das Wasser treibt eine Turbine an.",
+    "Die Turbine dreht einen Generator.",
+    "Der Generator erzeugt elektrische Energie."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-088",
+   "typ": "ordnen",
+   "titel": "Vom Kraftwerk zur Steckdose",
+   "schritte": [
+    "Kraftwerk erzeugt elektrische Energie",
+    "Transformator erhöht die Spannung",
+    "Hochspannungsleitung transportiert die Energie",
+    "Transformator verringert die Spannung",
+    "Steckdose im Haus (230 V)"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-089",
+   "typ": "ordnen",
+   "titel": "Gewitter: was man wahrnimmt",
+   "schritte": [
+    "Ein Blitz entlädt sich.",
+    "Man sieht den Blitz.",
+    "Der Schall breitet sich mit etwa 340 m pro Sekunde aus.",
+    "Man hört den Donner."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-090",
+   "typ": "ordnen",
+   "titel": "Wellenlänge des Lichts (von lang nach kurz)",
+   "schritte": [
+    "Rot",
+    "Orange",
+    "Gelb",
+    "Grün",
+    "Blau",
+    "Violett"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-091",
+   "typ": "ordnen",
+   "titel": "Einheiten der Länge (von klein nach groß)",
+   "schritte": [
+    "Mikrometer",
+    "Millimeter",
+    "Zentimeter",
+    "Meter",
+    "Kilometer"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-092",
+   "typ": "ordnen",
+   "titel": "Ein fallender Ball (Energie)",
+   "schritte": [
+    "Der Ball liegt oben: viel Lageenergie.",
+    "Der Ball fällt: Lageenergie wird zu Bewegungsenergie.",
+    "Kurz vor dem Boden: größte Bewegungsenergie.",
+    "Aufprall: Ein Teil der Energie wird zu Wärme und Verformung."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-093",
+   "typ": "sortieren",
+   "titel": "Leiter oder Isolator?",
+   "gruppen": [
+    {
+     "name": "Leiter",
+     "items": [
+      "Kupfer",
+      "Aluminium",
+      "Graphit",
+      "Salzwasser"
+     ]
+    },
+    {
+     "name": "Isolator",
+     "items": [
+      "Glas",
+      "Porzellan",
+      "Kunststoff",
+      "trockenes Holz"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-094",
+   "typ": "sortieren",
+   "titel": "Welche Größe gehört zu Einheit und Messgerät?",
+   "gruppen": [
+    {
+     "name": "Spannung",
+     "items": [
+      "Volt",
+      "Voltmeter"
+     ]
+    },
+    {
+     "name": "Stromstärke",
+     "items": [
+      "Ampere",
+      "Amperemeter"
+     ]
+    },
+    {
+     "name": "Widerstand",
+     "items": [
+      "Ohm",
+      "Ohmmeter"
+     ]
+    },
+    {
+     "name": "Leistung",
+     "items": [
+      "Watt",
+      "Kilowatt"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-095",
+   "typ": "sortieren",
+   "titel": "Welche Energieform?",
+   "gruppen": [
+    {
+     "name": "Lageenergie",
+     "items": [
+      "Wasser im Stausee",
+      "Apfel am Baum"
+     ]
+    },
+    {
+     "name": "Bewegungsenergie",
+     "items": [
+      "fahrendes Fahrrad",
+      "Wind"
+     ]
+    },
+    {
+     "name": "chemische Energie",
+     "items": [
+      "Batterie",
+      "Nahrung",
+      "Benzin"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-096",
+   "typ": "sortieren",
+   "titel": "Wärmeleitung, Wärmeströmung oder Wärmestrahlung?",
+   "gruppen": [
+    {
+     "name": "Wärmeleitung",
+     "items": [
+      "heißer Löffelstiel im Tee",
+      "warme Herdplatte unter dem Topf"
+     ]
+    },
+    {
+     "name": "Wärmeströmung",
+     "items": [
+      "warme Luft steigt über der Heizung auf",
+      "Meeresströmungen"
+     ]
+    },
+    {
+     "name": "Wärmestrahlung",
+     "items": [
+      "Sonne wärmt die Haut",
+      "Wärme eines Lagerfeuers aus der Entfernung"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-097",
+   "typ": "sortieren",
+   "titel": "Reihen- oder Parallelschaltung?",
+   "gruppen": [
+    {
+     "name": "Reihenschaltung",
+     "items": [
+      "alte Lichterkette (eine Lampe kaputt – alle aus)",
+      "Schalter vor einer Lampe",
+      "Sicherung vor den Geräten"
+     ]
+    },
+    {
+     "name": "Parallelschaltung",
+     "items": [
+      "Steckdosen im Haus",
+      "Scheinwerfer am Auto",
+      "Deckenlampen in verschiedenen Zimmern"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-098",
+   "typ": "sortieren",
+   "titel": "Kraft, Masse oder Geschwindigkeit?",
+   "gruppen": [
+    {
+     "name": "Kraft",
+     "items": [
+      "Newton",
+      "Kraftmesser"
+     ]
+    },
+    {
+     "name": "Masse",
+     "items": [
+      "Kilogramm",
+      "Waage"
+     ]
+    },
+    {
+     "name": "Geschwindigkeit",
+     "items": [
+      "km/h",
+      "Tachometer"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-099",
+   "typ": "thema",
+   "titel": "Elektrischer Strom im Haushalt",
+   "stichworte": [
+    "230 Volt",
+    "Sicherung",
+    "Schutzleiter",
+    "Kurzschluss",
+    "Gefahren"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-100",
+   "typ": "thema",
+   "titel": "Licht und Sehen",
+   "stichworte": [
+    "Reflexion",
+    "Brechung",
+    "Linse",
+    "Auge",
+    "Farben"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-101",
+   "typ": "thema",
+   "titel": "Energie",
+   "stichworte": [
+    "Energieformen",
+    "Umwandlung",
+    "Erhaltung",
+    "Wirkungsgrad",
+    "Energiesparen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-102",
+   "typ": "thema",
+   "titel": "Kräfte im Alltag",
+   "stichworte": [
+    "Gewichtskraft",
+    "Reibung",
+    "Hebel",
+    "Newton",
+    "Bremsen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-103",
+   "typ": "thema",
+   "titel": "Schall",
+   "stichworte": [
+    "Schwingung",
+    "Frequenz",
+    "Lautstärke",
+    "Lärmschutz",
+    "Echo"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "ph-104",
+   "typ": "thema",
+   "titel": "Erneuerbare Energien",
+   "stichworte": [
+    "Sonne",
+    "Wind",
+    "Wasser",
+    "Biomasse",
+    "Erdwärme"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

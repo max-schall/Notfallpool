@@ -58,6 +58,12 @@ const SACH: Vorlage = {
   ],
 };
 
+/** Sachfächer Kl. 1–2: mit Bewegungspause */
+const SACH_KLEIN: Vorlage = {
+  45: [s(['einstieg', 'spiel'], 10), s(['uebung', 'spiel'], 10), bewegung(5), s(['anwendung', 'lesen'], 10), s(['schreiben', 'diskussion'], 10)],
+  90: [s(['einstieg', 'spiel'], 15), s(['uebung', 'spiel'], 20), bewegung(5), s(['anwendung', 'lesen'], 25), s(['schreiben', 'diskussion'], 25)],
+};
+
 export function vorlageFuer(fach: string, stufe: number): Vorlage {
   const klein = stufe <= 2;
   switch (fach) {
@@ -69,7 +75,7 @@ export function vorlageFuer(fach: string, stufe: number): Vorlage {
     case 'franzoesisch':
       return stufe <= 4 ? SPRACHE_KLEIN : SPRACHE;
     default:
-      return SACH;
+      return klein ? SACH_KLEIN : SACH;
   }
 }
 
@@ -107,15 +113,15 @@ export function standardZusatz(g: { typ: Rolle; fach: string }, stufe: number): 
     case 'schreiben':
       return 'Schnell fertig? Lies deinen Text noch einmal langsam und verbessere Fehler.';
     case 'lesen':
-      return 'Schnell fertig? Schreibe eine eigene Frage zum Text und tausche sie mit deinem Nachbarn.';
+      return 'Schnell fertig? Schreibe eine eigene Frage zum Text und tausche sie mit der Person neben dir.';
     case 'bewegung':
     case 'diskussion':
       return '';
     case 'knobel':
-      return 'Schnell fertig? Erfinde selbst so ein Rätsel für deinen Nachbarn.';
+      return 'Schnell fertig? Erfinde selbst so ein Rätsel für die Person neben dir.';
     default:
       return g.fach === 'mathe'
-        ? 'Schnell fertig? Denke dir zwei eigene Aufgaben aus und tausche mit deinem Nachbarn.'
-        : 'Schnell fertig? Schreibe drei eigene Beispiele dazu und tausche mit deinem Nachbarn.';
+        ? 'Schnell fertig? Denke dir zwei eigene Aufgaben aus und tausche mit der Person neben dir.'
+        : 'Schnell fertig? Schreibe drei eigene Beispiele dazu und tausche mit der Person neben dir.';
   }
 }

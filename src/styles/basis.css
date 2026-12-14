@@ -251,7 +251,7 @@ a.kachel:hover {
 .leiste {
   flex: none;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 10px 14px;
   padding: 8px 14px;
@@ -260,9 +260,20 @@ a.kachel:hover {
   position: relative;
   z-index: 5;
 }
-.leiste-titel {
+.leiste > * {
+  flex: none;
+}
+.leiste > .abstand {
+  flex: 1 1 0;
+}
+.leiste > .leiste-titel {
+  flex: 0 1 auto;
+  min-width: 0;
   font-size: 26px;
   margin: 0 8px 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .hinweis {
   position: relative;

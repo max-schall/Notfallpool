@@ -1,7 +1,7 @@
-import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { BankKopf, ITEM_SCHEMATA } from '../src/schema/banken';
+import { BankKopf, ITEM_SCHEMATA, NUR_THEORIE } from '../src/schema/banken';
 
 const WURZEL = join(__dirname, '..', 'content');
 
@@ -56,4 +56,33 @@ describe('Englisch-Grammatik: Themen und Sätze passen zusammen', () => {
     }
     for (const x of b.items) expect(b.themen.some((t) => t.id === x.thema), x.thema).toBe(true);
   });
+});
+
+describe('Naturwissenschaften: nur Theorie', () => {
+  /** Formulierungen, die auf praktische Versuche oder Gefahren hindeuten */
+  const VERBOTEN = [
+    /versuch(e|s)? (durch|auf)/i,
+    /führ(e|t) (den|einen|das) .*durch/i,
+    /\bexperimentier/i,
+    /anzünden|zünde\b|zündet\b|streichh/i,
+    /\berhitze\b|\berhitzt (ihr|es|das)\b/i,
+    /bunsenbrenner|teelicht|kerze anz/i,
+    /probier(e|t) (es )?(selbst )?aus/i,
+    /\bmisch(e|t) (die|das|zwei)/i,
+    /\bbaue? .*nach\b/i,
+    /\bschneide\b|\bmesser\b/i,
+  ];
+  for (const fach of NUR_THEORIE) {
+    const p = join(WURZEL, fach, 'wissen.json');
+    it(`${fach}: "nurTheorie": true und keine Versuchsanleitungen`, () => {
+      if (!existsSync(p)) return;
+      const roh = readFileSync(p, 'utf8');
+      const b = JSON.parse(roh) as { nurTheorie?: boolean };
+      expect(b.nurTheorie, `${fach}: nurTheorie fehlt`).toBe(true);
+      for (const v of VERBOTEN) {
+        const m = roh.match(v);
+        expect(m, `${fach}: verdächtige Formulierung „${m?.[0]}“`).toBeNull();
+      }
+    });
+  }
 });

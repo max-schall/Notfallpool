@@ -17,12 +17,53 @@ export const BankKopf = z.strictObject({
   quelle: Text.optional(),
   hinweis: Text.optional(),
   items: z.array(z.looseObject({ id: z.string().min(1) })).min(1),
+  /** Naturwissenschaften: nur Theorie, keine Experimente (Pflicht für diese Fächer, s. Test) */
+  nurTheorie: z.literal(true).optional(),
   /** optionale Zusatzliste, z. B. Grammatik-Themen mit Regelkasten */
   themen: z.array(z.strictObject({ id: z.string().min(1), titel: Text, regel: Text, stufen: Stufen })).optional(),
 });
 
 const item = <T extends z.ZodRawShape>(shape: T) => z.strictObject({ id: z.string().min(1), ...shape });
 const mitStufen = <T extends z.ZodRawShape>(shape: T) => item({ ...shape, stufen: Stufen });
+
+const WissensItem = z.discriminatedUnion('typ', [
+  mitStufen({ typ: z.literal('begriff'), begriff: Text, erklaerung: Text }),
+  mitStufen({ typ: z.literal('quiz'), frage: Text, antwort: Text, falsch: z.array(Text).min(1).max(3).optional() }),
+  mitStufen({ typ: z.literal('rf'), aussage: Text, wahr: z.boolean(), begruendung: Text.regex(/^(Richtig|Falsch)\b/) }),
+  mitStufen({ typ: z.literal('luecke'), titel: Text, text: Text.regex(/\[[^\]]+\]/) }),
+  mitStufen({ typ: z.literal('ordnen'), titel: Text, auftrag: Text.optional(), schritte: z.array(Text).min(3).max(8) }),
+  mitStufen({
+    typ: z.literal('sortieren'),
+    titel: Text,
+    gruppen: z.array(z.strictObject({ name: Text, items: z.array(Text).min(2) })).min(2).max(4),
+  }),
+  mitStufen({ typ: z.literal('thema'), titel: Text, stichworte: z.array(Text).min(3) }),
+  mitStufen({ typ: z.literal('diskussion'), frage: Text, impulse: z.array(Text).min(2) }),
+]);
+
+/** Fächer mit gemeinsamer Wissensbank (content/<fach>/wissen.json) */
+export const WISSENS_FAECHER = [
+  'sachunterricht',
+  'bnt',
+  'biologie',
+  'chemie',
+  'physik',
+  'technik',
+  'geographie',
+  'geschichte',
+  'gemeinschaftskunde',
+  'wbs',
+  'informatik',
+  'aes',
+  'musik',
+  'kunst_werken',
+  'bildende_kunst',
+  'religion_ethik',
+  'sport',
+  'franzoesisch',
+];
+/** Diese Fächer dürfen nur Theorie enthalten (keine Versuche, keine Praxisanleitungen). */
+export const NUR_THEORIE = ['sachunterricht', 'bnt', 'biologie', 'chemie', 'physik', 'technik', 'aes'];
 
 export const ITEM_SCHEMATA: Record<string, z.ZodType> = {
   'gemeinsam.namen': item({ name: Text }),
@@ -102,4 +143,5 @@ export const ITEM_SCHEMATA: Record<string, z.ZodType> = {
   'englisch.sprechfragen': mitStufen({ frage: Text.regex(/\?$/) }),
   'englisch.rollenspiele': mitStufen({ situation: Text, rollen: z.array(Text).length(2), redemittel: z.array(Text).min(3) }),
   'englisch.kommandos': mitStufen({ en: Text, de: Text }),
+  ...Object.fromEntries(WISSENS_FAECHER.map((f) => [`${f}.wissen`, WissensItem])),
 };

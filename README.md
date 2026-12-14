@@ -17,7 +17,7 @@ Klasse und Fach antippen – die Stunde (45 oder 90 Minuten) erscheint sofort mi
 3–5 Blöcken, jeder mit Arbeitsauftrag, Zeit und Ergebnissicherung. Mit **→ / ←**
 (oder Presenter-Fernbedienung) blättern Sie durch die Blöcke, **T** startet den
 Timer, **L** blendet die Lösung ein und aus. **N** erzeugt eine ganz neue
-Stunde, **F** schaltet Vollbild ein; „So läuft die Stunde“ oben rechts erklärt
+Stunde, **F** schaltet Vollbild ein; „Ablauf“ oben rechts erklärt
 den Ablauf in drei Sätzen. Wer die Klasse (z. B. „7b“) einträgt, bekommt beim
 nächsten Mal andere Aufgaben, und der Code unten rechts (z. B. `4F2A-3`) holt
 genau diese Stunde jederzeit wieder.
@@ -135,8 +135,23 @@ registriere({
 ```
 
 Zufall immer über `rng` (nie `Math.random`), damit der Code unten rechts die
-Stunde exakt wiederherstellt. Mathe-Generatoren geben zusätzlich `pruefung`
-zurück; der Test rechnet jede Lösung unabhängig nach.
+Stunde exakt wiederherstellt. Mathe-Generatoren (und einige Sach-Generatoren wie
+Klimadiagramm oder Binärzahlen) geben zusätzlich `pruefung` zurück; der Test
+rechnet jede Lösung unabhängig nach.
+
+**Ein Sach- oder Nebenfach ergänzen:** Für Fächer ohne eigene Rechen-Generatoren
+genügt eine Wissensbank `content/<fach>/wissen.json` mit Einträgen der Typen
+`begriff`, `quiz`, `rf` (richtig/falsch), `luecke`, `ordnen`, `sortieren`,
+`thema` und `diskussion`. Eingetragen wird sie in
+`src/generatoren/sach/faecher.ts`; daraus entstehen automatisch die passenden
+Aufgabenformate. Ein Format erscheint nur für Klassenstufen, in denen die Bank
+für fünf Stunden ohne Wiederholung reicht. Naturwissenschaftliche Banken tragen
+`"nurTheorie": true`; ein Test lehnt dort Versuchs- und Experimentieranleitungen ab.
+
+```json
+{ "id": "bio-101", "typ": "rf", "aussage": "Pilze gehören zu den Pflanzen.", "wahr": false,
+  "begruendung": "Falsch: Pilze bilden ein eigenes Reich.", "stufen": [7, 10] }
+```
 
 ---
 

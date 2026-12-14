@@ -1,0 +1,1460 @@
+{
+ "id": "wbs.wissen",
+ "titel": "Wirtschaft / Berufs- und Studienorientierung: Wissen",
+ "fach": "wbs",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "wbs-001",
+   "typ": "begriff",
+   "begriff": "Bedürfnis",
+   "erklaerung": "Wunsch, einen Mangel zu beseitigen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-002",
+   "typ": "begriff",
+   "begriff": "Grundbedürfnis",
+   "erklaerung": "Lebensnotwendiges Bedürfnis wie Essen, Trinken, Wohnen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-003",
+   "typ": "begriff",
+   "begriff": "Luxusbedürfnis",
+   "erklaerung": "Wunsch nach etwas, das man nicht unbedingt braucht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-004",
+   "typ": "begriff",
+   "begriff": "Gut",
+   "erklaerung": "Mittel, das Bedürfnisse befriedigt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-005",
+   "typ": "begriff",
+   "begriff": "Knappheit",
+   "erklaerung": "Güter sind begrenzt, die Wünsche aber nicht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-006",
+   "typ": "begriff",
+   "begriff": "Markt",
+   "erklaerung": "Ort, an dem Angebot und Nachfrage zusammentreffen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-007",
+   "typ": "begriff",
+   "begriff": "Angebot",
+   "erklaerung": "Menge an Waren, die verkauft werden soll.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-008",
+   "typ": "begriff",
+   "begriff": "Nachfrage",
+   "erklaerung": "Menge an Waren, die gekauft werden soll.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-009",
+   "typ": "begriff",
+   "begriff": "Preis",
+   "erklaerung": "Betrag in Geld, den man für eine Ware zahlt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-010",
+   "typ": "begriff",
+   "begriff": "Wettbewerb",
+   "erklaerung": "Konkurrenz zwischen Anbietern um Kundinnen und Kunden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-011",
+   "typ": "begriff",
+   "begriff": "Budget",
+   "erklaerung": "Geldbetrag, der für einen Zeitraum zur Verfügung steht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-012",
+   "typ": "begriff",
+   "begriff": "Haushaltsbuch",
+   "erklaerung": "Liste aller Einnahmen und Ausgaben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-013",
+   "typ": "begriff",
+   "begriff": "Einnahmen",
+   "erklaerung": "Geld, das man bekommt, zum Beispiel Taschengeld oder Lohn.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-014",
+   "typ": "begriff",
+   "begriff": "Ausgaben",
+   "erklaerung": "Geld, das man ausgibt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-015",
+   "typ": "begriff",
+   "begriff": "Sparen",
+   "erklaerung": "Geld zurücklegen statt es auszugeben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-016",
+   "typ": "begriff",
+   "begriff": "Zinsen",
+   "erklaerung": "Preis für geliehenes Geld.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-017",
+   "typ": "begriff",
+   "begriff": "Kredit",
+   "erklaerung": "Geld, das man leiht und mit Zinsen zurückzahlen muss.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-018",
+   "typ": "begriff",
+   "begriff": "Schulden",
+   "erklaerung": "Geld, das man anderen noch zurückzahlen muss.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-019",
+   "typ": "begriff",
+   "begriff": "Girokonto",
+   "erklaerung": "Bankkonto für den täglichen Zahlungsverkehr.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-020",
+   "typ": "begriff",
+   "begriff": "Brutto",
+   "erklaerung": "Lohn vor Abzug von Steuern und Sozialabgaben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-021",
+   "typ": "begriff",
+   "begriff": "Netto",
+   "erklaerung": "Lohn, der nach allen Abzügen ausgezahlt wird.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-022",
+   "typ": "begriff",
+   "begriff": "Sozialversicherung",
+   "erklaerung": "Absicherung bei Krankheit, Pflege, Arbeitslosigkeit, Unfall und im Alter.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-023",
+   "typ": "begriff",
+   "begriff": "Ausbildung",
+   "erklaerung": "Berufliche Lehre in Betrieb und Berufsschule.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-024",
+   "typ": "begriff",
+   "begriff": "Duales System",
+   "erklaerung": "Ausbildung an zwei Lernorten: Betrieb und Berufsschule.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-025",
+   "typ": "begriff",
+   "begriff": "Praktikum",
+   "erklaerung": "Zeitlich begrenzte Mitarbeit, um einen Beruf kennenzulernen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-026",
+   "typ": "begriff",
+   "begriff": "Bewerbung",
+   "erklaerung": "Unterlagen, mit denen man sich um eine Stelle bemüht.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-027",
+   "typ": "begriff",
+   "begriff": "Lebenslauf",
+   "erklaerung": "Übersicht über den bisherigen schulischen und beruflichen Weg.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-028",
+   "typ": "begriff",
+   "begriff": "Verbraucherschutz",
+   "erklaerung": "Regeln und Einrichtungen, die Käuferinnen und Käufer schützen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-029",
+   "typ": "quiz",
+   "frage": "Was ist ein Grundbedürfnis?",
+   "antwort": "Essen",
+   "falsch": [
+    "eine Spielkonsole",
+    "ein Sportwagen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-030",
+   "typ": "quiz",
+   "frage": "Was passiert meist mit dem Preis, wenn die Nachfrage steigt und das Angebot gleich bleibt?",
+   "antwort": "Er steigt.",
+   "falsch": [
+    "Er sinkt.",
+    "Er bleibt immer gleich."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-031",
+   "typ": "quiz",
+   "frage": "Was passiert meist mit dem Preis, wenn das Angebot stark steigt?",
+   "antwort": "Er sinkt.",
+   "falsch": [
+    "Er steigt.",
+    "Die Ware verschwindet."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-032",
+   "typ": "quiz",
+   "frage": "Was ist ein Haushaltsbuch?",
+   "antwort": "eine Liste der Einnahmen und Ausgaben",
+   "falsch": [
+    "ein Kochbuch",
+    "ein Vertrag"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-033",
+   "typ": "quiz",
+   "frage": "Was sind Zinsen?",
+   "antwort": "der Preis für geliehenes Geld",
+   "falsch": [
+    "ein Rabatt",
+    "eine Steuer auf Lebensmittel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-034",
+   "typ": "quiz",
+   "frage": "Was ist der Unterschied zwischen brutto und netto?",
+   "antwort": "Netto ist der Betrag nach Abzügen.",
+   "falsch": [
+    "Brutto ist immer weniger.",
+    "Es gibt keinen Unterschied."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-035",
+   "typ": "quiz",
+   "frage": "Wie heißen die zwei Lernorte im dualen Ausbildungssystem?",
+   "antwort": "Betrieb und Berufsschule",
+   "falsch": [
+    "Gymnasium und Uni",
+    "Zuhause und Verein"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-036",
+   "typ": "quiz",
+   "frage": "Was gehört in eine Bewerbung?",
+   "antwort": "Anschreiben, Lebenslauf, Zeugnisse",
+   "falsch": [
+    "nur ein Foto",
+    "nur das Zeugnis der 1. Klasse"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-037",
+   "typ": "quiz",
+   "frage": "Was ist ein Girokonto?",
+   "antwort": "ein Konto für den täglichen Zahlungsverkehr",
+   "falsch": [
+    "ein Sparbuch für 30 Jahre",
+    "ein Kredit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-038",
+   "typ": "quiz",
+   "frage": "Ab welchem Alter ist man in Deutschland voll geschäftsfähig?",
+   "antwort": "ab 18 Jahren",
+   "falsch": [
+    "ab 7 Jahren",
+    "ab 14 Jahren"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-039",
+   "typ": "quiz",
+   "frage": "Was erlaubt der „Taschengeldparagraf“ Minderjährigen?",
+   "antwort": "kleine Käufe mit eigenem Taschengeld",
+   "falsch": [
+    "Kredite aufnehmen",
+    "Handyverträge abschließen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-040",
+   "typ": "quiz",
+   "frage": "Was ist eine Werbestrategie?",
+   "antwort": "ein Plan, wie ein Produkt beworben wird",
+   "falsch": [
+    "eine Steuer",
+    "ein Kassenzettel"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-041",
+   "typ": "quiz",
+   "frage": "Was zählt zur Sozialversicherung?",
+   "antwort": "Krankenversicherung",
+   "falsch": [
+    "Handyversicherung",
+    "Reiseversicherung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-042",
+   "typ": "quiz",
+   "frage": "Was ist Wettbewerb?",
+   "antwort": "Konkurrenz zwischen Anbietern",
+   "falsch": [
+    "ein Gesetz",
+    "ein Kredit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-043",
+   "typ": "quiz",
+   "frage": "Wie lange dauert eine duale Ausbildung meist?",
+   "antwort": "zwei bis dreieinhalb Jahre",
+   "falsch": [
+    "drei Monate",
+    "zehn Jahre"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-044",
+   "typ": "quiz",
+   "frage": "Was ist ein Praktikum?",
+   "antwort": "eine Zeit, um in einem Betrieb einen Beruf kennenzulernen",
+   "falsch": [
+    "eine Prüfung",
+    "ein Kredit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-045",
+   "typ": "quiz",
+   "frage": "Was bedeutet Knappheit in der Wirtschaft?",
+   "antwort": "Güter sind begrenzt, Wünsche nicht.",
+   "falsch": [
+    "Es gibt von allem zu viel.",
+    "Geld ist kostenlos."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-046",
+   "typ": "quiz",
+   "frage": "Was ist ein Impulskauf?",
+   "antwort": "ein spontaner, ungeplanter Kauf",
+   "falsch": [
+    "ein geplanter Großeinkauf",
+    "ein Kauf auf Raten"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-047",
+   "typ": "quiz",
+   "frage": "Was sind Fixkosten im Haushalt?",
+   "antwort": "regelmäßige, gleichbleibende Ausgaben wie Miete",
+   "falsch": [
+    "einmalige Geschenke",
+    "Taschengeld"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-048",
+   "typ": "quiz",
+   "frage": "Wofür steht IHK?",
+   "antwort": "Industrie- und Handelskammer",
+   "falsch": [
+    "Internationale Handelskasse",
+    "Institut für Hauswirtschaft"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-049",
+   "typ": "quiz",
+   "frage": "Was ist ein Kredit?",
+   "antwort": "geliehenes Geld, das man mit Zinsen zurückzahlt",
+   "falsch": [
+    "geschenktes Geld",
+    "ein Lohn"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-050",
+   "typ": "quiz",
+   "frage": "Woran erkennt man ein Siegel für fair gehandelte Produkte?",
+   "antwort": "an einem geprüften Fairtrade-Logo",
+   "falsch": [
+    "an einer bunten Verpackung",
+    "am hohen Preis allein"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-051",
+   "typ": "quiz",
+   "frage": "Was ist ein Arbeitsvertrag?",
+   "antwort": "eine Vereinbarung zwischen Arbeitgeber und Arbeitnehmer",
+   "falsch": [
+    "eine Bewerbung",
+    "ein Zeugnis"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-052",
+   "typ": "quiz",
+   "frage": "Was ist eine Branche?",
+   "antwort": "ein Wirtschaftszweig, z. B. Handwerk oder Handel",
+   "falsch": [
+    "eine Abteilung in der Schule",
+    "ein Werkzeug"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-053",
+   "typ": "quiz",
+   "frage": "Wer ist ein Verbraucher?",
+   "antwort": "jemand, der Waren für den eigenen Bedarf kauft",
+   "falsch": [
+    "jemand, der Waren herstellt",
+    "eine Bank"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-054",
+   "typ": "quiz",
+   "frage": "Was ist ein Ausbildungsvertrag?",
+   "antwort": "ein Vertrag zwischen Betrieb und Azubi",
+   "falsch": [
+    "ein Schulzeugnis",
+    "ein Kaufvertrag"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-055",
+   "typ": "rf",
+   "aussage": "Essen und Wohnen sind Grundbedürfnisse.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie sind lebensnotwendig.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-056",
+   "typ": "rf",
+   "aussage": "Ein neues Smartphone ist ein Grundbedürfnis.",
+   "wahr": false,
+   "begruendung": "Falsch: Es ist eher ein Kultur- oder Luxusbedürfnis.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-057",
+   "typ": "rf",
+   "aussage": "Steigt die Nachfrage bei gleichem Angebot, steigt meist der Preis.",
+   "wahr": true,
+   "begruendung": "Richtig: Das Gut wird knapper.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-058",
+   "typ": "rf",
+   "aussage": "Netto ist mehr als brutto.",
+   "wahr": false,
+   "begruendung": "Falsch: Netto ist der Betrag nach Abzug von Steuern und Sozialabgaben, also weniger.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-059",
+   "typ": "rf",
+   "aussage": "In der dualen Ausbildung lernt man im Betrieb und in der Berufsschule.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb heißt sie dual.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-060",
+   "typ": "rf",
+   "aussage": "Für eine Ausbildung braucht man immer das Abitur.",
+   "wahr": false,
+   "begruendung": "Falsch: Für viele Ausbildungen reicht ein Haupt- oder Realschulabschluss.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-061",
+   "typ": "rf",
+   "aussage": "Bei einem Kredit muss man Zinsen zahlen.",
+   "wahr": true,
+   "begruendung": "Richtig: Man zahlt mehr zurück, als man geliehen hat.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-062",
+   "typ": "rf",
+   "aussage": "Schulden verschwinden nach einem Jahr von selbst.",
+   "wahr": false,
+   "begruendung": "Falsch: Schulden müssen zurückgezahlt werden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-063",
+   "typ": "rf",
+   "aussage": "Ein Haushaltsbuch hilft, den Überblick über das Geld zu behalten.",
+   "wahr": true,
+   "begruendung": "Richtig: Man sieht, wofür man wie viel ausgibt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-064",
+   "typ": "rf",
+   "aussage": "Werbung informiert immer neutral über ein Produkt.",
+   "wahr": false,
+   "begruendung": "Falsch: Werbung will zum Kauf anregen und zeigt vor allem Vorteile.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-065",
+   "typ": "rf",
+   "aussage": "Minderjährige können mit ihrem Taschengeld kleine Käufe tätigen.",
+   "wahr": true,
+   "begruendung": "Richtig: Das regelt der sogenannte Taschengeldparagraf.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-066",
+   "typ": "rf",
+   "aussage": "Mit 12 Jahren darf man allein einen Handyvertrag abschließen.",
+   "wahr": false,
+   "begruendung": "Falsch: Dafür braucht man als Minderjähriger die Zustimmung der Eltern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-067",
+   "typ": "rf",
+   "aussage": "Ein Praktikum hilft bei der Berufswahl.",
+   "wahr": true,
+   "begruendung": "Richtig: Man lernt Tätigkeiten und Betriebe kennen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-068",
+   "typ": "rf",
+   "aussage": "Ein Lebenslauf enthält nur Hobbys.",
+   "wahr": false,
+   "begruendung": "Falsch: Er enthält vor allem Schulbildung, Praktika und Kenntnisse.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-069",
+   "typ": "rf",
+   "aussage": "Zur Sozialversicherung gehört die Krankenversicherung.",
+   "wahr": true,
+   "begruendung": "Richtig: Außerdem Renten-, Arbeitslosen-, Pflege- und Unfallversicherung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-070",
+   "typ": "rf",
+   "aussage": "Wettbewerb führt immer zu höheren Preisen.",
+   "wahr": false,
+   "begruendung": "Falsch: Wettbewerb kann Preise senken und die Qualität verbessern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-071",
+   "typ": "rf",
+   "aussage": "Fixkosten fallen regelmäßig in gleicher Höhe an.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Miete oder Versicherungen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-072",
+   "typ": "rf",
+   "aussage": "Ein Impulskauf ist immer gut geplant.",
+   "wahr": false,
+   "begruendung": "Falsch: Ein Impulskauf ist spontan und ungeplant.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-073",
+   "typ": "rf",
+   "aussage": "Siegel können beim nachhaltigen Einkaufen helfen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel Bio- oder Fairtrade-Siegel.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-074",
+   "typ": "rf",
+   "aussage": "Güter sind unbegrenzt vorhanden.",
+   "wahr": false,
+   "begruendung": "Falsch: Güter sind knapp, deshalb muss man wirtschaften.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-075",
+   "typ": "rf",
+   "aussage": "Der Preis entsteht auf dem Markt durch Angebot und Nachfrage.",
+   "wahr": true,
+   "begruendung": "Richtig: Er gleicht beide aus.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-076",
+   "typ": "rf",
+   "aussage": "Wer spart, gibt sein ganzes Geld sofort aus.",
+   "wahr": false,
+   "begruendung": "Falsch: Sparen bedeutet, Geld zurückzulegen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-077",
+   "typ": "rf",
+   "aussage": "In einer Bewerbung sollte man auf Rechtschreibung achten.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie ist die erste Arbeitsprobe.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-078",
+   "typ": "rf",
+   "aussage": "Verbraucherschutz bedeutet, dass Läden keine Regeln haben.",
+   "wahr": false,
+   "begruendung": "Falsch: Verbraucherschutz schützt Käuferinnen und Käufer, zum Beispiel durch Rückgaberechte.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-079",
+   "typ": "rf",
+   "aussage": "Viele Berufe kann man auf verschiedenen Wegen erreichen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel über Ausbildung oder Studium.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-080",
+   "typ": "rf",
+   "aussage": "Eine Ausbildung ist unbezahlt.",
+   "wahr": false,
+   "begruendung": "Falsch: Auszubildende erhalten eine Ausbildungsvergütung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-081",
+   "typ": "luecke",
+   "titel": "Markt und Preis",
+   "text": "Auf dem [Markt] treffen Angebot und [Nachfrage] zusammen. Ist eine Ware sehr gefragt, aber knapp, [steigt] der Preis. Gibt es zu viel von einer Ware, [sinkt] der Preis. Zwischen den Anbietern herrscht [Wettbewerb].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-082",
+   "typ": "luecke",
+   "titel": "Mit Geld umgehen",
+   "text": "Wer den Überblick behalten will, führt ein [Haushaltsbuch]. Dort stehen alle [Einnahmen] und [Ausgaben]. Wer mehr ausgibt, als er hat, macht [Schulden]. Für geliehenes Geld zahlt man [Zinsen].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-083",
+   "typ": "luecke",
+   "titel": "Die duale Ausbildung",
+   "text": "In Deutschland lernen viele junge Menschen einen Beruf in der [dualen] Ausbildung. Sie arbeiten im [Betrieb] und besuchen die [Berufsschule]. Sie erhalten eine [Ausbildungsvergütung]. Am Ende steht eine [Prüfung].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-084",
+   "typ": "luecke",
+   "titel": "Die Bewerbung",
+   "text": "Eine Bewerbung besteht meist aus dem [Anschreiben], dem [Lebenslauf] und Kopien der [Zeugnisse]. Im Anschreiben erklärt man, warum man sich für die Stelle [interessiert].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-085",
+   "typ": "luecke",
+   "titel": "Lohn und Abzüge",
+   "text": "Der [Bruttolohn] ist der Lohn vor allen Abzügen. Davon werden [Steuern] und Beiträge zur [Sozialversicherung] abgezogen. Was übrig bleibt, ist der [Nettolohn].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-086",
+   "typ": "luecke",
+   "titel": "Bedürfnisse",
+   "text": "Lebensnotwendige Bedürfnisse wie Essen, Trinken und Wohnen heißen [Grundbedürfnisse]. Bedürfnisse wie Kino oder Bücher nennt man [Kulturbedürfnisse]. Dinge, die man nicht braucht, aber gern hätte, befriedigen [Luxusbedürfnisse]. Weil Güter [knapp] sind, muss man auswählen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-087",
+   "typ": "ordnen",
+   "titel": "Vom Wunsch zum Kauf",
+   "schritte": [
+    "Bedürfnis entsteht",
+    "Informationen sammeln und Angebote vergleichen",
+    "Budget prüfen",
+    "Entscheidung treffen",
+    "Kaufen und Kassenzettel aufbewahren"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-088",
+   "typ": "ordnen",
+   "titel": "Der Weg zum Ausbildungsplatz",
+   "schritte": [
+    "Eigene Stärken und Interessen herausfinden",
+    "Berufe erkunden und Praktikum machen",
+    "Ausbildungsplätze suchen",
+    "Bewerbung schreiben und abschicken",
+    "Vorstellungsgespräch führen",
+    "Ausbildungsvertrag unterschreiben"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-089",
+   "typ": "ordnen",
+   "titel": "Der Weg einer Jeans (vereinfacht)",
+   "schritte": [
+    "Baumwolle wird angebaut und geerntet",
+    "Die Baumwolle wird zu Garn gesponnen",
+    "Aus Garn wird Stoff gewebt und gefärbt",
+    "Die Jeans wird genäht",
+    "Die Jeans wird transportiert und verkauft"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-090",
+   "typ": "ordnen",
+   "titel": "Aufbau eines Lebenslaufs (übliche Reihenfolge)",
+   "schritte": [
+    "Persönliche Daten",
+    "Schulbildung",
+    "Praktische Erfahrungen (Praktika)",
+    "Kenntnisse (z. B. Sprachen, Computer)",
+    "Hobbys und Engagement",
+    "Ort, Datum, Unterschrift"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-091",
+   "typ": "ordnen",
+   "titel": "Ein Vorstellungsgespräch",
+   "schritte": [
+    "Pünktlich ankommen und begrüßen",
+    "Sich vorstellen",
+    "Fragen zum Lebenslauf beantworten",
+    "Eigene Fragen an den Betrieb stellen",
+    "Verabschieden und bedanken"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-092",
+   "typ": "ordnen",
+   "titel": "Vom Brutto zum Netto",
+   "schritte": [
+    "Bruttolohn",
+    "minus Lohnsteuer",
+    "minus Beiträge zur Sozialversicherung",
+    "= Nettolohn"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-093",
+   "typ": "sortieren",
+   "titel": "Welches Bedürfnis?",
+   "gruppen": [
+    {
+     "name": "Grundbedürfnis",
+     "items": [
+      "Nahrung",
+      "Kleidung",
+      "Wohnung"
+     ]
+    },
+    {
+     "name": "Kulturbedürfnis",
+     "items": [
+      "Bücher",
+      "Kino",
+      "Musikunterricht"
+     ]
+    },
+    {
+     "name": "Luxusbedürfnis",
+     "items": [
+      "Designerhandtasche",
+      "Sportwagen",
+      "Luxusreise"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-094",
+   "typ": "sortieren",
+   "titel": "Einnahme oder Ausgabe?",
+   "gruppen": [
+    {
+     "name": "Einnahme",
+     "items": [
+      "Taschengeld",
+      "Lohn",
+      "Geldgeschenk"
+     ]
+    },
+    {
+     "name": "Ausgabe",
+     "items": [
+      "Miete",
+      "Handyrechnung",
+      "Lebensmittel"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-095",
+   "typ": "sortieren",
+   "titel": "Fixe oder variable Kosten im Haushalt?",
+   "gruppen": [
+    {
+     "name": "fix",
+     "items": [
+      "Miete",
+      "Versicherung",
+      "Streaming-Abo"
+     ]
+    },
+    {
+     "name": "variabel",
+     "items": [
+      "Lebensmittel",
+      "Kleidung",
+      "Kinobesuche"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-096",
+   "typ": "sortieren",
+   "titel": "Wirtschaftssektor",
+   "gruppen": [
+    {
+     "name": "Landwirtschaft (primär)",
+     "items": [
+      "Landwirtin",
+      "Förster",
+      "Fischer"
+     ]
+    },
+    {
+     "name": "Industrie und Handwerk (sekundär)",
+     "items": [
+      "Mechatronikerin",
+      "Bäcker",
+      "Elektriker"
+     ]
+    },
+    {
+     "name": "Dienstleistung (tertiär)",
+     "items": [
+      "Pflegefachkraft",
+      "Bankkauffrau",
+      "Friseur"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-097",
+   "typ": "sortieren",
+   "titel": "Gehört in die Bewerbung oder nicht?",
+   "gruppen": [
+    {
+     "name": "gehört hinein",
+     "items": [
+      "Anschreiben",
+      "Lebenslauf",
+      "Zeugnisse"
+     ]
+    },
+    {
+     "name": "gehört nicht hinein",
+     "items": [
+      "Kontostand",
+      "Passwörter",
+      "Gesundheitsdaten"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-098",
+   "typ": "sortieren",
+   "titel": "Sozialversicherung oder private Versicherung?",
+   "gruppen": [
+    {
+     "name": "Sozialversicherung",
+     "items": [
+      "Krankenversicherung",
+      "Rentenversicherung",
+      "Arbeitslosenversicherung"
+     ]
+    },
+    {
+     "name": "private Zusatzversicherung",
+     "items": [
+      "Handyversicherung",
+      "Reiserücktrittsversicherung",
+      "Fahrradversicherung"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-099",
+   "typ": "thema",
+   "titel": "Mein Traumberuf",
+   "stichworte": [
+    "Tätigkeiten",
+    "Ausbildung",
+    "Voraussetzungen",
+    "Arbeitsort",
+    "Verdienst"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-100",
+   "typ": "thema",
+   "titel": "Umgang mit Geld",
+   "stichworte": [
+    "Taschengeld",
+    "Haushaltsbuch",
+    "Sparen",
+    "Schulden",
+    "Verträge"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-101",
+   "typ": "thema",
+   "titel": "Die duale Ausbildung",
+   "stichworte": [
+    "Betrieb",
+    "Berufsschule",
+    "Vergütung",
+    "Prüfung",
+    "Dauer"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-102",
+   "typ": "thema",
+   "titel": "Werbung",
+   "stichworte": [
+    "Zielgruppe",
+    "Botschaft",
+    "Influencer",
+    "Kaufanreiz",
+    "kritisch prüfen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-103",
+   "typ": "thema",
+   "titel": "Nachhaltig einkaufen",
+   "stichworte": [
+    "Siegel",
+    "Regionalität",
+    "Verpackung",
+    "fairer Handel",
+    "Konsum"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-104",
+   "typ": "thema",
+   "titel": "Markt und Preis",
+   "stichworte": [
+    "Angebot",
+    "Nachfrage",
+    "Wettbewerb",
+    "Preis",
+    "Knappheit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-105",
+   "typ": "diskussion",
+   "frage": "Sollten Jugendliche ab 14 ein eigenes Konto mit Karte haben?",
+   "impulse": [
+    "Umgang mit Geld lernen",
+    "Kontrolle",
+    "Schulden vermeiden"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-106",
+   "typ": "diskussion",
+   "frage": "Ausbildung oder weiter zur Schule gehen – was spricht wofür?",
+   "impulse": [
+    "eigenes Geld",
+    "Praxis",
+    "Abschluss",
+    "Interessen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-107",
+   "typ": "diskussion",
+   "frage": "Sollte Werbung für Süßigkeiten im Kinderprogramm verboten werden?",
+   "impulse": [
+    "Gesundheit",
+    "Freiheit der Unternehmen",
+    "Eltern"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-108",
+   "typ": "diskussion",
+   "frage": "Ist teure Markenkleidung ihr Geld wert?",
+   "impulse": [
+    "Qualität",
+    "Gruppendruck",
+    "Herstellung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-109",
+   "typ": "diskussion",
+   "frage": "Soll man sein Taschengeld lieber sparen oder ausgeben?",
+   "impulse": [
+    "Ziele",
+    "Freude",
+    "Notfälle"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "wbs-110",
+   "typ": "diskussion",
+   "frage": "Wäre ein Pflichtpraktikum in jedem Schuljahr sinnvoll?",
+   "impulse": [
+    "Berufsorientierung",
+    "Unterrichtszeit",
+    "Kontakte"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}

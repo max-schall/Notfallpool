@@ -58,7 +58,9 @@ export class StundenAnsicht {
     zurueck.href = `#/${route.stufe}`;
     zurueck.innerHTML = ICON.zurueck;
     zurueck.append(`Klasse ${route.stufe}`);
-    leiste.append(zurueck, el('h1', 'leiste-titel', [fach.name]));
+    const titel = el('h1', 'leiste-titel', [fach.name]);
+    titel.title = fach.name;
+    leiste.append(zurueck, titel);
 
     leiste.append(
       this.segment(
@@ -115,7 +117,7 @@ export class StundenAnsicht {
     const hinweis = el('details', 'hinweis');
     const sum = el('summary', 'knopf');
     sum.innerHTML = ICON.info;
-    sum.append('So läuft die Stunde');
+    sum.append('Ablauf');
     this.hinweisText = el('div', 'hinweis-text');
     hinweis.append(sum, this.hinweisText);
     leiste.append(el('div', 'abstand'), hinweis);

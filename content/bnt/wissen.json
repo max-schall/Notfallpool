@@ -1,0 +1,1392 @@
+{
+ "id": "bnt.wissen",
+ "titel": "BNT (Biologie, Naturphänomene, Technik): Wissen",
+ "fach": "bnt",
+ "stufen": [
+  5,
+  6
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "nurTheorie": true,
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "bnt-001",
+   "typ": "begriff",
+   "begriff": "Zelle",
+   "erklaerung": "Kleinster Baustein aller Lebewesen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-002",
+   "typ": "begriff",
+   "begriff": "Mikroskop",
+   "erklaerung": "Gerät, mit dem man sehr kleine Dinge vergrößert betrachten kann.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-003",
+   "typ": "begriff",
+   "begriff": "Fotosynthese",
+   "erklaerung": "Pflanzen stellen mit Licht aus Wasser und Kohlenstoffdioxid Zucker her.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-004",
+   "typ": "begriff",
+   "begriff": "Bestäubung",
+   "erklaerung": "Blütenstaub gelangt auf die Narbe einer Blüte.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-005",
+   "typ": "begriff",
+   "begriff": "Keimung",
+   "erklaerung": "Ein Samen beginnt zu wachsen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-006",
+   "typ": "begriff",
+   "begriff": "Wirbeltier",
+   "erklaerung": "Tier mit einer Wirbelsäule.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-007",
+   "typ": "begriff",
+   "begriff": "Wirbelloses Tier",
+   "erklaerung": "Tier ohne Wirbelsäule, zum Beispiel ein Regenwurm.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-008",
+   "typ": "begriff",
+   "begriff": "Säugetier",
+   "erklaerung": "Wirbeltier, das seine Jungen mit Milch ernährt.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-009",
+   "typ": "begriff",
+   "begriff": "Amphibie",
+   "erklaerung": "Wirbeltier, das im Wasser und an Land lebt, zum Beispiel der Frosch.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-010",
+   "typ": "begriff",
+   "begriff": "Reptil",
+   "erklaerung": "Wirbeltier mit Hornschuppen, zum Beispiel die Eidechse.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-011",
+   "typ": "begriff",
+   "begriff": "Gleichwarm",
+   "erklaerung": "Die Körpertemperatur bleibt etwa gleich, egal wie warm es draußen ist.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-012",
+   "typ": "begriff",
+   "begriff": "Wechselwarm",
+   "erklaerung": "Die Körpertemperatur hängt von der Umgebung ab.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-013",
+   "typ": "begriff",
+   "begriff": "Pflanzenfresser",
+   "erklaerung": "Tier, das sich nur von Pflanzen ernährt.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-014",
+   "typ": "begriff",
+   "begriff": "Fleischfresser",
+   "erklaerung": "Tier, das sich von anderen Tieren ernährt.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-015",
+   "typ": "begriff",
+   "begriff": "Nahrungskette",
+   "erklaerung": "Wer frisst wen? Zum Beispiel Gras – Hase – Fuchs.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-016",
+   "typ": "begriff",
+   "begriff": "Aggregatzustand",
+   "erklaerung": "Fest, flüssig oder gasförmig.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-017",
+   "typ": "begriff",
+   "begriff": "Schmelzen",
+   "erklaerung": "Ein fester Stoff wird flüssig.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-018",
+   "typ": "begriff",
+   "begriff": "Verdampfen",
+   "erklaerung": "Ein flüssiger Stoff wird gasförmig.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-019",
+   "typ": "begriff",
+   "begriff": "Kondensieren",
+   "erklaerung": "Ein gasförmiger Stoff wird flüssig.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-020",
+   "typ": "begriff",
+   "begriff": "Thermometer",
+   "erklaerung": "Messgerät für die Temperatur.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-021",
+   "typ": "begriff",
+   "begriff": "Leiter",
+   "erklaerung": "Stoff, der elektrischen Strom gut weiterleitet, zum Beispiel Kupfer.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-022",
+   "typ": "begriff",
+   "begriff": "Isolator",
+   "erklaerung": "Stoff, der elektrischen Strom nicht leitet, zum Beispiel Kunststoff.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-023",
+   "typ": "begriff",
+   "begriff": "Stromkreis",
+   "erklaerung": "Geschlossener Weg, durch den elektrischer Strom fließen kann.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-024",
+   "typ": "begriff",
+   "begriff": "Schalter",
+   "erklaerung": "Bauteil, das einen Stromkreis öffnet oder schließt.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-025",
+   "typ": "begriff",
+   "begriff": "Magnetpole",
+   "erklaerung": "Die beiden Enden eines Magneten: Nordpol und Südpol.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-026",
+   "typ": "begriff",
+   "begriff": "Skizze",
+   "erklaerung": "Einfache Zeichnung, die das Wichtigste zeigt.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-027",
+   "typ": "begriff",
+   "begriff": "Steckbrief",
+   "erklaerung": "Kurze Übersicht mit den wichtigsten Merkmalen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-028",
+   "typ": "begriff",
+   "begriff": "Lebensraum",
+   "erklaerung": "Ort, an dem ein Lebewesen lebt, zum Beispiel der Wald.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-029",
+   "typ": "quiz",
+   "frage": "Wie heißt der kleinste Baustein aller Lebewesen?",
+   "antwort": "die Zelle",
+   "falsch": [
+    "das Atom",
+    "der Muskel"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-030",
+   "typ": "quiz",
+   "frage": "Welches Tier ist ein Wirbeltier?",
+   "antwort": "die Forelle",
+   "falsch": [
+    "der Regenwurm",
+    "die Biene"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-031",
+   "typ": "quiz",
+   "frage": "Woran erkennt man ein Säugetier?",
+   "antwort": "Die Jungen trinken Milch.",
+   "falsch": [
+    "Es hat Federn.",
+    "Es legt Eier im Wasser."
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-032",
+   "typ": "quiz",
+   "frage": "Wozu gehört der Frosch?",
+   "antwort": "zu den Amphibien",
+   "falsch": [
+    "zu den Reptilien",
+    "zu den Fischen"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-033",
+   "typ": "quiz",
+   "frage": "Welche Tiere sind wechselwarm?",
+   "antwort": "Eidechsen und Frösche",
+   "falsch": [
+    "Hunde und Katzen",
+    "Amseln und Meisen"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-034",
+   "typ": "quiz",
+   "frage": "Was brauchen Pflanzen für die Fotosynthese?",
+   "antwort": "Licht, Wasser und Kohlenstoffdioxid",
+   "falsch": [
+    "nur Erde",
+    "nur Sauerstoff"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-035",
+   "typ": "quiz",
+   "frage": "Welches Gas geben Pflanzen bei der Fotosynthese ab?",
+   "antwort": "Sauerstoff",
+   "falsch": [
+    "Kohlenstoffdioxid",
+    "Stickstoff"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-036",
+   "typ": "quiz",
+   "frage": "Wie heißt der weibliche Teil der Blüte, auf dem der Blütenstaub landet?",
+   "antwort": "die Narbe",
+   "falsch": [
+    "das Staubblatt",
+    "das Kelchblatt"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-037",
+   "typ": "quiz",
+   "frage": "Wer bestäubt viele Blüten?",
+   "antwort": "Bienen und andere Insekten",
+   "falsch": [
+    "Regenwürmer",
+    "Maulwürfe"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-038",
+   "typ": "quiz",
+   "frage": "Bei welcher Temperatur schmilzt Eis?",
+   "antwort": "bei 0 °C",
+   "falsch": [
+    "bei 50 °C",
+    "bei 100 °C"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-039",
+   "typ": "quiz",
+   "frage": "Wie heißt der Übergang von gasförmig zu flüssig?",
+   "antwort": "Kondensieren",
+   "falsch": [
+    "Schmelzen",
+    "Erstarren"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-040",
+   "typ": "quiz",
+   "frage": "Welcher Stoff leitet Strom gut?",
+   "antwort": "Kupfer",
+   "falsch": [
+    "Holz",
+    "Gummi"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-041",
+   "typ": "quiz",
+   "frage": "Welcher Stoff ist ein Isolator?",
+   "antwort": "Kunststoff",
+   "falsch": [
+    "Eisen",
+    "Aluminium"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-042",
+   "typ": "quiz",
+   "frage": "Was passiert, wenn man den Schalter in einem Stromkreis öffnet?",
+   "antwort": "Der Strom fließt nicht mehr.",
+   "falsch": [
+    "Die Lampe leuchtet heller.",
+    "Die Batterie lädt sich auf."
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-043",
+   "typ": "quiz",
+   "frage": "Was passiert, wenn sich zwei Nordpole von Magneten nähern?",
+   "antwort": "Sie stoßen sich ab.",
+   "falsch": [
+    "Sie ziehen sich an.",
+    "Nichts."
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-044",
+   "typ": "quiz",
+   "frage": "Womit atmen Säugetiere?",
+   "antwort": "mit der Lunge",
+   "falsch": [
+    "mit Kiemen",
+    "mit der Haut allein"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-045",
+   "typ": "quiz",
+   "frage": "Welches Tier steht am Anfang einer Nahrungskette?",
+   "antwort": "eine Pflanze",
+   "falsch": [
+    "der Fuchs",
+    "der Adler"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-046",
+   "typ": "quiz",
+   "frage": "Was frisst ein Pflanzenfresser?",
+   "antwort": "Pflanzen",
+   "falsch": [
+    "Fleisch",
+    "Insekten"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-047",
+   "typ": "quiz",
+   "frage": "Wie viele Räume (Vorhöfe und Kammern zusammen) hat das Herz eines Säugetiers?",
+   "antwort": "vier",
+   "falsch": [
+    "zwei",
+    "eine"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-048",
+   "typ": "quiz",
+   "frage": "Welcher Teil der Pflanze verankert sie im Boden?",
+   "antwort": "die Wurzel",
+   "falsch": [
+    "die Blüte",
+    "das Blatt"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-049",
+   "typ": "quiz",
+   "frage": "Woraus entwickelt sich nach der Befruchtung die Frucht?",
+   "antwort": "aus dem Fruchtknoten",
+   "falsch": [
+    "aus dem Blatt",
+    "aus der Wurzel"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-050",
+   "typ": "quiz",
+   "frage": "Wie heißt die Entwicklung vom Ei über Larve und Puppe zum fertigen Insekt?",
+   "antwort": "vollständige Verwandlung (Metamorphose)",
+   "falsch": [
+    "Fotosynthese",
+    "Keimung"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-051",
+   "typ": "quiz",
+   "frage": "Welches Messgerät misst die Temperatur?",
+   "antwort": "das Thermometer",
+   "falsch": [
+    "das Lineal",
+    "die Waage"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-052",
+   "typ": "quiz",
+   "frage": "In welcher Einheit misst man die Temperatur bei uns?",
+   "antwort": "Grad Celsius",
+   "falsch": [
+    "Kilogramm",
+    "Meter"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-053",
+   "typ": "quiz",
+   "frage": "Warum hält der Igel Winterschlaf?",
+   "antwort": "Im Winter findet er kaum Nahrung.",
+   "falsch": [
+    "Ihm ist im Sommer zu heiß.",
+    "Er muss Eier ausbrüten."
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-054",
+   "typ": "quiz",
+   "frage": "Welcher Vogel ist ein Zugvogel?",
+   "antwort": "der Storch",
+   "falsch": [
+    "der Spatz",
+    "die Amsel (meist Standvogel)"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-055",
+   "typ": "rf",
+   "aussage": "Alle Lebewesen bestehen aus Zellen.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Zelle ist der kleinste Baustein des Lebens.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-056",
+   "typ": "rf",
+   "aussage": "Der Regenwurm ist ein Wirbeltier.",
+   "wahr": false,
+   "begruendung": "Falsch: Er hat keine Wirbelsäule, er ist ein Wirbelloser.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-057",
+   "typ": "rf",
+   "aussage": "Säugetiere sind gleichwarm.",
+   "wahr": true,
+   "begruendung": "Richtig: Ihre Körpertemperatur bleibt etwa gleich.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-058",
+   "typ": "rf",
+   "aussage": "Frösche sind Reptilien.",
+   "wahr": false,
+   "begruendung": "Falsch: Frösche sind Amphibien.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-059",
+   "typ": "rf",
+   "aussage": "Pflanzen geben bei der Fotosynthese Sauerstoff ab.",
+   "wahr": true,
+   "begruendung": "Richtig: Diesen Sauerstoff brauchen Menschen und Tiere zum Atmen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-060",
+   "typ": "rf",
+   "aussage": "Pflanzen brauchen für die Fotosynthese kein Licht.",
+   "wahr": false,
+   "begruendung": "Falsch: Ohne Licht findet keine Fotosynthese statt.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-061",
+   "typ": "rf",
+   "aussage": "Bienen helfen bei der Bestäubung von Blüten.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie tragen Blütenstaub von Blüte zu Blüte.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-062",
+   "typ": "rf",
+   "aussage": "Wale sind Fische.",
+   "wahr": false,
+   "begruendung": "Falsch: Wale sind Säugetiere und atmen mit einer Lunge.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-063",
+   "typ": "rf",
+   "aussage": "Fledermäuse sind Säugetiere.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie säugen ihre Jungen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-064",
+   "typ": "rf",
+   "aussage": "Eidechsen sind gleichwarm.",
+   "wahr": false,
+   "begruendung": "Falsch: Eidechsen sind wechselwarm; deshalb wärmen sie sich in der Sonne.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-065",
+   "typ": "rf",
+   "aussage": "Wasser kann fest, flüssig und gasförmig sein.",
+   "wahr": true,
+   "begruendung": "Richtig: Eis, Wasser und Wasserdampf.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-066",
+   "typ": "rf",
+   "aussage": "Beim Schmelzen wird ein Stoff gasförmig.",
+   "wahr": false,
+   "begruendung": "Falsch: Beim Schmelzen wird ein fester Stoff flüssig.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-067",
+   "typ": "rf",
+   "aussage": "Kupfer ist ein guter elektrischer Leiter.",
+   "wahr": true,
+   "begruendung": "Richtig: Deshalb bestehen Kabel innen oft aus Kupfer.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-068",
+   "typ": "rf",
+   "aussage": "Gummi leitet elektrischen Strom sehr gut.",
+   "wahr": false,
+   "begruendung": "Falsch: Gummi ist ein Isolator.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-069",
+   "typ": "rf",
+   "aussage": "Ein Strom fließt nur in einem geschlossenen Stromkreis.",
+   "wahr": true,
+   "begruendung": "Richtig: Ist der Kreis unterbrochen, fließt kein Strom.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-070",
+   "typ": "rf",
+   "aussage": "Gleiche Magnetpole ziehen sich an.",
+   "wahr": false,
+   "begruendung": "Falsch: Gleiche Pole stoßen sich ab, verschiedene Pole ziehen sich an.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-071",
+   "typ": "rf",
+   "aussage": "Ein Magnet zieht Eisen an.",
+   "wahr": true,
+   "begruendung": "Richtig: Auch Nickel und Kobalt werden angezogen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-072",
+   "typ": "rf",
+   "aussage": "Ein Magnet zieht alle Metalle an.",
+   "wahr": false,
+   "begruendung": "Falsch: Kupfer oder Aluminium zum Beispiel werden nicht angezogen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-073",
+   "typ": "rf",
+   "aussage": "Am Anfang jeder Nahrungskette steht eine Pflanze.",
+   "wahr": true,
+   "begruendung": "Richtig: Pflanzen stellen ihre Nahrung selbst her.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-074",
+   "typ": "rf",
+   "aussage": "Der Fuchs ist ein reiner Pflanzenfresser.",
+   "wahr": false,
+   "begruendung": "Falsch: Der Fuchs frisst vor allem Tiere, zum Beispiel Mäuse.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-075",
+   "typ": "rf",
+   "aussage": "Vögel haben Federn und legen Eier.",
+   "wahr": true,
+   "begruendung": "Richtig: Das sind zwei typische Merkmale von Vögeln.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-076",
+   "typ": "rf",
+   "aussage": "Pinguine sind keine Vögel, weil sie nicht fliegen können.",
+   "wahr": false,
+   "begruendung": "Falsch: Pinguine haben Federn und legen Eier – sie sind Vögel.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-077",
+   "typ": "rf",
+   "aussage": "Aus der befruchteten Blüte entsteht eine Frucht mit Samen.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel ein Apfel mit Kernen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-078",
+   "typ": "rf",
+   "aussage": "Spinnen sind Insekten.",
+   "wahr": false,
+   "begruendung": "Falsch: Spinnen haben acht Beine, Insekten sechs.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-079",
+   "typ": "rf",
+   "aussage": "Der Storch ist ein Zugvogel.",
+   "wahr": true,
+   "begruendung": "Richtig: Viele Störche fliegen im Herbst nach Afrika.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-080",
+   "typ": "rf",
+   "aussage": "Schmetterlinge schlüpfen direkt aus dem Ei.",
+   "wahr": false,
+   "begruendung": "Falsch: Aus dem Ei schlüpft eine Raupe, die sich später verpuppt.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-081",
+   "typ": "luecke",
+   "titel": "Die Fotosynthese",
+   "text": "Grüne Pflanzen stellen ihre Nahrung selbst her. Dazu brauchen sie [Licht], [Wasser] und [Kohlenstoffdioxid] aus der Luft. Daraus bilden sie [Zucker]. Dabei geben sie [Sauerstoff] ab. Diesen Vorgang nennt man [Fotosynthese].",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-082",
+   "typ": "luecke",
+   "titel": "Die Wirbeltierklassen",
+   "text": "Es gibt fünf Wirbeltierklassen: [Fische], [Amphibien], [Reptilien], [Vögel] und [Säugetiere]. Fische atmen mit [Kiemen]. Säugetiere ernähren ihre Jungen mit [Milch].",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-083",
+   "typ": "luecke",
+   "titel": "Die Aggregatzustände",
+   "text": "Stoffe können [fest], [flüssig] oder [gasförmig] sein. Wenn Eis [schmilzt], wird es zu Wasser. Wenn Wasser [verdampft], wird es zu Wasserdampf. Wenn Wasser [gefriert], wird es zu Eis.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-084",
+   "typ": "luecke",
+   "titel": "Der Stromkreis",
+   "text": "Ein einfacher Stromkreis besteht aus einer [Batterie], [Kabeln] und einer [Lampe]. Die Lampe leuchtet nur, wenn der Stromkreis [geschlossen] ist. Mit einem [Schalter] kann man ihn öffnen und schließen.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-085",
+   "typ": "luecke",
+   "titel": "Die Blüte",
+   "text": "Eine Blüte hat bunte [Kronblätter], die Insekten anlocken. In den [Staubblättern] entsteht der Blütenstaub. Landet er auf der [Narbe], spricht man von [Bestäubung]. Aus dem Fruchtknoten wird später die [Frucht].",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-086",
+   "typ": "luecke",
+   "titel": "Magnete",
+   "text": "Jeder Magnet hat einen [Nordpol] und einen [Südpol]. Gleiche Pole [stoßen] sich ab, verschiedene Pole [ziehen] sich an. Magnete ziehen Gegenstände aus [Eisen] an.",
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-087",
+   "typ": "ordnen",
+   "titel": "Vom Samen zur Pflanze",
+   "schritte": [
+    "Der Samen liegt in feuchter Erde.",
+    "Der Samen quillt auf.",
+    "Die Keimwurzel wächst nach unten.",
+    "Der Keimspross wächst nach oben ans Licht.",
+    "Die ersten grünen Blätter entfalten sich."
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-088",
+   "typ": "ordnen",
+   "titel": "Vom Ei zum Frosch",
+   "schritte": [
+    "Der Frosch legt Laich ins Wasser.",
+    "Aus den Eiern schlüpfen Kaulquappen.",
+    "Die Kaulquappen bekommen Hinterbeine.",
+    "Die Vorderbeine wachsen, der Schwanz wird kürzer.",
+    "Der junge Frosch geht an Land."
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-089",
+   "typ": "ordnen",
+   "titel": "Vollständige Verwandlung eines Schmetterlings",
+   "schritte": [
+    "Ei",
+    "Raupe (Larve)",
+    "Puppe",
+    "Schmetterling"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-090",
+   "typ": "ordnen",
+   "titel": "Eine Nahrungskette (vom Erzeuger zum Endverbraucher)",
+   "schritte": [
+    "Gras",
+    "Heuschrecke",
+    "Frosch",
+    "Storch"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-091",
+   "typ": "ordnen",
+   "titel": "Wasser wird zu Dampf und wieder zu Regen",
+   "schritte": [
+    "Wasser im See",
+    "Wasser verdunstet",
+    "Wasserdampf steigt auf und kühlt ab",
+    "Es bilden sich Wolken",
+    "Regen fällt auf die Erde"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-092",
+   "typ": "ordnen",
+   "titel": "Der Weg der Nahrung durch den Körper",
+   "schritte": [
+    "Mund",
+    "Speiseröhre",
+    "Magen",
+    "Dünndarm",
+    "Dickdarm"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-093",
+   "typ": "sortieren",
+   "titel": "Wirbeltier oder Wirbelloser?",
+   "gruppen": [
+    {
+     "name": "Wirbeltier",
+     "items": [
+      "Hund",
+      "Forelle",
+      "Amsel",
+      "Eidechse",
+      "Frosch"
+     ]
+    },
+    {
+     "name": "wirbellos",
+     "items": [
+      "Regenwurm",
+      "Biene",
+      "Schnecke",
+      "Spinne",
+      "Qualle"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-094",
+   "typ": "sortieren",
+   "titel": "Leiter oder Isolator?",
+   "gruppen": [
+    {
+     "name": "Leiter",
+     "items": [
+      "Kupfer",
+      "Eisen",
+      "Aluminium",
+      "Silber"
+     ]
+    },
+    {
+     "name": "Isolator",
+     "items": [
+      "Holz",
+      "Glas",
+      "Kunststoff",
+      "Gummi"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-095",
+   "typ": "sortieren",
+   "titel": "Welche Wirbeltierklasse?",
+   "gruppen": [
+    {
+     "name": "Fische",
+     "items": [
+      "Hai",
+      "Forelle",
+      "Karpfen"
+     ]
+    },
+    {
+     "name": "Vögel",
+     "items": [
+      "Pinguin",
+      "Strauß",
+      "Amsel"
+     ]
+    },
+    {
+     "name": "Säugetiere",
+     "items": [
+      "Wal",
+      "Fledermaus",
+      "Maus"
+     ]
+    },
+    {
+     "name": "Reptilien",
+     "items": [
+      "Eidechse",
+      "Schildkröte",
+      "Krokodil"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-096",
+   "typ": "sortieren",
+   "titel": "Fest, flüssig oder gasförmig (bei Zimmertemperatur)?",
+   "gruppen": [
+    {
+     "name": "fest",
+     "items": [
+      "Holz",
+      "Eisen",
+      "Zucker"
+     ]
+    },
+    {
+     "name": "flüssig",
+     "items": [
+      "Wasser",
+      "Öl",
+      "Milch"
+     ]
+    },
+    {
+     "name": "gasförmig",
+     "items": [
+      "Luft",
+      "Sauerstoff",
+      "Wasserdampf"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-097",
+   "typ": "sortieren",
+   "titel": "Pflanzenfresser oder Fleischfresser?",
+   "gruppen": [
+    {
+     "name": "Pflanzenfresser",
+     "items": [
+      "Reh",
+      "Kaninchen",
+      "Kuh",
+      "Pferd"
+     ]
+    },
+    {
+     "name": "Fleischfresser",
+     "items": [
+      "Wolf",
+      "Luchs",
+      "Eule",
+      "Hai"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-098",
+   "typ": "sortieren",
+   "titel": "Wild- oder Haustier?",
+   "gruppen": [
+    {
+     "name": "Wildtier",
+     "items": [
+      "Fuchs",
+      "Reh",
+      "Wildschwein",
+      "Dachs"
+     ]
+    },
+    {
+     "name": "Haustier/Nutztier",
+     "items": [
+      "Kuh",
+      "Schaf",
+      "Hund",
+      "Huhn"
+     ]
+    }
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-099",
+   "typ": "thema",
+   "titel": "Der Hund",
+   "stichworte": [
+    "Abstammung vom Wolf",
+    "Gebiss",
+    "Rudel",
+    "Sinne",
+    "Rassen"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-100",
+   "typ": "thema",
+   "titel": "Die Honigbiene",
+   "stichworte": [
+    "Bienenvolk",
+    "Königin",
+    "Bestäubung",
+    "Honig",
+    "Wabe"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-101",
+   "typ": "thema",
+   "titel": "Wirbeltiere",
+   "stichworte": [
+    "Fische",
+    "Amphibien",
+    "Reptilien",
+    "Vögel",
+    "Säugetiere"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-102",
+   "typ": "thema",
+   "titel": "Elektrischer Strom",
+   "stichworte": [
+    "Stromkreis",
+    "Batterie",
+    "Leiter",
+    "Isolator",
+    "Schalter",
+    "Sicherheit"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-103",
+   "typ": "thema",
+   "titel": "Pflanzen",
+   "stichworte": [
+    "Wurzel",
+    "Sprossachse",
+    "Blatt",
+    "Blüte",
+    "Fotosynthese"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "bnt-104",
+   "typ": "thema",
+   "titel": "Tiere im Winter",
+   "stichworte": [
+    "Winterschlaf",
+    "Winterruhe",
+    "Winterstarre",
+    "Zugvögel",
+    "Fell"
+   ],
+   "stufen": [
+    5,
+    6
+   ]
+  }
+ ]
+}

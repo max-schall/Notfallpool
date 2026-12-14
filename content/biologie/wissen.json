@@ -1,0 +1,1397 @@
+{
+ "id": "biologie.wissen",
+ "titel": "Biologie: Wissen",
+ "fach": "biologie",
+ "stufen": [
+  7,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "nurTheorie": true,
+ "hinweis": "Typen: begriff, quiz (falsch = Ablenker), rf (wahr + Begründung), luecke ([Lückenwort]), ordnen (richtige Reihenfolge), sortieren, thema (Methodenkarte), diskussion.",
+ "items": [
+  {
+   "id": "bio-001",
+   "typ": "begriff",
+   "begriff": "Zellkern",
+   "erklaerung": "Steuerzentrale der Zelle, enthält die Erbinformation.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-002",
+   "typ": "begriff",
+   "begriff": "Zellmembran",
+   "erklaerung": "Dünne Hülle, die die Zelle umgibt und den Stoffaustausch regelt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-003",
+   "typ": "begriff",
+   "begriff": "Zellwand",
+   "erklaerung": "Feste Hülle, die nur Pflanzenzellen (nicht Tierzellen) haben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-004",
+   "typ": "begriff",
+   "begriff": "Chloroplast",
+   "erklaerung": "Zellbestandteil von Pflanzen, in dem die Fotosynthese stattfindet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-005",
+   "typ": "begriff",
+   "begriff": "Mitochondrium",
+   "erklaerung": "Zellbestandteil, in dem Energie für die Zelle bereitgestellt wird.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-006",
+   "typ": "begriff",
+   "begriff": "DNA",
+   "erklaerung": "Molekül, das die Erbinformation trägt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-007",
+   "typ": "begriff",
+   "begriff": "Gen",
+   "erklaerung": "Abschnitt der DNA mit der Information für ein Merkmal.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-008",
+   "typ": "begriff",
+   "begriff": "Chromosom",
+   "erklaerung": "Aufgewickelte DNA; der Mensch hat in den meisten Körperzellen 46.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-009",
+   "typ": "begriff",
+   "begriff": "Mutation",
+   "erklaerung": "Dauerhafte Veränderung der Erbinformation.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-010",
+   "typ": "begriff",
+   "begriff": "Evolution",
+   "erklaerung": "Allmähliche Veränderung der Lebewesen über viele Generationen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-011",
+   "typ": "begriff",
+   "begriff": "Ökosystem",
+   "erklaerung": "Lebensraum zusammen mit allen Lebewesen darin.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-012",
+   "typ": "begriff",
+   "begriff": "Produzent",
+   "erklaerung": "Lebewesen, das Nährstoffe selbst herstellt, meist eine Pflanze.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-013",
+   "typ": "begriff",
+   "begriff": "Konsument",
+   "erklaerung": "Lebewesen, das sich von anderen Lebewesen ernährt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-014",
+   "typ": "begriff",
+   "begriff": "Destruent",
+   "erklaerung": "Lebewesen, das tote Stoffe zersetzt, zum Beispiel Pilze und Bakterien.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-015",
+   "typ": "begriff",
+   "begriff": "Nahrungsnetz",
+   "erklaerung": "Viele miteinander verbundene Nahrungsketten.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-016",
+   "typ": "begriff",
+   "begriff": "Enzym",
+   "erklaerung": "Eiweißstoff, der Vorgänge im Körper beschleunigt, zum Beispiel bei der Verdauung.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-017",
+   "typ": "begriff",
+   "begriff": "Hormon",
+   "erklaerung": "Botenstoff, der über das Blut Informationen im Körper weitergibt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-018",
+   "typ": "begriff",
+   "begriff": "Insulin",
+   "erklaerung": "Hormon, das den Blutzuckerspiegel senkt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-019",
+   "typ": "begriff",
+   "begriff": "Antikörper",
+   "erklaerung": "Eiweißstoffe des Immunsystems, die Krankheitserreger erkennen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-020",
+   "typ": "begriff",
+   "begriff": "Impfung",
+   "erklaerung": "Vorbeugung, bei der das Immunsystem ungefährliche Erregerteile kennenlernt.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-021",
+   "typ": "begriff",
+   "begriff": "Bakterien",
+   "erklaerung": "Einzellige Lebewesen ohne Zellkern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-022",
+   "typ": "begriff",
+   "begriff": "Viren",
+   "erklaerung": "Krankheitserreger, die sich nur in fremden Zellen vermehren können.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-023",
+   "typ": "begriff",
+   "begriff": "Synapse",
+   "erklaerung": "Kontaktstelle zwischen zwei Nervenzellen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-024",
+   "typ": "begriff",
+   "begriff": "Reflex",
+   "erklaerung": "Schnelle, unwillkürliche Reaktion auf einen Reiz.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-025",
+   "typ": "begriff",
+   "begriff": "Pubertät",
+   "erklaerung": "Lebensabschnitt, in dem der Körper geschlechtsreif wird.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-026",
+   "typ": "begriff",
+   "begriff": "Biodiversität",
+   "erklaerung": "Vielfalt der Arten, Lebensräume und Gene.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-027",
+   "typ": "begriff",
+   "begriff": "Art",
+   "erklaerung": "Gruppe von Lebewesen, die sich miteinander fortpflanzen können.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-028",
+   "typ": "begriff",
+   "begriff": "Symbiose",
+   "erklaerung": "Zusammenleben zweier Arten zum gegenseitigen Nutzen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-029",
+   "typ": "quiz",
+   "frage": "Wo befindet sich die Erbinformation einer Tierzelle hauptsächlich?",
+   "antwort": "im Zellkern",
+   "falsch": [
+    "in der Zellwand",
+    "im Zellsaft"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-030",
+   "typ": "quiz",
+   "frage": "Welchen Zellbestandteil haben nur Pflanzenzellen?",
+   "antwort": "Chloroplasten",
+   "falsch": [
+    "Zellmembran",
+    "Zellkern"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-031",
+   "typ": "quiz",
+   "frage": "Wie viele Chromosomen haben die meisten Körperzellen des Menschen?",
+   "antwort": "46",
+   "falsch": [
+    "23",
+    "12"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-032",
+   "typ": "quiz",
+   "frage": "Wie heißen die Bausteine, aus denen Eiweiße bestehen?",
+   "antwort": "Aminosäuren",
+   "falsch": [
+    "Fettsäuren",
+    "Mineralien"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-033",
+   "typ": "quiz",
+   "frage": "Welches Organ produziert Insulin?",
+   "antwort": "die Bauchspeicheldrüse",
+   "falsch": [
+    "die Leber",
+    "das Herz"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-034",
+   "typ": "quiz",
+   "frage": "Wo werden die meisten Nährstoffe ins Blut aufgenommen?",
+   "antwort": "im Dünndarm",
+   "falsch": [
+    "im Magen",
+    "in der Speiseröhre"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-035",
+   "typ": "quiz",
+   "frage": "Welches Gas nehmen wir mit der Lunge auf?",
+   "antwort": "Sauerstoff",
+   "falsch": [
+    "Kohlenstoffdioxid",
+    "Stickstoff allein"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-036",
+   "typ": "quiz",
+   "frage": "Wie heißen die kleinen Bläschen in der Lunge, in denen der Gasaustausch stattfindet?",
+   "antwort": "Lungenbläschen (Alveolen)",
+   "falsch": [
+    "Bronchien",
+    "Kiemen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-037",
+   "typ": "quiz",
+   "frage": "Welche Blutzellen transportieren Sauerstoff?",
+   "antwort": "rote Blutzellen",
+   "falsch": [
+    "weiße Blutzellen",
+    "Blutplättchen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-038",
+   "typ": "quiz",
+   "frage": "Welche Aufgabe haben weiße Blutzellen?",
+   "antwort": "Abwehr von Krankheitserregern",
+   "falsch": [
+    "Sauerstofftransport",
+    "Blutgerinnung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-039",
+   "typ": "quiz",
+   "frage": "Wie nennt man Lebewesen, die tote Stoffe zersetzen?",
+   "antwort": "Destruenten",
+   "falsch": [
+    "Produzenten",
+    "Konsumenten"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-040",
+   "typ": "quiz",
+   "frage": "Gegen welche Erreger wirken Antibiotika?",
+   "antwort": "gegen Bakterien",
+   "falsch": [
+    "gegen Viren",
+    "gegen Pilzsporen in der Luft"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-041",
+   "typ": "quiz",
+   "frage": "Wer gilt als Begründer der Evolutionstheorie durch natürliche Auslese?",
+   "antwort": "Charles Darwin",
+   "falsch": [
+    "Isaac Newton",
+    "Albert Einstein"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-042",
+   "typ": "quiz",
+   "frage": "Wer entdeckte die Grundregeln der Vererbung an Erbsen?",
+   "antwort": "Gregor Mendel",
+   "falsch": [
+    "Robert Koch",
+    "Marie Curie"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-043",
+   "typ": "quiz",
+   "frage": "Wie heißt der Sinneszellen-Bereich im Auge, auf dem das Bild entsteht?",
+   "antwort": "Netzhaut",
+   "falsch": [
+    "Hornhaut",
+    "Linse"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-044",
+   "typ": "quiz",
+   "frage": "Welcher Teil des Nervensystems verarbeitet die meisten Informationen?",
+   "antwort": "das Gehirn",
+   "falsch": [
+    "die Haut",
+    "die Muskeln"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-045",
+   "typ": "quiz",
+   "frage": "Was ist ein Reflex?",
+   "antwort": "eine schnelle, unwillkürliche Reaktion",
+   "falsch": [
+    "eine bewusste Entscheidung",
+    "eine Krankheit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-046",
+   "typ": "quiz",
+   "frage": "Was versteht man unter Biodiversität?",
+   "antwort": "die Vielfalt des Lebens",
+   "falsch": [
+    "den Klimawandel",
+    "eine Pflanzenkrankheit"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-047",
+   "typ": "quiz",
+   "frage": "Welche Lebewesen stehen in einem See am Anfang der Nahrungskette?",
+   "antwort": "Algen und Wasserpflanzen",
+   "falsch": [
+    "Hechte",
+    "Reiher"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-048",
+   "typ": "quiz",
+   "frage": "Wie nennt man das Zusammenleben von Pilz und Alge in einer Flechte?",
+   "antwort": "Symbiose",
+   "falsch": [
+    "Parasitismus",
+    "Konkurrenz"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-049",
+   "typ": "quiz",
+   "frage": "Wie heißen die männlichen Keimzellen?",
+   "antwort": "Spermien",
+   "falsch": [
+    "Eizellen",
+    "Chromosomen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-050",
+   "typ": "quiz",
+   "frage": "Wie lange dauert eine Schwangerschaft beim Menschen ungefähr?",
+   "antwort": "etwa neun Monate",
+   "falsch": [
+    "etwa drei Monate",
+    "etwa zwei Jahre"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-051",
+   "typ": "quiz",
+   "frage": "Welche Aufgabe hat das Herz?",
+   "antwort": "Es pumpt Blut durch den Körper.",
+   "falsch": [
+    "Es verdaut Nahrung.",
+    "Es filtert die Luft."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-052",
+   "typ": "quiz",
+   "frage": "Was filtern die Nieren aus dem Blut?",
+   "antwort": "Abfallstoffe, die mit dem Urin ausgeschieden werden",
+   "falsch": [
+    "Sauerstoff",
+    "Zucker für die Muskeln"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-053",
+   "typ": "quiz",
+   "frage": "Welche Nährstoffgruppe liefert vor allem schnelle Energie?",
+   "antwort": "Kohlenhydrate",
+   "falsch": [
+    "Mineralstoffe",
+    "Vitamine"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-054",
+   "typ": "quiz",
+   "frage": "Was ist eine Mutation?",
+   "antwort": "eine Veränderung der Erbinformation",
+   "falsch": [
+    "eine Verletzung",
+    "eine Impfung"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-055",
+   "typ": "rf",
+   "aussage": "Pflanzenzellen haben eine Zellwand, Tierzellen nicht.",
+   "wahr": true,
+   "begruendung": "Richtig: Die Zellwand gibt der Pflanzenzelle Festigkeit.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-056",
+   "typ": "rf",
+   "aussage": "Tierzellen besitzen Chloroplasten.",
+   "wahr": false,
+   "begruendung": "Falsch: Chloroplasten gibt es nur in Pflanzenzellen (und Algen).",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-057",
+   "typ": "rf",
+   "aussage": "Die DNA trägt die Erbinformation.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie liegt bei Tieren und Pflanzen vor allem im Zellkern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-058",
+   "typ": "rf",
+   "aussage": "Antibiotika helfen gegen Erkältungsviren.",
+   "wahr": false,
+   "begruendung": "Falsch: Antibiotika wirken nur gegen Bakterien, nicht gegen Viren.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-059",
+   "typ": "rf",
+   "aussage": "Viren können sich nur in fremden Zellen vermehren.",
+   "wahr": true,
+   "begruendung": "Richtig: Außerhalb einer Wirtszelle können sie sich nicht vermehren.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-060",
+   "typ": "rf",
+   "aussage": "Rote Blutzellen bekämpfen Krankheitserreger.",
+   "wahr": false,
+   "begruendung": "Falsch: Das tun weiße Blutzellen; rote Blutzellen transportieren Sauerstoff.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-061",
+   "typ": "rf",
+   "aussage": "Bei einer Impfung lernt das Immunsystem einen Erreger kennen, ohne dass man schwer krank wird.",
+   "wahr": true,
+   "begruendung": "Richtig: Es bildet Antikörper und Gedächtniszellen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-062",
+   "typ": "rf",
+   "aussage": "Die meisten Nährstoffe werden im Magen ins Blut aufgenommen.",
+   "wahr": false,
+   "begruendung": "Falsch: Das geschieht vor allem im Dünndarm.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-063",
+   "typ": "rf",
+   "aussage": "Insulin senkt den Blutzuckerspiegel.",
+   "wahr": true,
+   "begruendung": "Richtig: Es wird in der Bauchspeicheldrüse gebildet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-064",
+   "typ": "rf",
+   "aussage": "Der Mensch hat in den meisten Körperzellen 23 Chromosomen.",
+   "wahr": false,
+   "begruendung": "Falsch: Es sind 46 (23 Paare); Keimzellen haben 23.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-065",
+   "typ": "rf",
+   "aussage": "Pilze gehören zu den Destruenten.",
+   "wahr": true,
+   "begruendung": "Richtig: Sie zersetzen totes Material und machen Nährstoffe wieder verfügbar.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-066",
+   "typ": "rf",
+   "aussage": "Pflanzen sind Konsumenten.",
+   "wahr": false,
+   "begruendung": "Falsch: Pflanzen sind Produzenten, sie stellen ihre Nahrung selbst her.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-067",
+   "typ": "rf",
+   "aussage": "Evolution verläuft über sehr viele Generationen.",
+   "wahr": true,
+   "begruendung": "Richtig: Veränderungen setzen sich langsam durch.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-068",
+   "typ": "rf",
+   "aussage": "Ein einzelnes Lebewesen kann sich im Laufe seines Lebens zu einer neuen Art entwickeln.",
+   "wahr": false,
+   "begruendung": "Falsch: Evolution betrifft Populationen über viele Generationen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-069",
+   "typ": "rf",
+   "aussage": "Ein Reflex läuft ohne bewusstes Nachdenken ab.",
+   "wahr": true,
+   "begruendung": "Richtig: Zum Beispiel das Zurückziehen der Hand von etwas Heißem.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-070",
+   "typ": "rf",
+   "aussage": "Nervenzellen berühren sich an der Synapse direkt.",
+   "wahr": false,
+   "begruendung": "Falsch: Zwischen ihnen liegt ein schmaler Spalt, den Botenstoffe überbrücken.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-071",
+   "typ": "rf",
+   "aussage": "In den Lungenbläschen geht Sauerstoff ins Blut über.",
+   "wahr": true,
+   "begruendung": "Richtig: Gleichzeitig wird Kohlenstoffdioxid abgegeben.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-072",
+   "typ": "rf",
+   "aussage": "Beim Ausatmen geben wir nur Sauerstoff ab.",
+   "wahr": false,
+   "begruendung": "Falsch: Die ausgeatmete Luft enthält mehr Kohlenstoffdioxid und weniger Sauerstoff als die eingeatmete.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-073",
+   "typ": "rf",
+   "aussage": "Biodiversität umfasst auch die Vielfalt der Lebensräume.",
+   "wahr": true,
+   "begruendung": "Richtig: Arten, Gene und Lebensräume gehören dazu.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-074",
+   "typ": "rf",
+   "aussage": "Bakterien haben einen Zellkern.",
+   "wahr": false,
+   "begruendung": "Falsch: Bakterien haben keinen echten Zellkern.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-075",
+   "typ": "rf",
+   "aussage": "Gregor Mendel untersuchte die Vererbung bei Erbsen.",
+   "wahr": true,
+   "begruendung": "Richtig: Seine Regeln heißen Mendelsche Regeln.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-076",
+   "typ": "rf",
+   "aussage": "Hormone werden über die Nerven weitergeleitet.",
+   "wahr": false,
+   "begruendung": "Falsch: Hormone werden über das Blut transportiert.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-077",
+   "typ": "rf",
+   "aussage": "Die Netzhaut im Auge enthält Lichtsinneszellen.",
+   "wahr": true,
+   "begruendung": "Richtig: Stäbchen und Zapfen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-078",
+   "typ": "rf",
+   "aussage": "Alle Bakterien machen krank.",
+   "wahr": false,
+   "begruendung": "Falsch: Viele Bakterien sind nützlich, zum Beispiel im Darm.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-079",
+   "typ": "rf",
+   "aussage": "Die Nieren reinigen das Blut.",
+   "wahr": true,
+   "begruendung": "Richtig: Abfallstoffe werden mit dem Urin ausgeschieden.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-080",
+   "typ": "rf",
+   "aussage": "Fette sind für den Körper völlig überflüssig.",
+   "wahr": false,
+   "begruendung": "Falsch: Fette liefern Energie und helfen, bestimmte Vitamine aufzunehmen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-081",
+   "typ": "luecke",
+   "titel": "Die Zelle",
+   "text": "Alle Lebewesen bestehen aus [Zellen]. Die Zelle ist von einer [Zellmembran] umgeben. Im [Zellkern] liegt die Erbinformation. Pflanzenzellen haben zusätzlich eine [Zellwand] und [Chloroplasten], in denen die Fotosynthese stattfindet.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-082",
+   "typ": "luecke",
+   "titel": "Die Verdauung",
+   "text": "Im [Mund] wird die Nahrung zerkleinert. Durch die [Speiseröhre] gelangt sie in den [Magen]. Im [Dünndarm] werden die Nährstoffe ins Blut aufgenommen. Im [Dickdarm] wird dem Rest Wasser entzogen.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-083",
+   "typ": "luecke",
+   "titel": "Das Immunsystem",
+   "text": "Dringen Krankheitserreger in den Körper ein, werden sie von [weißen Blutzellen] bekämpft. Diese bilden [Antikörper], die die Erreger erkennen. [Gedächtniszellen] sorgen dafür, dass der Körper beim nächsten Mal schneller reagiert. Diesen Effekt nutzt man bei der [Impfung].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-084",
+   "typ": "luecke",
+   "titel": "Das Ökosystem Wald",
+   "text": "Bäume und andere Pflanzen sind [Produzenten]. Rehe und Mäuse sind [Konsumenten] erster Ordnung, Füchse und Eulen Konsumenten höherer Ordnung. Pilze und Bakterien zersetzen totes Material; man nennt sie [Destruenten]. Viele Nahrungsketten bilden zusammen ein [Nahrungsnetz].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-085",
+   "typ": "luecke",
+   "titel": "Vererbung",
+   "text": "Die Erbinformation ist in der [DNA] gespeichert. Ein Abschnitt, der die Information für ein Merkmal trägt, heißt [Gen]. Die DNA ist in [Chromosomen] aufgewickelt. Eine dauerhafte Veränderung der Erbinformation nennt man [Mutation].",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-086",
+   "typ": "luecke",
+   "titel": "Atmung und Blutkreislauf",
+   "text": "Beim Einatmen gelangt Luft über die [Luftröhre] in die Lunge. In den [Lungenbläschen] geht Sauerstoff ins Blut über. Die [roten Blutzellen] transportieren ihn zu den Organen. Das [Herz] pumpt das Blut durch den Körper.",
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-087",
+   "typ": "ordnen",
+   "titel": "Der Weg der Nahrung",
+   "schritte": [
+    "Mund",
+    "Speiseröhre",
+    "Magen",
+    "Dünndarm",
+    "Dickdarm",
+    "Enddarm"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-088",
+   "typ": "ordnen",
+   "titel": "Der Weg der Atemluft",
+   "schritte": [
+    "Nase oder Mund",
+    "Rachen",
+    "Luftröhre",
+    "Bronchien",
+    "Lungenbläschen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-089",
+   "typ": "ordnen",
+   "titel": "Ablauf einer Immunreaktion",
+   "schritte": [
+    "Krankheitserreger dringen in den Körper ein.",
+    "Fresszellen nehmen Erreger auf und machen das Immunsystem aufmerksam.",
+    "Bestimmte weiße Blutzellen bilden passende Antikörper.",
+    "Die Antikörper markieren die Erreger, die dann vernichtet werden.",
+    "Gedächtniszellen bleiben zurück und erkennen den Erreger beim nächsten Mal schneller."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-090",
+   "typ": "ordnen",
+   "titel": "Ein Reflex (Hand auf etwas Heißem)",
+   "schritte": [
+    "Wärmesinneszellen in der Haut nehmen den Reiz auf.",
+    "Eine Nervenzelle leitet die Erregung zum Rückenmark.",
+    "Im Rückenmark wird die Erregung direkt umgeschaltet.",
+    "Eine Nervenzelle leitet die Erregung zum Muskel.",
+    "Der Muskel zieht die Hand zurück."
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-091",
+   "typ": "ordnen",
+   "titel": "Ordnungsstufen in einem Ökosystem (vom Erzeuger aus)",
+   "schritte": [
+    "Produzent (z. B. Gras)",
+    "Konsument 1. Ordnung (z. B. Heuschrecke)",
+    "Konsument 2. Ordnung (z. B. Frosch)",
+    "Konsument 3. Ordnung (z. B. Storch)"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-092",
+   "typ": "ordnen",
+   "titel": "Vom Kleinen zum Großen",
+   "schritte": [
+    "Zelle",
+    "Gewebe",
+    "Organ",
+    "Organsystem",
+    "Lebewesen"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-093",
+   "typ": "sortieren",
+   "titel": "Pflanzenzelle oder Tierzelle?",
+   "gruppen": [
+    {
+     "name": "nur Pflanzenzelle",
+     "items": [
+      "Zellwand",
+      "Chloroplasten",
+      "große Vakuole"
+     ]
+    },
+    {
+     "name": "beide",
+     "items": [
+      "Zellmembran",
+      "Zellkern",
+      "Zellplasma",
+      "Mitochondrien"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-094",
+   "typ": "sortieren",
+   "titel": "Produzent, Konsument oder Destruent?",
+   "gruppen": [
+    {
+     "name": "Produzent",
+     "items": [
+      "Buche",
+      "Gras",
+      "Alge"
+     ]
+    },
+    {
+     "name": "Konsument",
+     "items": [
+      "Reh",
+      "Fuchs",
+      "Specht"
+     ]
+    },
+    {
+     "name": "Destruent",
+     "items": [
+      "Schimmelpilz",
+      "Bodenbakterien",
+      "Hallimasch"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-095",
+   "typ": "sortieren",
+   "titel": "Organ und Organsystem",
+   "gruppen": [
+    {
+     "name": "Verdauung",
+     "items": [
+      "Magen",
+      "Dünndarm",
+      "Leber"
+     ]
+    },
+    {
+     "name": "Atmung",
+     "items": [
+      "Luftröhre",
+      "Bronchien",
+      "Lunge"
+     ]
+    },
+    {
+     "name": "Kreislauf",
+     "items": [
+      "Herz",
+      "Arterien",
+      "Venen"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-096",
+   "typ": "sortieren",
+   "titel": "Welche Nährstoffgruppe?",
+   "gruppen": [
+    {
+     "name": "Kohlenhydrate",
+     "items": [
+      "Nudeln",
+      "Brot",
+      "Kartoffeln"
+     ]
+    },
+    {
+     "name": "Eiweiße",
+     "items": [
+      "Linsen",
+      "Quark",
+      "Ei"
+     ]
+    },
+    {
+     "name": "Fette",
+     "items": [
+      "Butter",
+      "Öl",
+      "Nüsse"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-097",
+   "typ": "sortieren",
+   "titel": "Bakterien oder Viren als Ursache?",
+   "gruppen": [
+    {
+     "name": "Bakterien",
+     "items": [
+      "Scharlach",
+      "Salmonellen-Infektion",
+      "Wundstarrkrampf"
+     ]
+    },
+    {
+     "name": "Viren",
+     "items": [
+      "Grippe",
+      "Masern",
+      "Windpocken"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-098",
+   "typ": "sortieren",
+   "titel": "Wirbeltierklassen",
+   "gruppen": [
+    {
+     "name": "Fische",
+     "items": [
+      "Hering",
+      "Hai"
+     ]
+    },
+    {
+     "name": "Amphibien",
+     "items": [
+      "Salamander",
+      "Kröte"
+     ]
+    },
+    {
+     "name": "Reptilien",
+     "items": [
+      "Blindschleiche",
+      "Kreuzotter"
+     ]
+    },
+    {
+     "name": "Säugetiere",
+     "items": [
+      "Delfin",
+      "Igel"
+     ]
+    }
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-099",
+   "typ": "thema",
+   "titel": "Das Immunsystem",
+   "stichworte": [
+    "weiße Blutzellen",
+    "Antikörper",
+    "Gedächtniszellen",
+    "Impfung",
+    "Fieber"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-100",
+   "typ": "thema",
+   "titel": "Die Zelle",
+   "stichworte": [
+    "Zellkern",
+    "Membran",
+    "Zellwand",
+    "Chloroplast",
+    "Mitochondrium"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-101",
+   "typ": "thema",
+   "titel": "Ökosystem See",
+   "stichworte": [
+    "Uferzone",
+    "Plankton",
+    "Nahrungskette",
+    "Sauerstoff",
+    "Fische"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-102",
+   "typ": "thema",
+   "titel": "Pubertät",
+   "stichworte": [
+    "Hormone",
+    "körperliche Veränderungen",
+    "Gefühle",
+    "Hygiene",
+    "Selbstbild"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-103",
+   "typ": "thema",
+   "titel": "Gesunde Ernährung",
+   "stichworte": [
+    "Kohlenhydrate",
+    "Eiweiße",
+    "Fette",
+    "Vitamine",
+    "Ballaststoffe",
+    "Wasser"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  },
+  {
+   "id": "bio-104",
+   "typ": "thema",
+   "titel": "Evolution",
+   "stichworte": [
+    "Darwin",
+    "Variation",
+    "Selektion",
+    "Anpassung",
+    "Fossilien"
+   ],
+   "stufen": [
+    7,
+    10
+   ]
+  }
+ ]
+}
