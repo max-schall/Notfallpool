@@ -550,6 +550,23 @@ body.klein .auftrag {
   flex-direction: column;
   gap: 0.5em;
 }
+.loesung {
+  flex-direction: column;
+}
+.nachlauf {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 24px 14px 40px;
+  border-top: 4px solid var(--loesung-rand);
+  font-size: 40px;
+  font-weight: 700;
+}
+.nachlauf .knopf {
+  font-size: 32px;
+}
 .loesung-titel {
   font-weight: 700;
   font-size: 1.1em;

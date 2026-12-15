@@ -13,6 +13,8 @@ export class BlockTimer {
   constructor(
     minuten: number[],
     private readonly onTick: () => void,
+    /** wird aufgerufen, wenn ein laufender Timer bei 0 ankommt */
+    private readonly onAblauf: (i: number) => void = () => {},
   ) {
     this.zustaende = minuten.map((m) => ({ gesamt: m * 60, rest: m * 60, laeuft: false }));
   }
@@ -30,6 +32,15 @@ export class BlockTimer {
     } else {
       z.laeuft = !z.laeuft;
     }
+    this.sicherstellen();
+    this.onTick();
+  }
+
+  /** Startet den Timer eines Blocks, falls er bereit ist (nicht abgelaufen, nicht laufend). */
+  starte(i: number): void {
+    const z = this.zustaende[i];
+    if (!z || z.laeuft || z.rest <= 0) return;
+    z.laeuft = true;
     this.sicherstellen();
     this.onTick();
   }
@@ -58,13 +69,18 @@ export class BlockTimer {
     const jetzt = Date.now();
     const dt = (jetzt - this.letzter) / 1000;
     this.letzter = jetzt;
-    for (const z of this.zustaende) {
-      if (!z.laeuft) continue;
+    const abgelaufen: number[] = [];
+    this.zustaende.forEach((z, i) => {
+      if (!z.laeuft) return;
       z.rest = Math.max(0, z.rest - dt);
-      if (z.rest <= 0) z.laeuft = false;
-    }
+      if (z.rest <= 0) {
+        z.laeuft = false;
+        abgelaufen.push(i);
+      }
+    });
     this.sicherstellen();
     this.onTick();
+    for (const i of abgelaufen) this.onAblauf(i);
   }
 
   stopp(): void {

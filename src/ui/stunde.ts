@@ -16,6 +16,8 @@ type StundenRoute = Extract<Route, { seite: 'stunde' }>;
 /** Wird gesetzt, wenn nach einem Routenwechsel ausdrücklich eine neue Stunde kommen soll. */
 let erzwingeNeu = false;
 
+/** So lange bleibt die Lösung nach Ablauf des Timers stehen, bevor es weitergeht. */
+const NACHLAUF_SEK = 30;
 const BUEHNE_B = 1920;
 const BUEHNE_H = 1080;
 const ROLLEN_NAME: Record<string, string> = {
@@ -36,6 +38,8 @@ export class StundenAnsicht {
   private seite = 0;
   private loesungAn = false;
   private timer!: BlockTimer;
+  /** läuft, während nach Ablauf eines Timers die Lösung gezeigt wird */
+  private nachlauf: { ende: number; intervall: number } | undefined;
   private readonly wurzel: HTMLElement;
   private readonly buehne: HTMLElement;
   private readonly rahmen: HTMLElement;
@@ -152,6 +156,7 @@ export class StundenAnsicht {
   }
 
   zerstoere(): void {
+    this.stoppeNachlauf();
     this.timer?.stopp();
     for (const f of this.aufraeumen) f();
   }
@@ -195,10 +200,12 @@ export class StundenAnsicht {
       this.zeigeFehler();
       return;
     }
+    this.stoppeNachlauf();
     this.timer?.stopp();
     this.timer = new BlockTimer(
       this.stunde.bloecke.map((b) => b.minuten),
       () => this.zeichneTimer(),
+      (i) => this.zeitUm(i),
     );
     this.block = 0;
     this.seite = 0;
@@ -283,7 +290,7 @@ export class StundenAnsicht {
     const timerKnopf = el('button', 'timer');
     timerKnopf.type = 'button';
     timerKnopf.title = 'Timer starten/anhalten (T)';
-    timerKnopf.addEventListener('click', () => this.timer.umschalten(this.block));
+    timerKnopf.addEventListener('click', () => this.timerTaste());
     folie.append(el('div', 'folie-kopf', [kopfLinks, punkte, timerKnopf]));
 
     // Arbeitsauftrag
@@ -312,6 +319,13 @@ export class StundenAnsicht {
     const lInhalt = el('div', 'loesung-inhalt');
     lInhalt.append(el('div', 'loesung-titel', ['Lösung']), ...renderBausteine(b.loesung));
     loesung.append(lInhalt);
+    if (this.nachlauf) {
+      const bleiben = this.knopf(ICON.uhr, 'Hier bleiben', 'Automatisches Weiterschalten abbrechen (Esc)', () => {
+        this.stoppeNachlauf();
+        this.zeichne();
+      });
+      loesung.append(el('div', 'nachlauf', [el('span', 'nachlauf-text'), bleiben]));
+    }
     folie.append(loesung);
 
     // Fuß
@@ -335,6 +349,7 @@ export class StundenAnsicht {
 
     this.buehne.replaceChildren(folie);
     this.zeichneTimer();
+    this.zeichneNachlauf();
     this.einpassen();
   }
 
@@ -374,10 +389,52 @@ export class StundenAnsicht {
     t.classList.toggle('bereit', !z.laeuft && z.rest > 0);
   }
 
+  private zeichneNachlauf(): void {
+    const t = this.buehne.querySelector<HTMLElement>('.nachlauf-text');
+    if (!t || !this.nachlauf) return;
+    const rest = Math.max(0, (this.nachlauf.ende - Date.now()) / 1000);
+    t.textContent = `Weiter zu Block ${this.block + 2} in ${formatZeit(rest)}`;
+  }
+
+  // ---------- Automatik nach Ablauf des Timers ----------
+
+  /** Timer ist abgelaufen: Lösung zeigen und nach NACHLAUF_SEK zum nächsten Block. */
+  private zeitUm(i: number): void {
+    if (i !== this.block) return;
+    this.stoppeNachlauf();
+    this.loesungAn = true;
+    if (this.block < this.stunde.bloecke.length - 1) {
+      const ende = Date.now() + NACHLAUF_SEK * 1000;
+      const intervall = window.setInterval(() => {
+        if (Date.now() >= ende) {
+          this.stoppeNachlauf();
+          this.zuBlock(this.block + 1);
+          this.timer.starte(this.block);
+        } else this.zeichneNachlauf();
+      }, 250);
+      this.nachlauf = { ende, intervall };
+    }
+    this.zeichne();
+  }
+
+  private stoppeNachlauf(): void {
+    if (this.nachlauf) window.clearInterval(this.nachlauf.intervall);
+    this.nachlauf = undefined;
+  }
+
+  /** T oder Klick auf den Timer; im Nachlauf heißt das: hier bleiben. */
+  private timerTaste(): void {
+    if (this.nachlauf) {
+      this.stoppeNachlauf();
+      this.zeichne();
+    } else this.timer.umschalten(this.block);
+  }
+
   // ---------- Steuerung ----------
 
   private zuBlock(i: number, seite = 0): void {
     if (i < 0 || i >= this.stunde.bloecke.length) return;
+    this.stoppeNachlauf();
     this.block = i;
     this.seite = seite;
     this.loesungAn = false;
@@ -385,6 +442,7 @@ export class StundenAnsicht {
   }
 
   private weiter(): void {
+    this.stoppeNachlauf();
     const n = seiten(this.stunde.bloecke[this.block]!.aufgabe.inhalt).length;
     if (this.seite < n - 1) {
       this.seite++;
@@ -393,6 +451,7 @@ export class StundenAnsicht {
   }
 
   private zurueck(): void {
+    this.stoppeNachlauf();
     if (this.seite > 0) {
       this.seite--;
       this.zeichne();
@@ -403,6 +462,7 @@ export class StundenAnsicht {
   }
 
   private loesungUmschalten(): void {
+    this.stoppeNachlauf();
     this.loesungAn = !this.loesungAn;
     this.zeichne();
   }
@@ -435,10 +495,13 @@ export class StundenAnsicht {
         break;
       case 't':
       case 'T':
-        this.timer.umschalten(this.block);
+        this.timerTaste();
         break;
       case 'Escape':
-        if (this.loesungAn) this.loesungUmschalten();
+        if (this.nachlauf) {
+          this.stoppeNachlauf();
+          this.zeichne();
+        } else if (this.loesungAn) this.loesungUmschalten();
         return;
       default:
         return;

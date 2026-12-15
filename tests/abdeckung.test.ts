@@ -20,11 +20,16 @@ describe('Abdeckung: jede Stufe × Fach hat eine 45-Minuten-Stunde', () => {
             const s = baueStunde({ stufe, fach, dauer, niveau, seed: seed * 101, nummer: seed % 5 });
             const wo = `Kl.${stufe} ${fach} ${niveau} ${dauer} Seed ${seed}`;
             expect(s.bloecke.length, `${wo}: Blockzahl`).toBeGreaterThanOrEqual(3);
-            expect(s.bloecke.length, `${wo}: Blockzahl`).toBeLessThanOrEqual(5);
+            expect(s.bloecke.length, `${wo}: Blockzahl`).toBeLessThanOrEqual(dauer === 45 ? 5 : 8);
             expect(s.bloecke.reduce((a, b) => a + b.minuten, 0), `${wo}: Minuten`).toBe(dauer);
             const fachBloecke = s.bloecke.filter((b) => b.rolle !== 'bewegung');
             expect(fachBloecke.length, `${wo}: Fachblöcke`).toBeGreaterThanOrEqual(3);
             for (const b of fachBloecke) expect(generator(b.generatorId)?.fach, `${wo}: ${b.generatorId}`).toBe(fach);
+            // Timer nie weit über der Richtdauer der Aufgabe
+            for (const b of s.bloecke) {
+              expect(b.minuten, `${wo}: ${b.generatorId} Zeit`).toBeLessThanOrEqual(generator(b.generatorId)!.dauerMin + 15);
+              expect(b.minuten % 5, `${wo}: 5er-Schritte`).toBe(0);
+            }
           }
         }
       }

@@ -64,8 +64,7 @@ export function baueStunde(a: StundenAnfrage): Stunde {
   // Die Blockplanung hängt von Dauer und Niveau ab, die Aufgaben selbst nicht von der Dauer.
   const planRng = Rng.aus(a.seed, a.nummer, a.stufe, a.fach, niveau, a.dauer, 'plan');
   const benutzt = new Set<string>();
-  const plan: { g: Generator; minuten: number }[] = [];
-  let uebrig = 0;
+  const plan: Generator[] = [];
 
   for (const slot of vorlage) {
     const fach = slot.fach ?? a.fach;
@@ -74,20 +73,27 @@ export function baueStunde(a: StundenAnfrage): Stunde {
       kand = passendeGeneratoren(fach, a.stufe, niveau, ERSATZ_ROLLEN).filter((g) => !benutzt.has(g.id));
     }
     const g = waehleGenerator(planRng, kand, slot);
-    if (!g) {
-      uebrig += slot.minuten;
-      continue;
-    }
+    if (!g) continue;
     benutzt.add(g.id);
-    plan.push({ g, minuten: slot.minuten });
-  }
-  // Minuten nicht besetzter Slots auf den längsten Fach-Block verteilen
-  if (uebrig > 0 && plan.length > 0) {
-    const ziel = plan.filter((p) => p.g.fach === a.fach).sort((x, y) => y.minuten - x.minuten)[0] ?? plan[0]!;
-    ziel.minuten += uebrig;
+    plan.push(g);
   }
 
-  const bloecke = plan.map((p) => fuehreAus(p.g, { ...a, niveau }, p.minuten));
+  // Reicht die realistische Arbeitszeit der Aufgaben nicht für die Stunde,
+  // kommen weitere Fachaufgaben vor den Abschlussblock.
+  const maxBloecke = a.dauer === 45 ? 5 : 8;
+  while (plan.length < maxBloecke && summe(plan.map(hoechstens)) < a.dauer) {
+    const frei = a.dauer - summe(plan.map(richtdauer));
+    const kand = passendeGeneratoren(a.fach, a.stufe, niveau, ERSATZ_ROLLEN).filter(
+      (g) => !benutzt.has(g.id) && richtdauer(g) <= frei,
+    );
+    if (kand.length === 0) break;
+    const g = rngGewichtet(planRng, kand);
+    benutzt.add(g.id);
+    plan.splice(Math.max(1, plan.length - 1), 0, g);
+  }
+
+  const minuten = verteileMinuten(plan, a.dauer, a.fach);
+  const bloecke = plan.map((g, i) => fuehreAus(g, { ...a, niveau }, minuten[i]!));
   return {
     ...a,
     niveau,
@@ -97,10 +103,55 @@ export function baueStunde(a: StundenAnfrage): Stunde {
   };
 }
 
+const summe = (xs: number[]) => xs.reduce((x, y) => x + y, 0);
+const rngGewichtet = (rng: Rng, liste: Generator[]) => rng.gewichtet(liste, (g) => g.gewicht ?? 1);
+
+/** Richtdauer der Aufgabe (mind. 5 min, in 5er-Schritten). */
+const richtdauer = (g: Generator) => Math.max(5, Math.round(g.dauerMin / 5) * 5);
+/** Länger als das Anderthalbfache der Richtdauer soll kein Timer laufen. */
+const hoechstens = (g: Generator) => Math.max(richtdauer(g), Math.ceil((g.dauerMin * 1.5) / 5) * 5);
+
+/**
+ * Verteilt die Stundendauer in 5-Minuten-Schritten auf die Blöcke: jeder Block
+ * bekommt seine Richtdauer, Restzeit geht reihum an Blöcke unter ihrer Obergrenze.
+ * Nur wenn das Fach nicht genug Aufgaben hat, wird darüber hinaus gedehnt.
+ */
+export function verteileMinuten(plan: Generator[], dauer: number, fach: string): number[] {
+  const m = plan.map(richtdauer);
+  const grenze = plan.map(hoechstens);
+  let rest = dauer - summe(m);
+  // zu viel: längste Blöcke kürzen
+  while (rest < 0) {
+    const i = m.indexOf(Math.max(...m));
+    if (m[i]! <= 5) break;
+    m[i]! -= 5;
+    rest += 5;
+  }
+  const dehnbar = plan.map((_, i) => i).filter((i) => plan[i]!.fach === fach);
+  const reihum = (darfUeber: boolean) => {
+    let verteilt = true;
+    while (rest > 0 && verteilt) {
+      verteilt = false;
+      // längere Aufgaben zuerst: dort fällt zusätzliche Zeit am wenigsten auf
+      for (const i of [...dehnbar].sort((x, y) => plan[y]!.dauerMin - plan[x]!.dauerMin || x - y)) {
+        if (rest <= 0) break;
+        if (!darfUeber && m[i]! >= grenze[i]!) continue;
+        m[i]! += 5;
+        rest -= 5;
+        verteilt = true;
+      }
+    }
+  };
+  reihum(false);
+  reihum(true);
+  if (rest > 0 && m.length) m[0]! += rest; // nur ohne Fachblöcke denkbar
+  return m;
+}
+
 function hinweisText(bloecke: Block[]): string {
   const saetze = [
-    `Die Stunde hat ${bloecke.length} Blöcke. Zeigen Sie sie nacheinander (Pfeiltasten) und starten Sie jeweils den Timer (T).`,
-    'Lassen Sie die Klasse still arbeiten und blenden Sie am Ende eines Blocks die Lösung ein (L).',
+    `Die Stunde hat ${bloecke.length} Blöcke. Starten Sie den Timer (T): Ist die Zeit um, erscheint 30 Sekunden lang die Lösung, dann geht es mit laufendem Timer zum nächsten Block.`,
+    'Pfeiltasten, L oder T unterbrechen den Ablauf jederzeit.',
   ];
   if (bloecke.some((b) => b.rolle === 'schreiben')) {
     saetze.push('Die Texte aus dem Schreibblock sammeln Sie am Ende ein und legen sie der Fachlehrkraft ins Fach.');

@@ -14,9 +14,13 @@ ohne Kopien, ohne Anmeldung.
 ## 1. Bedienung für Lehrkräfte
 
 Klasse und Fach antippen – die Stunde (45 oder 90 Minuten) erscheint sofort mit
-3–5 Blöcken, jeder mit Arbeitsauftrag, Zeit und Ergebnissicherung. Mit **→ / ←**
+mehreren Blöcken (45 min: 3–5, 90 min: bis zu 8), jeder mit Arbeitsauftrag,
+Zeit und Ergebnissicherung. Die Zeiten richten sich nach dem Umfang der
+Aufgabe, meist 5–15 Minuten. Mit **→ / ←**
 (oder Presenter-Fernbedienung) blättern Sie durch die Blöcke, **T** startet den
-Timer, **L** blendet die Lösung ein und aus. **N** erzeugt eine ganz neue
+Timer, **L** blendet die Lösung ein und aus. Ist die Zeit um, steht die Lösung
+30 Sekunden lang da, dann folgt automatisch der nächste Block mit laufendem
+Timer; jede Taste (→, ←, L, T, Esc) oder „Hier bleiben“ unterbricht das. **N** erzeugt eine ganz neue
 Stunde, **F** schaltet Vollbild ein; „Ablauf“ oben rechts erklärt
 den Ablauf in drei Sätzen. Wer die Klasse (z. B. „7b“) einträgt, bekommt beim
 nächsten Mal andere Aufgaben, und der Code unten rechts (z. B. `4F2A-3`) holt
@@ -27,10 +31,10 @@ genau diese Stunde jederzeit wieder.
 | → / Bild ↓ | nächster Block / nächste Seite |
 | ← / Bild ↑ | zurück |
 | L | Lösung ein/aus |
-| T | Timer starten/anhalten |
+| T | Timer starten/anhalten; nach Ablauf: hier bleiben |
 | N | neue Stunde |
 | F | Vollbild |
-| Esc | Lösung schließen |
+| Esc | automatisches Weiterschalten abbrechen / Lösung schließen |
 
 Für Klasse 5–10 gibt es oben die Niveaus **G / M / E** (Standard: M).
 
