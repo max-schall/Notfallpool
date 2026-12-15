@@ -136,7 +136,7 @@ registriere({
 
 Zufall immer über `rng` (nie `Math.random`), damit der Code unten rechts die
 Stunde exakt wiederherstellt. Mathe-Generatoren (und einige Sach-Generatoren wie
-Klimadiagramm oder Binärzahlen) geben zusätzlich `pruefung` zurück; der Test
+Klimadiagramm, Binärzahlen oder Notenwerte) geben zusätzlich `pruefung` zurück; der Test
 rechnet jede Lösung unabhängig nach.
 
 **Ein Sach- oder Nebenfach ergänzen:** Für Fächer ohne eigene Rechen-Generatoren

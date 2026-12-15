@@ -1,0 +1,200 @@
+{
+ "id": "franzoesisch.schreibimpulse",
+ "titel": "Französisch: Schreibimpulse",
+ "fach": "franzoesisch",
+ "stufen": [
+  6,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "fs-001",
+   "auftrag": "Stelle dich auf Französisch vor: Name, Alter, Wohnort, Familie, Haustier. Schreibe mindestens fünf Sätze.",
+   "hilfen": [
+    "Je m'appelle …",
+    "J'ai … ans.",
+    "J'habite à …",
+    "J'ai un frère / une sœur.",
+    "J'ai un chien / un chat."
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "fs-002",
+   "auftrag": "Beschreibe dein Zimmer. Was gibt es darin?",
+   "hilfen": [
+    "Dans ma chambre, il y a …",
+    "un lit, une table, une armoire",
+    "Ma chambre est grande / petite.",
+    "J'aime ma chambre parce que …"
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "fs-003",
+   "auftrag": "Schreibe eine Einladung zu deiner Geburtstagsfeier.",
+   "hilfen": [
+    "Salut …!",
+    "Je fais une fête le …",
+    "à … heures",
+    "chez moi",
+    "Tu viens ?"
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "fs-004",
+   "auftrag": "Was isst und trinkst du gern – und was nicht?",
+   "hilfen": [
+    "J'aime …",
+    "Je n'aime pas …",
+    "J'adore …",
+    "Je déteste …",
+    "le pain, la pomme, le fromage …"
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "fs-005",
+   "auftrag": "Stelle deine Familie vor.",
+   "hilfen": [
+    "Voilà ma famille.",
+    "Ma mère s'appelle …",
+    "Mon père est …",
+    "Mon frère / Ma sœur a … ans."
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "fs-006",
+   "auftrag": "Beschreibe deine Schule und deine Klasse.",
+   "hilfen": [
+    "Mon école s'appelle …",
+    "Dans ma classe, il y a … élèves.",
+    "J'aime / Je n'aime pas …",
+    "La récréation est à … heures."
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "fs-007",
+   "auftrag": "Schreibe eine Postkarte aus dem Urlaub an eine Freundin oder einen Freund.",
+   "hilfen": [
+    "Salut …!",
+    "Je suis à …",
+    "Il fait beau / Il pleut.",
+    "Je vais à la plage / en ville.",
+    "Bisous, …"
+   ],
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fs-008",
+   "auftrag": "Schreibe eine E-Mail an deine Austauschpartnerin oder deinen Austauschpartner in Frankreich.",
+   "hilfen": [
+    "Chère … / Cher …",
+    "Je m'appelle … et j'ai … ans.",
+    "Mes loisirs sont …",
+    "Et toi ? Qu'est-ce que tu aimes faire ?",
+    "À bientôt !"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fs-009",
+   "auftrag": "Was hast du letztes Wochenende gemacht? Schreibe im passé composé.",
+   "hilfen": [
+    "Samedi, j'ai …",
+    "Dimanche, je suis allé(e) …",
+    "J'ai regardé / J'ai joué …",
+    "C'était super / nul."
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fs-010",
+   "auftrag": "Stelle deine Stadt oder dein Dorf vor.",
+   "hilfen": [
+    "J'habite à …",
+    "C'est une ville / un village …",
+    "Il y a un parc, une piscine …",
+    "Ce que j'aime ici, c'est …"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fs-011",
+   "auftrag": "Schreibe einen kurzen Dialog im Café: bestellen und bezahlen.",
+   "hilfen": [
+    "Bonjour, je voudrais …",
+    "Qu'est-ce que vous prenez ?",
+    "Ça fait combien ?",
+    "Voilà, merci. Au revoir !"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fs-012",
+   "auftrag": "Was möchtest du später machen? Schreibe über deine Pläne (futur proche).",
+   "hilfen": [
+    "Plus tard, je vais …",
+    "Je voudrais devenir …",
+    "Je vais habiter à …",
+    "parce que …"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fs-013",
+   "auftrag": "Beschreibe einen Film oder eine Serie, die du magst.",
+   "hilfen": [
+    "Mon film préféré, c'est …",
+    "C'est l'histoire de …",
+    "Le personnage principal est …",
+    "Je l'aime parce que …"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  }
+ ]
+}

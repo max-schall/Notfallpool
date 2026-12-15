@@ -1,0 +1,1334 @@
+{
+ "id": "franzoesisch.vokabeln",
+ "titel": "Französisch: Vokabeln",
+ "fach": "franzoesisch",
+ "stufen": [
+  6,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "fv-001",
+   "fr": "livre",
+   "de": "Buch",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-002",
+   "fr": "cahier",
+   "de": "Heft",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-003",
+   "fr": "stylo",
+   "de": "Kuli",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-004",
+   "fr": "crayon",
+   "de": "Bleistift",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-005",
+   "fr": "gomme",
+   "de": "Radiergummi",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-006",
+   "fr": "règle",
+   "de": "Lineal",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-007",
+   "fr": "trousse",
+   "de": "Federmäppchen",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-008",
+   "fr": "sac",
+   "de": "Tasche",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-009",
+   "fr": "table",
+   "de": "Tisch",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-010",
+   "fr": "chaise",
+   "de": "Stuhl",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-011",
+   "fr": "classe",
+   "de": "Klasse",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-012",
+   "fr": "professeur",
+   "de": "Lehrkraft",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-013",
+   "fr": "élève",
+   "de": "Schüler/Schülerin",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-014",
+   "fr": "cantine",
+   "de": "Kantine",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-015",
+   "fr": "récréation",
+   "de": "Pause",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-016",
+   "fr": "école",
+   "de": "Schule",
+   "thema": "Schule",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-017",
+   "fr": "mère",
+   "de": "Mutter",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-018",
+   "fr": "père",
+   "de": "Vater",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-019",
+   "fr": "frère",
+   "de": "Bruder",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-020",
+   "fr": "sœur",
+   "de": "Schwester",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-021",
+   "fr": "grand-mère",
+   "de": "Großmutter",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-022",
+   "fr": "grand-père",
+   "de": "Großvater",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-023",
+   "fr": "ami",
+   "de": "Freund",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-024",
+   "fr": "amie",
+   "de": "Freundin",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-025",
+   "fr": "famille",
+   "de": "Familie",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-026",
+   "fr": "chien",
+   "de": "Hund",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-027",
+   "fr": "chat",
+   "de": "Katze",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-028",
+   "fr": "oiseau",
+   "de": "Vogel",
+   "thema": "Familie",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-029",
+   "fr": "maison",
+   "de": "Haus",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-030",
+   "fr": "appartement",
+   "de": "Wohnung",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-031",
+   "fr": "chambre",
+   "de": "Zimmer",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-032",
+   "fr": "cuisine",
+   "de": "Küche",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-033",
+   "fr": "salle de bains",
+   "de": "Badezimmer",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-034",
+   "fr": "jardin",
+   "de": "Garten",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-035",
+   "fr": "lit",
+   "de": "Bett",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-036",
+   "fr": "fenêtre",
+   "de": "Fenster",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-037",
+   "fr": "porte",
+   "de": "Tür",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-038",
+   "fr": "armoire",
+   "de": "Schrank",
+   "thema": "Wohnen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-039",
+   "fr": "pain",
+   "de": "Brot",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-040",
+   "fr": "fromage",
+   "de": "Käse",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-041",
+   "fr": "pomme",
+   "de": "Apfel",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-042",
+   "fr": "eau",
+   "de": "Wasser",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-043",
+   "fr": "lait",
+   "de": "Milch",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-044",
+   "fr": "croissant",
+   "de": "Hörnchen",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-045",
+   "fr": "gâteau",
+   "de": "Kuchen",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-046",
+   "fr": "poisson",
+   "de": "Fisch",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-047",
+   "fr": "salade",
+   "de": "Salat",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-048",
+   "fr": "glace",
+   "de": "Eis",
+   "thema": "Essen",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-049",
+   "fr": "ville",
+   "de": "Stadt",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-050",
+   "fr": "rue",
+   "de": "Straße",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-051",
+   "fr": "gare",
+   "de": "Bahnhof",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-052",
+   "fr": "magasin",
+   "de": "Geschäft",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-053",
+   "fr": "boulangerie",
+   "de": "Bäckerei",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-054",
+   "fr": "cinéma",
+   "de": "Kino",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-055",
+   "fr": "piscine",
+   "de": "Schwimmbad",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-056",
+   "fr": "parc",
+   "de": "Park",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-057",
+   "fr": "vélo",
+   "de": "Fahrrad",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-058",
+   "fr": "bus",
+   "de": "Bus",
+   "thema": "Stadt",
+   "stufen": [
+    6,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-059",
+   "fr": "bonjour",
+   "de": "guten Tag",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-060",
+   "fr": "merci",
+   "de": "danke",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-061",
+   "fr": "s'il te plaît",
+   "de": "bitte (zu einer Person, die man duzt)",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-062",
+   "fr": "au revoir",
+   "de": "auf Wiedersehen",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-063",
+   "fr": "oui",
+   "de": "ja",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-064",
+   "fr": "non",
+   "de": "nein",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-065",
+   "fr": "aujourd'hui",
+   "de": "heute",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-066",
+   "fr": "demain",
+   "de": "morgen",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-067",
+   "fr": "grand",
+   "de": "groß",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-068",
+   "fr": "petit",
+   "de": "klein",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-069",
+   "fr": "beau",
+   "de": "schön",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-070",
+   "fr": "content",
+   "de": "zufrieden, froh",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-071",
+   "fr": "souvent",
+   "de": "oft",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-072",
+   "fr": "toujours",
+   "de": "immer",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-073",
+   "fr": "avec",
+   "de": "mit",
+   "thema": "Alltag",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fv-074",
+   "fr": "match",
+   "de": "Spiel (Sport)",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-075",
+   "fr": "musique",
+   "de": "Musik",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-076",
+   "fr": "chanson",
+   "de": "Lied",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-077",
+   "fr": "film",
+   "de": "Film",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-078",
+   "fr": "jeu vidéo",
+   "de": "Videospiel",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-079",
+   "fr": "week-end",
+   "de": "Wochenende",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-080",
+   "fr": "vacances",
+   "de": "Ferien (Plural)",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-081",
+   "fr": "plage",
+   "de": "Strand",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-082",
+   "fr": "mer",
+   "de": "Meer",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-083",
+   "fr": "montagne",
+   "de": "Gebirge",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-084",
+   "fr": "voyage",
+   "de": "Reise",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-085",
+   "fr": "billet",
+   "de": "Fahrkarte",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-086",
+   "fr": "hôtel",
+   "de": "Hotel",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-087",
+   "fr": "pays",
+   "de": "Land",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-088",
+   "fr": "fête",
+   "de": "Fest, Party",
+   "thema": "Freizeit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-089",
+   "fr": "tête",
+   "de": "Kopf",
+   "thema": "Körper und Gesundheit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-090",
+   "fr": "main",
+   "de": "Hand",
+   "thema": "Körper und Gesundheit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-091",
+   "fr": "pied",
+   "de": "Fuß",
+   "thema": "Körper und Gesundheit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-092",
+   "fr": "ventre",
+   "de": "Bauch",
+   "thema": "Körper und Gesundheit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-093",
+   "fr": "médecin",
+   "de": "Arzt/Ärztin",
+   "thema": "Körper und Gesundheit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-094",
+   "fr": "pharmacie",
+   "de": "Apotheke",
+   "thema": "Körper und Gesundheit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-095",
+   "fr": "santé",
+   "de": "Gesundheit",
+   "thema": "Körper und Gesundheit",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-096",
+   "fr": "ordinateur",
+   "de": "Computer",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-097",
+   "fr": "portable",
+   "de": "Handy",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-098",
+   "fr": "message",
+   "de": "Nachricht",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-099",
+   "fr": "réseau social",
+   "de": "soziales Netzwerk",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-100",
+   "fr": "environnement",
+   "de": "Umwelt",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-101",
+   "fr": "déchet",
+   "de": "Abfall",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-102",
+   "fr": "forêt",
+   "de": "Wald",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-103",
+   "fr": "arbre",
+   "de": "Baum",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-104",
+   "fr": "temps",
+   "de": "Wetter, Zeit",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-105",
+   "fr": "pluie",
+   "de": "Regen",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-106",
+   "fr": "soleil",
+   "de": "Sonne",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "m"
+  },
+  {
+   "id": "fv-107",
+   "fr": "neige",
+   "de": "Schnee",
+   "thema": "Umwelt und Medien",
+   "stufen": [
+    8,
+    10
+   ],
+   "genus": "f"
+  },
+  {
+   "id": "fv-108",
+   "fr": "vouloir",
+   "de": "wollen",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-109",
+   "fr": "pouvoir",
+   "de": "können",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-110",
+   "fr": "devoir",
+   "de": "müssen",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-111",
+   "fr": "prendre",
+   "de": "nehmen",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-112",
+   "fr": "comprendre",
+   "de": "verstehen",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-113",
+   "fr": "attendre",
+   "de": "warten",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-114",
+   "fr": "répondre",
+   "de": "antworten",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-115",
+   "fr": "partir",
+   "de": "weggehen, abfahren",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-116",
+   "fr": "dormir",
+   "de": "schlafen",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-117",
+   "fr": "lire",
+   "de": "lesen",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-118",
+   "fr": "écrire",
+   "de": "schreiben",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-119",
+   "fr": "d'abord",
+   "de": "zuerst",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-120",
+   "fr": "ensuite",
+   "de": "dann",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-121",
+   "fr": "enfin",
+   "de": "schließlich",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-122",
+   "fr": "pourtant",
+   "de": "trotzdem",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "fv-123",
+   "fr": "parce que",
+   "de": "weil",
+   "thema": "Verben und Ausdrücke",
+   "stufen": [
+    8,
+    10
+   ]
+  }
+ ]
+}

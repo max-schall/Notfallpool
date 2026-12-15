@@ -45,3 +45,24 @@ describe('Sach-Spezialgeneratoren', () => {
       }
   });
 });
+
+import { NOTENWOERTER, notenBuchstabe, notenName, taktSumme } from '../src/generatoren/sach/musisch';
+describe('Musik', () => {
+  it('Notennamen im Violinschlüssel', () => {
+    expect(notenName(0)).toBe("e'"); // unterste Linie
+    expect(notenName(2)).toBe("g'"); // zweite Linie
+    expect(notenName(-2)).toBe("c'");
+    expect(notenName(4)).toBe("h'"); // Mittellinie
+    expect(notenName(5)).toBe("c''");
+    expect(notenName(8)).toBe("f''"); // oberste Linie
+    expect(notenName(10)).toBe("a''");
+  });
+  it('Notenwörter bestehen nur aus Notennamen', () => {
+    const erlaubt = new Set(Array.from({ length: 13 }, (_, i) => notenBuchstabe(i - 2).toUpperCase()));
+    for (const w of NOTENWOERTER) for (const b of w.wort) expect(erlaubt.has(b), w.wort).toBe(true);
+  });
+  it('Taktsummen', () => {
+    expect(taktSumme(['h', 'v', 'aa'])).toBe(4);
+    expect(taktSumme(['v', 'a'])).toBe(1.5);
+  });
+});

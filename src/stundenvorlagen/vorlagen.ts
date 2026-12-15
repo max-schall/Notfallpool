@@ -64,6 +64,21 @@ const SACH_KLEIN: Vorlage = {
   90: [s(['einstieg', 'spiel'], 15), s(['uebung', 'spiel'], 20), bewegung(5), s(['anwendung', 'lesen'], 25), s(['schreiben', 'diskussion'], 25)],
 };
 
+/** Kunst: ein großer Zeichenauftrag in der Mitte der Stunde. */
+const KUNST: Vorlage = {
+  45: [s(['einstieg', 'spiel'], 10), s('anwendung', 25), s(['diskussion', 'schreiben'], 10)],
+  90: [s(['einstieg', 'spiel'], 10), s('uebung', 15), s('anwendung', 45), s(['diskussion', 'schreiben'], 20)],
+};
+const KUNST_KLEIN: Vorlage = {
+  45: [s(['einstieg', 'spiel'], 10), bewegung(5), s('anwendung', 20), s(['diskussion', 'schreiben'], 10)],
+  90: [s(['einstieg', 'spiel'], 10), s(['uebung', 'spiel'], 15), bewegung(5), s('anwendung', 40), s(['diskussion', 'schreiben'], 20)],
+};
+/** Sport im Klassenzimmer: Theorie plus eine Bewegungspause. */
+const SPORT: Vorlage = {
+  45: [s(['einstieg', 'spiel'], 10), bewegung(5), s('uebung', 15), s(['anwendung', 'diskussion'], 15)],
+  90: [s(['einstieg', 'spiel'], 10), bewegung(10), s('uebung', 20), s('anwendung', 20), s(['schreiben', 'diskussion'], 30)],
+};
+
 export function vorlageFuer(fach: string, stufe: number): Vorlage {
   const klein = stufe <= 2;
   switch (fach) {
@@ -74,6 +89,11 @@ export function vorlageFuer(fach: string, stufe: number): Vorlage {
     case 'englisch':
     case 'franzoesisch':
       return stufe <= 4 ? SPRACHE_KLEIN : SPRACHE;
+    case 'kunst_werken':
+    case 'bildende_kunst':
+      return klein ? KUNST_KLEIN : KUNST;
+    case 'sport':
+      return SPORT;
     default:
       return klein ? SACH_KLEIN : SACH;
   }

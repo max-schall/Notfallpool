@@ -49,7 +49,7 @@ function pruefe(p: Pruef, wo: string): void {
 }
 
 /** Außerhalb von Mathe: Generatoren mit berechneten Lösungen (Klimadiagramm, Binärzahlen, Caesar, Zeitstrahl). */
-const RECHNENDE = ['geographie.klimadiagramm', 'informatik.binaer', 'informatik.caesar', 'geschichte.zeitstrahl'];
+const RECHNENDE = ['geographie.klimadiagramm', 'informatik.binaer', 'informatik.caesar', 'geschichte.zeitstrahl', 'musik.noten', 'musik.rhythmus'];
 
 describe('Berechnete Lösungen werden nachgerechnet', () => {
   const gens = alleGeneratoren().filter((g) => g.fach === 'mathe' || RECHNENDE.includes(g.id));

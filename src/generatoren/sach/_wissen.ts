@@ -136,7 +136,14 @@ const TYPEN: Typdef<WissensItem>[] = [
           : 'Quiz-Runde: Bildet Teams zu viert. Schreibt zu jeder Frage eure Antwort auf. Jede richtige Antwort gibt einen Punkt.',
         sicherung: klein(ctx) ? 'Wir schauen die Antworten zusammen an.' : 'Am Ende werden die Punkte gezählt. Welches Team gewinnt?',
         zusatz: klein(ctx) ? 'Fertig? Denke dir selbst eine Quizfrage aus.' : 'Schnell fertig? Schreibt eine eigene Quizfrage für die anderen Teams.',
-        inhalt: [{ t: 'liste', nummeriert: true, items: fragen.map((f) => f.text) }],
+        // Kl. 1–2 (große Schrift): drei Fragen pro Seite, durchgehend nummeriert
+        inhalt: klein(ctx)
+          ? [
+              { t: 'liste', nummeriert: false, items: fragen.slice(0, 3).map((f, i) => `**${i + 1}.** ${f.text}`) },
+              { t: 'seitenumbruch' },
+              { t: 'liste', nummeriert: false, items: fragen.slice(3).map((f, i) => `**${i + 4}.** ${f.text}`) },
+            ]
+          : [{ t: 'liste', nummeriert: true, items: fragen.map((f) => f.text) }],
         loesung: [{ t: 'liste', nummeriert: true, items: fragen.map((f) => f.loesung) }],
       };
     },

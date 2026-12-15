@@ -143,5 +143,8 @@ export const ITEM_SCHEMATA: Record<string, z.ZodType> = {
   'englisch.sprechfragen': mitStufen({ frage: Text.regex(/\?$/) }),
   'englisch.rollenspiele': mitStufen({ situation: Text, rollen: z.array(Text).length(2), redemittel: z.array(Text).min(3) }),
   'englisch.kommandos': mitStufen({ en: Text, de: Text }),
+  // ------------------------------------------------------------------ Französisch
+  'franzoesisch.vokabeln': mitStufen({ fr: Text, de: Text, thema: Text, genus: z.enum(['m', 'f']).optional() }),
+  'franzoesisch.schreibimpulse': mitStufen({ auftrag: Text, hilfen: z.array(Text).min(2) }),
   ...Object.fromEntries(WISSENS_FAECHER.map((f) => [`${f}.wissen`, WissensItem])),
 };
