@@ -60,7 +60,7 @@ const TEXTE = items<Lesetext>(ltBank);
 registriere({
   id: 'englisch.lesen',
   fach: 'englisch',
-  stufen: [5, 10],
+  stufen: [3, 10],
   niveaus: ALLE,
   dauerMin: 15,
   typ: 'lesen',
@@ -74,7 +74,7 @@ registriere({
     const absaetze = t!.text.map((a) => mitNamen(a, n1, n2));
     const fragen = t!.fragen.map((f) => ({ frage: mitNamen(f.frage, n1, n2), antwort: mitNamen(f.antwort, n1, n2) }));
     const auswahl = niveau === 'G' ? fragen.slice(0, -1) : fragen;
-    const seiten = aufSeiten(absaetze, ctx.stufe <= 6 ? 70 : 85);
+    const seiten = aufSeiten(absaetze, ctx.stufe <= 4 ? 45 : ctx.stufe <= 6 ? 70 : 85);
     const inhalt: Baustein[] = [];
     seiten.forEach((s, i) => {
       if (i > 0) inhalt.push({ t: 'seitenumbruch' });

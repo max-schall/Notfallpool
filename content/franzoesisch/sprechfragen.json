@@ -1,0 +1,229 @@
+{
+ "id": "franzoesisch.sprechfragen",
+ "titel": "Französisch: Sprechfragen",
+ "fach": "franzoesisch",
+ "stufen": [
+  6,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "fsf-001",
+   "frage": "Comment tu t'appelles ?",
+   "de": "Wie heißt du?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-002",
+   "frage": "Tu as quel âge ?",
+   "de": "Wie alt bist du?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-003",
+   "frage": "Tu habites où ?",
+   "de": "Wo wohnst du?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-004",
+   "frage": "Ça va ?",
+   "de": "Wie geht's?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-005",
+   "frage": "Tu as des frères et sœurs ?",
+   "de": "Hast du Geschwister?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-006",
+   "frage": "Tu as un animal ?",
+   "de": "Hast du ein Haustier?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-007",
+   "frage": "Quelle est ta couleur préférée ?",
+   "de": "Was ist deine Lieblingsfarbe?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-008",
+   "frage": "Tu aimes le sport ?",
+   "de": "Magst du Sport?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-009",
+   "frage": "Qu'est-ce que tu aimes manger ?",
+   "de": "Was isst du gern?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-010",
+   "frage": "Qu'est-ce que tu n'aimes pas ?",
+   "de": "Was magst du nicht?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-011",
+   "frage": "Quelle est ta matière préférée ?",
+   "de": "Was ist dein Lieblingsfach?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-012",
+   "frage": "Quelle musique est-ce que tu écoutes ?",
+   "de": "Welche Musik hörst du?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-013",
+   "frage": "Qu'est-ce que tu fais le week-end ?",
+   "de": "Was machst du am Wochenende?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-014",
+   "frage": "Tu vas à l'école comment ?",
+   "de": "Wie kommst du zur Schule?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-015",
+   "frage": "C'est quand, ton anniversaire ?",
+   "de": "Wann hast du Geburtstag?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-016",
+   "frage": "Tu parles quelles langues ?",
+   "de": "Welche Sprachen sprichst du?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-017",
+   "frage": "Tu préfères la mer ou la montagne ?",
+   "de": "Magst du lieber das Meer oder die Berge?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-018",
+   "frage": "Tu préfères les chiens ou les chats ?",
+   "de": "Magst du lieber Hunde oder Katzen?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-019",
+   "frage": "Qu'est-ce qu'il y a dans ton sac ?",
+   "de": "Was ist in deiner Tasche?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-020",
+   "frage": "Quel temps fait-il aujourd'hui ?",
+   "de": "Wie ist heute das Wetter?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-021",
+   "frage": "Tu te lèves à quelle heure ?",
+   "de": "Um wie viel Uhr stehst du auf?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-022",
+   "frage": "Qu'est-ce que tu fais après l'école ?",
+   "de": "Was machst du nach der Schule?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-023",
+   "frage": "Quel est ton film préféré ?",
+   "de": "Was ist dein Lieblingsfilm?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsf-024",
+   "frage": "Comment est ta chambre ?",
+   "de": "Wie ist dein Zimmer?",
+   "stufen": [
+    6,
+    10
+   ]
+  }
+ ]
+}

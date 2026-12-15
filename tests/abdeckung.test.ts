@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { alleKombinationen } from '../src/kern/config';
 import { generator, hatInhalte } from '../src/kern/registry';
-import { baueStunde } from '../src/kern/stundenbauer';
+import { baueStunde, hoechstens } from '../src/kern/stundenbauer';
 import type { Niveau } from '../src/kern/typen';
 import './hilfen/alle';
 
@@ -25,9 +25,9 @@ describe('Abdeckung: jede Stufe × Fach hat eine 45-Minuten-Stunde', () => {
             const fachBloecke = s.bloecke.filter((b) => b.rolle !== 'bewegung');
             expect(fachBloecke.length, `${wo}: Fachblöcke`).toBeGreaterThanOrEqual(3);
             for (const b of fachBloecke) expect(generator(b.generatorId)?.fach, `${wo}: ${b.generatorId}`).toBe(fach);
-            // Timer nie weit über der Richtdauer der Aufgabe
+            // Kein Timer läuft mehr als 5 Minuten über der Richtdauer
             for (const b of s.bloecke) {
-              expect(b.minuten, `${wo}: ${b.generatorId} Zeit`).toBeLessThanOrEqual(generator(b.generatorId)!.dauerMin + 15);
+              expect(b.minuten, `${wo}: ${b.generatorId} Zeit`).toBeLessThanOrEqual(hoechstens(generator(b.generatorId)!));
               expect(b.minuten % 5, `${wo}: 5er-Schritte`).toBe(0);
             }
           }

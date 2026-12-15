@@ -1,0 +1,164 @@
+{
+ "id": "englisch.dialoge",
+ "titel": "Mini dialogues (Nachsprechen und Spielen)",
+ "fach": "englisch",
+ "stufen": [
+  1,
+  4
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "hinweis": "… = Lücke, die die Kinder selbst füllen. Zeilen abwechselnd A und B.",
+ "items": [
+  {
+   "id": "dia-001",
+   "titel": "Hello!",
+   "zeilen": [
+    "Hello! What's your name?",
+    "My name is … What's your name?",
+    "I'm … Nice to meet you!",
+    "Nice to meet you, too!"
+   ],
+   "de": "Sich begrüßen und nach dem Namen fragen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-002",
+   "titel": "How are you?",
+   "zeilen": [
+    "Good morning! How are you?",
+    "I'm fine, thank you. And you?",
+    "I'm great! Bye-bye!",
+    "Goodbye! See you!"
+   ],
+   "de": "Fragen, wie es jemandem geht",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-003",
+   "titel": "How old are you?",
+   "zeilen": [
+    "How old are you?",
+    "I'm … How old are you?",
+    "I'm …, too! / I'm …",
+    "Cool! Let's play!"
+   ],
+   "de": "Nach dem Alter fragen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-004",
+   "titel": "My favourite colour",
+   "zeilen": [
+    "What's your favourite colour?",
+    "My favourite colour is … And you?",
+    "I like …!",
+    "That's a nice colour!"
+   ],
+   "de": "Über Lieblingsfarben sprechen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-005",
+   "titel": "Are you hungry?",
+   "zeilen": [
+    "Are you hungry?",
+    "Yes, I am!",
+    "Here is an apple for you.",
+    "Thank you! Yummy!"
+   ],
+   "de": "Jemandem etwas zu essen anbieten",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-006",
+   "titel": "Can I have the pencil?",
+   "zeilen": [
+    "Can I have the pencil, please?",
+    "Yes, of course. Here you are.",
+    "Thank you very much!",
+    "You're welcome!"
+   ],
+   "de": "Höflich um etwas bitten",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-007",
+   "titel": "Do you like pizza?",
+   "zeilen": [
+    "Do you like pizza?",
+    "Yes, I do! I love pizza. Do you like cheese?",
+    "No, I don't. I like …",
+    "Okay!"
+   ],
+   "de": "Sagen, was man mag",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-008",
+   "titel": "Have you got a pet?",
+   "zeilen": [
+    "Have you got a pet?",
+    "Yes, I have. I've got a … / No, I haven't.",
+    "What animals do you like?",
+    "I like …"
+   ],
+   "de": "Über Haustiere sprechen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-009",
+   "titel": "Let's play!",
+   "zeilen": [
+    "Let's play football!",
+    "No, thanks. I'm tired.",
+    "Let's read a book!",
+    "Good idea!"
+   ],
+   "de": "Etwas vorschlagen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dia-010",
+   "titel": "Happy birthday!",
+   "zeilen": [
+    "Happy birthday!",
+    "Thank you!",
+    "This is for you.",
+    "Wow, a ball! I love it!"
+   ],
+   "de": "Zum Geburtstag gratulieren",
+   "stufen": [
+    1,
+    4
+   ]
+  }
+ ]
+}

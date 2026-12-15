@@ -82,3 +82,21 @@ export function bestimmterArtikel(wort: string, genus: 'm' | 'f'): string {
 export function hatRegelPlural(wort: string): boolean {
   return !/(s|x|z|eau|au|eu|al)$/.test(wort) && !wort.includes(' ') && !wort.includes('-');
 }
+
+export type Verneinung = 'pas' | 'plus' | 'jamais';
+
+/** Verneinte Form: je ne parle pas, elle n'aime plus. */
+export function verneine(verb: string, p: Pronomen, art: Verneinung = 'pas'): string {
+  const f = verbform(verb, p);
+  return `${p} ${/^[aeiouhéèêâ]/i.test(f) ? "n'" : 'ne '}${f} ${art}`;
+}
+
+/** Uhrzeit in der Umgangssprache, 1–10 Uhr (ohne midi/minuit): 3:45 → „Il est quatre heures moins le quart.“ */
+export function uhrzeitFr(h: number, m: number): string {
+  if (!Number.isInteger(h) || h < 1 || h > 10 || !Number.isInteger(m) || m < 0 || m > 59) throw new Error(`uhrzeitFr: ${h}:${m}`);
+  const stunde = (x: number) => (x === 1 ? 'une heure' : `${zahlFr(x)} heures`);
+  // bei „minute(s)“ als gedachtem Bezugswort steht die weibliche Form: deux heures vingt et une
+  const minute = (x: number) => (x % 10 === 1 && x !== 11 ? `${zahlFr(x)}e` : zahlFr(x));
+  const rest = m === 0 ? '' : m === 15 ? ' et quart' : m === 30 ? ' et demie' : m === 45 ? ' moins le quart' : m < 30 ? ` ${minute(m)}` : ` moins ${minute(60 - m)}`;
+  return `Il est ${stunde(m > 30 ? h + 1 : h)}${rest}.`;
+}

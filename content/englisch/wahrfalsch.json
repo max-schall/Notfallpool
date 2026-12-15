@@ -1,0 +1,333 @@
+{
+ "id": "englisch.wahrfalsch",
+ "titel": "Yes or no? (Aussagen zum Hören)",
+ "fach": "englisch",
+ "stufen": [
+  1,
+  4
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "items": [
+  {
+   "id": "wf-001",
+   "satz": "A fish can swim.",
+   "wahr": true,
+   "de": "Ein Fisch kann schwimmen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-002",
+   "satz": "A dog can fly.",
+   "wahr": false,
+   "de": "Ein Hund kann fliegen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-003",
+   "satz": "A banana is blue.",
+   "wahr": false,
+   "de": "Eine Banane ist blau.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-004",
+   "satz": "Snow is white.",
+   "wahr": true,
+   "de": "Schnee ist weiß.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-005",
+   "satz": "An elephant is small.",
+   "wahr": false,
+   "de": "Ein Elefant ist klein.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-006",
+   "satz": "A mouse is small.",
+   "wahr": true,
+   "de": "Eine Maus ist klein.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-007",
+   "satz": "A cat has got four legs.",
+   "wahr": true,
+   "de": "Eine Katze hat vier Beine.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-008",
+   "satz": "A bird has got four legs.",
+   "wahr": false,
+   "de": "Ein Vogel hat vier Beine.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-009",
+   "satz": "The sun is cold.",
+   "wahr": false,
+   "de": "Die Sonne ist kalt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-010",
+   "satz": "Ice cream is cold.",
+   "wahr": true,
+   "de": "Eis ist kalt.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-011",
+   "satz": "A car has got four wheels.",
+   "wahr": true,
+   "de": "Ein Auto hat vier Räder.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-012",
+   "satz": "A bike has got five wheels.",
+   "wahr": false,
+   "de": "Ein Fahrrad hat fünf Räder.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-013",
+   "satz": "Two and two is four.",
+   "wahr": true,
+   "de": "Zwei und zwei ist vier.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-014",
+   "satz": "Three and one is five.",
+   "wahr": false,
+   "de": "Drei und eins ist fünf.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-015",
+   "satz": "You have got two ears.",
+   "wahr": true,
+   "de": "Du hast zwei Ohren.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-016",
+   "satz": "You have got three noses.",
+   "wahr": false,
+   "de": "Du hast drei Nasen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-017",
+   "satz": "A cow gives milk.",
+   "wahr": true,
+   "de": "Eine Kuh gibt Milch.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-018",
+   "satz": "A pig gives orange juice.",
+   "wahr": false,
+   "de": "Ein Schwein gibt Orangensaft.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-019",
+   "satz": "You can eat an apple.",
+   "wahr": true,
+   "de": "Einen Apfel kann man essen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-020",
+   "satz": "You can drink a table.",
+   "wahr": false,
+   "de": "Einen Tisch kann man trinken.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-021",
+   "satz": "You can read a book.",
+   "wahr": true,
+   "de": "Ein Buch kann man lesen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-022",
+   "satz": "You can read a banana.",
+   "wahr": false,
+   "de": "Eine Banane kann man lesen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-023",
+   "satz": "Monday is a day.",
+   "wahr": true,
+   "de": "Montag ist ein Tag.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-024",
+   "satz": "A week has got ten days.",
+   "wahr": false,
+   "de": "Eine Woche hat zehn Tage.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-025",
+   "satz": "Grass is green.",
+   "wahr": true,
+   "de": "Gras ist grün.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-026",
+   "satz": "A frog is pink and black.",
+   "wahr": false,
+   "de": "Ein Frosch ist rosa und schwarz.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-027",
+   "satz": "You sleep in a bed.",
+   "wahr": true,
+   "de": "Man schläft in einem Bett.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-028",
+   "satz": "You sleep in the fridge.",
+   "wahr": false,
+   "de": "Man schläft im Kühlschrank.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-029",
+   "satz": "A horse can run.",
+   "wahr": true,
+   "de": "Ein Pferd kann rennen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-030",
+   "satz": "A tree can run.",
+   "wahr": false,
+   "de": "Ein Baum kann rennen.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-031",
+   "satz": "Milk is white.",
+   "wahr": true,
+   "de": "Milch ist weiß.",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "wf-032",
+   "satz": "Milk is green.",
+   "wahr": false,
+   "de": "Milch ist grün.",
+   "stufen": [
+    1,
+    4
+   ]
+  }
+ ]
+}

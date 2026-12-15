@@ -1,0 +1,283 @@
+{
+ "id": "englisch.aktionen",
+ "titel": "Actions (Pantomime)",
+ "fach": "englisch",
+ "stufen": [
+  1,
+  4
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "items": [
+  {
+   "id": "akt-001",
+   "en": "swim",
+   "de": "schwimmen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-002",
+   "en": "run",
+   "de": "rennen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-003",
+   "en": "sleep",
+   "de": "schlafen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-004",
+   "en": "eat",
+   "de": "essen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-005",
+   "en": "drink",
+   "de": "trinken",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-006",
+   "en": "read a book",
+   "de": "ein Buch lesen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-007",
+   "en": "write",
+   "de": "schreiben",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-008",
+   "en": "dance",
+   "de": "tanzen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-009",
+   "en": "sing",
+   "de": "singen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-010",
+   "en": "ride a bike",
+   "de": "Fahrrad fahren",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-011",
+   "en": "play football",
+   "de": "Fußball spielen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-012",
+   "en": "play the guitar",
+   "de": "Gitarre spielen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-013",
+   "en": "play the piano",
+   "de": "Klavier spielen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-014",
+   "en": "brush your teeth",
+   "de": "Zähne putzen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-015",
+   "en": "wash your hands",
+   "de": "Hände waschen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-016",
+   "en": "drive a car",
+   "de": "Auto fahren",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-017",
+   "en": "throw a ball",
+   "de": "einen Ball werfen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-018",
+   "en": "catch a ball",
+   "de": "einen Ball fangen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-019",
+   "en": "paint a picture",
+   "de": "ein Bild malen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-020",
+   "en": "climb a tree",
+   "de": "auf einen Baum klettern",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-021",
+   "en": "open the door",
+   "de": "die Tür öffnen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-022",
+   "en": "fly like a bird",
+   "de": "wie ein Vogel fliegen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-023",
+   "en": "jump like a frog",
+   "de": "wie ein Frosch hüpfen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-024",
+   "en": "walk like an elephant",
+   "de": "wie ein Elefant gehen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-025",
+   "en": "eat an ice cream",
+   "de": "ein Eis essen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-026",
+   "en": "build a snowman",
+   "de": "einen Schneemann bauen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-027",
+   "en": "comb your hair",
+   "de": "die Haare kämmen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-028",
+   "en": "put on your shoes",
+   "de": "die Schuhe anziehen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-029",
+   "en": "make a phone call",
+   "de": "telefonieren",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "akt-030",
+   "en": "cook soup",
+   "de": "Suppe kochen",
+   "stufen": [
+    1,
+    4
+   ]
+  }
+ ]
+}

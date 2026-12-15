@@ -79,9 +79,10 @@ export function baueStunde(a: StundenAnfrage): Stunde {
   }
 
   // Reicht die realistische Arbeitszeit der Aufgaben nicht für die Stunde,
-  // kommen weitere Fachaufgaben vor den Abschlussblock.
+  // kommen weitere Fachaufgaben vor den Abschlussblock. Die Bewegungspause zählt nur
+  // mit ihrer Richtdauer, denn verteileMinuten dehnt ausschließlich Fachblöcke.
   const maxBloecke = a.dauer === 45 ? 5 : 8;
-  while (plan.length < maxBloecke && summe(plan.map(hoechstens)) < a.dauer) {
+  while (plan.length < maxBloecke && summe(plan.map((g) => (g.fach === a.fach ? hoechstens(g) : richtdauer(g)))) < a.dauer) {
     const frei = a.dauer - summe(plan.map(richtdauer));
     const kand = passendeGeneratoren(a.fach, a.stufe, niveau, ERSATZ_ROLLEN).filter(
       (g) => !benutzt.has(g.id) && richtdauer(g) <= frei,
@@ -108,8 +109,8 @@ const rngGewichtet = (rng: Rng, liste: Generator[]) => rng.gewichtet(liste, (g) 
 
 /** Richtdauer der Aufgabe (mind. 5 min, in 5er-Schritten). */
 const richtdauer = (g: Generator) => Math.max(5, Math.round(g.dauerMin / 5) * 5);
-/** Länger als das Anderthalbfache der Richtdauer soll kein Timer laufen. */
-const hoechstens = (g: Generator) => Math.max(richtdauer(g), Math.ceil((g.dauerMin * 1.5) / 5) * 5);
+/** Kein Timer soll mehr als 5 Minuten über der Richtdauer laufen. */
+export const hoechstens = (g: Generator) => richtdauer(g) + 5;
 
 /**
  * Verteilt die Stundendauer in 5-Minuten-Schritten auf die Blöcke: jeder Block

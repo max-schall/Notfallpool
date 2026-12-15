@@ -1,0 +1,363 @@
+{
+ "id": "englisch.raetsel",
+ "titel": "What am I? (Rätsel zum Vorlesen)",
+ "fach": "englisch",
+ "stufen": [
+  1,
+  4
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung (britisches Englisch)",
+ "items": [
+  {
+   "id": "rae-001",
+   "saetze": [
+    "I am an animal.",
+    "I am very big and grey.",
+    "I have got a long nose."
+   ],
+   "en": "elephant",
+   "de": "der Elefant",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-002",
+   "saetze": [
+    "I am an animal.",
+    "I am green.",
+    "I can jump and swim."
+   ],
+   "en": "frog",
+   "de": "der Frosch",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-003",
+   "saetze": [
+    "I am an animal.",
+    "I live in the water.",
+    "I can swim, but I can't walk."
+   ],
+   "en": "fish",
+   "de": "der Fisch",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-004",
+   "saetze": [
+    "I am an animal.",
+    "I live on a farm.",
+    "I give milk."
+   ],
+   "en": "cow",
+   "de": "die Kuh",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-005",
+   "saetze": [
+    "I am an animal.",
+    "I have got long ears.",
+    "I like carrots."
+   ],
+   "en": "rabbit",
+   "de": "das Kaninchen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-006",
+   "saetze": [
+    "I am an animal.",
+    "I like bananas.",
+    "I can climb trees."
+   ],
+   "en": "monkey",
+   "de": "der Affe",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-007",
+   "saetze": [
+    "I am an animal.",
+    "I can bark.",
+    "I like to play with a ball."
+   ],
+   "en": "dog",
+   "de": "der Hund",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-008",
+   "saetze": [
+    "I am an animal.",
+    "I say miaow.",
+    "I like milk and mice."
+   ],
+   "en": "cat",
+   "de": "die Katze",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-009",
+   "saetze": [
+    "I am an animal.",
+    "I am very small.",
+    "I like cheese, but I don't like cats."
+   ],
+   "en": "mouse",
+   "de": "die Maus",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-010",
+   "saetze": [
+    "I am an animal.",
+    "I am big and fast.",
+    "You can ride me."
+   ],
+   "en": "horse",
+   "de": "das Pferd",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-011",
+   "saetze": [
+    "I am a fruit.",
+    "I am long and yellow.",
+    "Monkeys like me."
+   ],
+   "en": "banana",
+   "de": "die Banane",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-012",
+   "saetze": [
+    "I am a fruit.",
+    "I am red or green.",
+    "I grow on a tree."
+   ],
+   "en": "apple",
+   "de": "der Apfel",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-013",
+   "saetze": [
+    "I am cold and sweet.",
+    "You can eat me in summer.",
+    "I can be chocolate or vanilla."
+   ],
+   "en": "ice cream",
+   "de": "das Eis",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-014",
+   "saetze": [
+    "I am white.",
+    "You can drink me.",
+    "I come from a cow."
+   ],
+   "en": "milk",
+   "de": "die Milch",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-015",
+   "saetze": [
+    "I am round.",
+    "You can kick me.",
+    "You can throw me."
+   ],
+   "en": "ball",
+   "de": "der Ball",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-016",
+   "saetze": [
+    "I have got two wheels.",
+    "I have got no engine.",
+    "You can ride me to school."
+   ],
+   "en": "bike",
+   "de": "das Fahrrad",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-017",
+   "saetze": [
+    "I have got four wheels.",
+    "I drive on the road.",
+    "Mum or Dad can drive me."
+   ],
+   "en": "car",
+   "de": "das Auto",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-018",
+   "saetze": [
+    "You can read me.",
+    "I have got many pages.",
+    "I can tell you a story."
+   ],
+   "en": "book",
+   "de": "das Buch",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-019",
+   "saetze": [
+    "I fly in the sky.",
+    "I am not a bird.",
+    "I need wind."
+   ],
+   "en": "kite",
+   "de": "der Drachen",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-020",
+   "saetze": [
+    "I am on your face.",
+    "You can smell with me.",
+    "You have got only one of me."
+   ],
+   "en": "nose",
+   "de": "die Nase",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-021",
+   "saetze": [
+    "I am hot and yellow.",
+    "You can see me in the day.",
+    "I am in the sky."
+   ],
+   "en": "sun",
+   "de": "die Sonne",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-022",
+   "saetze": [
+    "I am cold and white.",
+    "I come in winter.",
+    "You can make a ball with me."
+   ],
+   "en": "snow",
+   "de": "der Schnee",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-023",
+   "saetze": [
+    "You are in me at night.",
+    "You can sleep in me.",
+    "I am in your bedroom."
+   ],
+   "en": "bed",
+   "de": "das Bett",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-024",
+   "saetze": [
+    "You can write with me.",
+    "You can draw with me.",
+    "I am in your pencil case."
+   ],
+   "en": "pencil",
+   "de": "der Bleistift",
+   "stufen": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "rae-025",
+   "saetze": [
+    "You eat me on your birthday.",
+    "I am sweet.",
+    "I have got candles on top."
+   ],
+   "en": "cake",
+   "de": "der Kuchen",
+   "stufen": [
+    1,
+    4
+   ]
+  }
+ ]
+}

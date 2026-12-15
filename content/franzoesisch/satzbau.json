@@ -1,0 +1,284 @@
+{
+ "id": "franzoesisch.satzbau",
+ "titel": "Französisch: Sätze ordnen",
+ "fach": "franzoesisch",
+ "stufen": [
+  6,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Wörter sind durch Leerzeichen getrennt; die Aufgabe mischt sie. Nur Sätze mit eindeutiger Reihenfolge aufnehmen.",
+ "items": [
+  {
+   "id": "fsb-001",
+   "fr": "Je joue au foot avec mes amis.",
+   "de": "Ich spiele mit meinen Freunden Fußball.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-002",
+   "fr": "Nous habitons dans une petite maison.",
+   "de": "Wir wohnen in einem kleinen Haus.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-003",
+   "fr": "Il y a un chat sous la table.",
+   "de": "Unter dem Tisch ist eine Katze.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-004",
+   "fr": "Ma sœur aime le chocolat.",
+   "de": "Meine Schwester mag Schokolade.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-005",
+   "fr": "Tu as quel âge ?",
+   "de": "Wie alt bist du?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-006",
+   "fr": "Je ne mange pas de viande.",
+   "de": "Ich esse kein Fleisch.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-007",
+   "fr": "Mon père travaille dans un restaurant.",
+   "de": "Mein Vater arbeitet in einem Restaurant.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-008",
+   "fr": "Les élèves mangent à la cantine.",
+   "de": "Die Schülerinnen und Schüler essen in der Kantine.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-009",
+   "fr": "Où est la gare ?",
+   "de": "Wo ist der Bahnhof?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-010",
+   "fr": "Nous allons à la piscine.",
+   "de": "Wir gehen ins Schwimmbad.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-011",
+   "fr": "Je voudrais un kilo de pommes.",
+   "de": "Ich hätte gern ein Kilo Äpfel.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-012",
+   "fr": "Elle regarde un film avec son frère.",
+   "de": "Sie schaut mit ihrem Bruder einen Film.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-013",
+   "fr": "Le livre est dans mon sac.",
+   "de": "Das Buch ist in meiner Tasche.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-014",
+   "fr": "Vous parlez très bien français.",
+   "de": "Sie sprechen sehr gut Französisch.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-015",
+   "fr": "Il ne fait pas ses devoirs.",
+   "de": "Er macht seine Hausaufgaben nicht.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-016",
+   "fr": "Mes parents ont une voiture rouge.",
+   "de": "Meine Eltern haben ein rotes Auto.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-017",
+   "fr": "Je vais à l'école en bus.",
+   "de": "Ich fahre mit dem Bus zur Schule.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-018",
+   "fr": "Comment s'appelle ton chien ?",
+   "de": "Wie heißt dein Hund?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-019",
+   "fr": "La boulangerie est dans cette rue.",
+   "de": "Die Bäckerei ist in dieser Straße.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-020",
+   "fr": "Nous avons deux heures de sport.",
+   "de": "Wir haben zwei Stunden Sport.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-021",
+   "fr": "Elle porte une robe bleue.",
+   "de": "Sie trägt ein blaues Kleid.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-022",
+   "fr": "Tu viens à ma fête ?",
+   "de": "Kommst du zu meiner Party?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-023",
+   "fr": "Il cherche son stylo noir.",
+   "de": "Er sucht seinen schwarzen Kuli.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-024",
+   "fr": "Ils écoutent la musique dans leur chambre.",
+   "de": "Sie hören in ihrem Zimmer die Musik.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-025",
+   "fr": "Ma grand-mère prépare un gâteau.",
+   "de": "Meine Großmutter macht einen Kuchen.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-026",
+   "fr": "On ne parle pas en classe.",
+   "de": "Im Unterricht spricht man nicht.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-027",
+   "fr": "Je n'ai pas de frère.",
+   "de": "Ich habe keinen Bruder.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-028",
+   "fr": "Le cinéma est à côté du parc.",
+   "de": "Das Kino ist neben dem Park.",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-029",
+   "fr": "Quelle heure est-il ?",
+   "de": "Wie spät ist es?",
+   "stufen": [
+    6,
+    10
+   ]
+  },
+  {
+   "id": "fsb-030",
+   "fr": "Mon ami habite à Strasbourg.",
+   "de": "Mein Freund wohnt in Straßburg.",
+   "stufen": [
+    6,
+    10
+   ]
+  }
+ ]
+}

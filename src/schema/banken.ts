@@ -143,8 +143,22 @@ export const ITEM_SCHEMATA: Record<string, z.ZodType> = {
   'englisch.sprechfragen': mitStufen({ frage: Text.regex(/\?$/) }),
   'englisch.rollenspiele': mitStufen({ situation: Text, rollen: z.array(Text).length(2), redemittel: z.array(Text).min(3) }),
   'englisch.kommandos': mitStufen({ en: Text, de: Text }),
+  'englisch.raetsel': mitStufen({ saetze: z.array(Text.regex(/[.!?]$/)).length(3), en: Text, de: Text }),
+  'englisch.wahrfalsch': mitStufen({ satz: Text.regex(/\.$/), wahr: z.boolean(), de: Text }),
+  'englisch.aktionen': mitStufen({ en: Text, de: Text }),
+  'englisch.dialoge': mitStufen({ titel: Text, zeilen: z.array(Text).min(2).max(6), de: Text }),
   // ------------------------------------------------------------------ Französisch
   'franzoesisch.vokabeln': mitStufen({ fr: Text, de: Text, thema: Text, genus: z.enum(['m', 'f']).optional() }),
   'franzoesisch.schreibimpulse': mitStufen({ auftrag: Text, hilfen: z.array(Text).min(2) }),
+  'franzoesisch.lesetexte': mitStufen({
+    titel: Text,
+    // Elision: vor einem zufälligen Namen nie de/que/ne/je (d'Emma, aber de Paul)
+    text: z.array(Text.regex(/^(?!.*\b(de|que|ne|je|le|la) \{name)/i)).min(1),
+    fragen: z.array(z.strictObject({ frage: Text, antwort: Text })).min(4).max(6),
+    vokabeln: z.array(Text.regex(/ = /)).min(1),
+  }),
+  'franzoesisch.satzbau': mitStufen({ fr: Text.regex(/[.?!]$/), de: Text }),
+  'franzoesisch.sprechfragen': mitStufen({ frage: Text.regex(/ \?$/), de: Text.regex(/\?$/) }),
+  'franzoesisch.rollenspiele': mitStufen({ situation: Text, rollen: z.array(Text).length(2), redemittel: z.array(Text).min(3) }),
   ...Object.fromEntries(WISSENS_FAECHER.map((f) => [`${f}.wissen`, WissensItem])),
 };

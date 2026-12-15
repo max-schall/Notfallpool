@@ -3,7 +3,7 @@
  "titel": "Reading texts with questions",
  "fach": "englisch",
  "stufen": [
-  5,
+  3,
   10
  ],
  "geprueft": false,
@@ -757,6 +757,222 @@
     "harmless = harmlos",
     "privacy settings = Datenschutzeinstellungen",
     "publicly = öffentlich"
+   ]
+  },
+  {
+   "id": "elt-k01",
+   "titel": "My Dog Max",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "This is my dog. His name is Max. He is brown and white.",
+    "Max has got big ears and a long tail. He can run very fast, but he can't swim.",
+    "Max likes his red ball. At night he sleeps under my bed."
+   ],
+   "fragen": [
+    {
+     "frage": "What colour is Max?",
+     "antwort": "Max is brown and white."
+    },
+    {
+     "frage": "What can't he do?",
+     "antwort": "He can't swim."
+    },
+    {
+     "frage": "What toy does he like?",
+     "antwort": "He likes his red ball."
+    },
+    {
+     "frage": "Where does he sleep?",
+     "antwort": "He sleeps under the bed."
+    }
+   ],
+   "vokabeln": [
+    "tail = Schwanz",
+    "fast = schnell",
+    "at night = nachts"
+   ]
+  },
+  {
+   "id": "elt-k02",
+   "titel": "In the Park",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "It is Saturday. The sun is shining. {name} and {name2} are in the park.",
+    "{name} has got a kite. It is blue and yellow. {name2} has got a football.",
+    "Oh no! The kite is in a tree! A tall woman can help. Thank you!"
+   ],
+   "fragen": [
+    {
+     "frage": "What day is it?",
+     "antwort": "It is Saturday."
+    },
+    {
+     "frage": "What has {name} got?",
+     "antwort": "{name} has got a kite."
+    },
+    {
+     "frage": "Where is the kite now?",
+     "antwort": "It is in a tree."
+    },
+    {
+     "frage": "Who can help?",
+     "antwort": "A tall woman can help."
+    }
+   ],
+   "vokabeln": [
+    "kite = Drachen",
+    "tall = groß (Menschen)",
+    "to help = helfen"
+   ]
+  },
+  {
+   "id": "elt-k03",
+   "titel": "My Breakfast",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "It is seven o'clock. I am in the kitchen. I am very hungry!",
+    "For breakfast I eat bread with cheese and an apple. I drink milk.",
+    "My sister doesn't like cheese. She eats bread with honey. My dad drinks tea."
+   ],
+   "fragen": [
+    {
+     "frage": "What time is it?",
+     "antwort": "It is seven o'clock."
+    },
+    {
+     "frage": "What fruit is there?",
+     "antwort": "There is an apple."
+    },
+    {
+     "frage": "What does the sister eat?",
+     "antwort": "She eats bread with honey."
+    },
+    {
+     "frage": "What does Dad drink?",
+     "antwort": "He drinks tea."
+    }
+   ],
+   "vokabeln": [
+    "breakfast = Frühstück",
+    "hungry = hungrig",
+    "honey = Honig"
+   ]
+  },
+  {
+   "id": "elt-k04",
+   "titel": "The Lost Cap",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "{name} can't find the green cap. Is it under the bed? No. Is it in the schoolbag? No.",
+    "Is it on the chair? No. Where is it?",
+    "“{name}, look in the mirror!” says Grandma. The cap is on {name}'s head!"
+   ],
+   "fragen": [
+    {
+     "frage": "What colour is the cap?",
+     "antwort": "The cap is green."
+    },
+    {
+     "frage": "Is the cap under the bed?",
+     "antwort": "No, it isn't."
+    },
+    {
+     "frage": "Who helps {name}?",
+     "antwort": "Grandma helps {name}."
+    },
+    {
+     "frage": "Where is the cap?",
+     "antwort": "It is on {name}'s head."
+    }
+   ],
+   "vokabeln": [
+    "cap = Kappe",
+    "to find = finden",
+    "mirror = Spiegel"
+   ]
+  },
+  {
+   "id": "elt-k05",
+   "titel": "At the Zoo",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "My class is at the zoo today. There are many animals.",
+    "The elephants are big and grey. The monkeys are funny. They eat bananas.",
+    "The lion is asleep. My favourite animals are the penguins. They can swim, but they can't fly."
+   ],
+   "fragen": [
+    {
+     "frage": "Where is the class?",
+     "antwort": "The class is at the zoo."
+    },
+    {
+     "frage": "What do the monkeys eat?",
+     "antwort": "They eat bananas."
+    },
+    {
+     "frage": "Which animal is asleep?",
+     "antwort": "The lion is asleep."
+    },
+    {
+     "frage": "What can't penguins do?",
+     "antwort": "They can't fly."
+    }
+   ],
+   "vokabeln": [
+    "many = viele",
+    "funny = lustig",
+    "asleep = am Schlafen"
+   ]
+  },
+  {
+   "id": "elt-k06",
+   "titel": "A Rainy Day",
+   "stufen": [
+    3,
+    4
+   ],
+   "text": [
+    "It is cold and rainy today. We can't play in the garden.",
+    "{name} has got an idea: “Let's build a house!” We take two chairs and a big blanket.",
+    "Now we are in our little house. We read books and eat cake. I like rainy days!"
+   ],
+   "fragen": [
+    {
+     "frage": "What is the weather like?",
+     "antwort": "It is cold and rainy."
+    },
+    {
+     "frage": "What do they build?",
+     "antwort": "They build a house."
+    },
+    {
+     "frage": "What do they take?",
+     "antwort": "They take two chairs and a blanket."
+    },
+    {
+     "frage": "What do they do in the little house?",
+     "antwort": "They read books and eat cake."
+    }
+   ],
+   "vokabeln": [
+    "idea = Idee",
+    "to build = bauen",
+    "blanket = Decke"
    ]
   }
  ]

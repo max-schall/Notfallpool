@@ -1,0 +1,238 @@
+{
+ "id": "franzoesisch.rollenspiele",
+ "titel": "Französisch: Dialoge spielen",
+ "fach": "franzoesisch",
+ "stufen": [
+  6,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "items": [
+  {
+   "id": "frp-001",
+   "situation": "Ihr trefft euch zum ersten Mal und lernt euch kennen.",
+   "rollen": [
+    "Person A",
+    "Person B"
+   ],
+   "redemittel": [
+    "Salut ! Comment tu t'appelles ?",
+    "Je m'appelle … Et toi ?",
+    "Tu as quel âge ?",
+    "Tu habites où ?",
+    "Au revoir ! / Salut !"
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "frp-002",
+   "situation": "In der Bäckerei: Kaufe etwas für das Frühstück.",
+   "rollen": [
+    "Kundschaft",
+    "Verkauf"
+   ],
+   "redemittel": [
+    "Bonjour !",
+    "Je voudrais …, s'il vous plaît.",
+    "Et avec ça ?",
+    "Ça fait … euros.",
+    "Merci, au revoir !"
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "frp-003",
+   "situation": "Verabredet euch für den Nachmittag.",
+   "rollen": [
+    "Person A",
+    "Person B"
+   ],
+   "redemittel": [
+    "Tu as le temps aujourd'hui ?",
+    "On va à la piscine / au parc ?",
+    "Oui, super ! / Non, je ne peux pas.",
+    "À quelle heure ?",
+    "À … heures. À plus tard !"
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "frp-004",
+   "situation": "Sprecht über Hobbys: Was macht ihr gern, was nicht?",
+   "rollen": [
+    "Person A",
+    "Person B"
+   ],
+   "redemittel": [
+    "Qu'est-ce que tu aimes faire ?",
+    "J'aime … / J'adore …",
+    "Je n'aime pas …",
+    "Moi aussi ! / Pas moi !"
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "frp-005",
+   "situation": "Du suchst dein Federmäppchen. Die andere Person hilft dir.",
+   "rollen": [
+    "Person A",
+    "Person B"
+   ],
+   "redemittel": [
+    "Où est ma trousse ?",
+    "Elle est sur / sous / dans … ?",
+    "Non, elle n'est pas là.",
+    "Ah, voilà ! Merci !"
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "frp-006",
+   "situation": "Am Telefon: Lade jemanden zu deinem Geburtstag ein.",
+   "rollen": [
+    "Person A",
+    "Person B"
+   ],
+   "redemittel": [
+    "Allô ? C'est …",
+    "Je fais une fête samedi. Tu viens ?",
+    "C'est à quelle heure ?",
+    "Oui, avec plaisir ! / Désolé(e), je ne peux pas."
+   ],
+   "stufen": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "frp-007",
+   "situation": "Im Café: bestellen und bezahlen.",
+   "rollen": [
+    "Gast",
+    "Bedienung"
+   ],
+   "redemittel": [
+    "Vous désirez ?",
+    "Je vais prendre …",
+    "Et comme boisson ?",
+    "L'addition, s'il vous plaît.",
+    "Ça fait … euros."
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "frp-008",
+   "situation": "Auf der Straße: Frage nach dem Weg zum Bahnhof.",
+   "rollen": [
+    "Tourist/in",
+    "Passant/in"
+   ],
+   "redemittel": [
+    "Excusez-moi, où est la gare ?",
+    "Allez tout droit.",
+    "Tournez à gauche / à droite.",
+    "C'est à côté de … / en face de …",
+    "Merci beaucoup !"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "frp-009",
+   "situation": "In der Arztpraxis: Erkläre, was dir fehlt.",
+   "rollen": [
+    "Ärztin/Arzt",
+    "Patient/in"
+   ],
+   "redemittel": [
+    "Qu'est-ce que vous avez ?",
+    "J'ai mal à la tête / au ventre.",
+    "Depuis quand ?",
+    "Depuis hier / deux jours.",
+    "Vous devez rester au lit."
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "frp-010",
+   "situation": "Im Modegeschäft: Du suchst einen Pullover.",
+   "rollen": [
+    "Kundschaft",
+    "Verkauf"
+   ],
+   "redemittel": [
+    "Je cherche un pull.",
+    "Quelle est votre taille ?",
+    "Je peux l'essayer ?",
+    "Il est trop grand / trop petit.",
+    "Il coûte combien ?"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "frp-011",
+   "situation": "Plant zusammen ein Wochenende in Frankreich.",
+   "rollen": [
+    "Person A",
+    "Person B"
+   ],
+   "redemittel": [
+    "On pourrait aller à …",
+    "Je préfère … parce que …",
+    "Bonne idée !",
+    "On prend le train ou le bus ?",
+    "Qu'est-ce qu'on va faire le soir ?"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  },
+  {
+   "id": "frp-012",
+   "situation": "Am Bahnhof: Kaufe eine Fahrkarte nach Paris.",
+   "rollen": [
+    "Reisende/r",
+    "Schalter"
+   ],
+   "redemittel": [
+    "Je voudrais un billet pour Paris.",
+    "Un aller simple ou un aller-retour ?",
+    "Le train part à quelle heure ?",
+    "Il part à … heures.",
+    "C'est quel quai ?"
+   ],
+   "stufen": [
+    8,
+    10
+   ]
+  }
+ ]
+}

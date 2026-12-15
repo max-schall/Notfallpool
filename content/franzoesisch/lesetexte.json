@@ -1,0 +1,510 @@
+{
+ "id": "franzoesisch.lesetexte",
+ "titel": "Französisch: Lesetexte mit Fragen",
+ "fach": "franzoesisch",
+ "stufen": [
+  6,
+  10
+ ],
+ "geprueft": false,
+ "quelle": "eigene Zusammenstellung",
+ "hinweis": "Absätze als Liste. {name}/{name2} werden durch zufällige Vornamen ersetzt: keine Formen verwenden, die vom Geschlecht abhängen, und kein de/que direkt vor einem Namen. Klasse 6–7: Fragen auf Deutsch, ab Klasse 8 auf Französisch.",
+ "items": [
+  {
+   "id": "flt-001",
+   "titel": "Je me présente",
+   "stufen": [
+    6,
+    7
+   ],
+   "text": [
+    "Salut ! Je m'appelle {name}. J'ai douze ans et j'habite à Lyon. Lyon est une grande ville en France.",
+    "Dans ma famille, il y a ma mère, mon père et ma petite sœur Léa. Nous avons un chien. Il s'appelle Filou.",
+    "J'aime le sport et la musique. Le mercredi, je joue au foot avec mes amis. Je n'aime pas les maths !"
+   ],
+   "fragen": [
+    {
+     "frage": "Wie alt ist {name}?",
+     "antwort": "12 Jahre (douze ans)."
+    },
+    {
+     "frage": "In welcher Stadt wohnt {name}?",
+     "antwort": "In Lyon."
+    },
+    {
+     "frage": "Wer ist Filou?",
+     "antwort": "Der Hund der Familie (un chien)."
+    },
+    {
+     "frage": "Was macht {name} am Mittwoch?",
+     "antwort": "Fußball spielen mit Freunden (jouer au foot)."
+    },
+    {
+     "frage": "Was mag {name} nicht?",
+     "antwort": "Mathe (les maths)."
+    }
+   ],
+   "vokabeln": [
+    "il y a = es gibt",
+    "petite sœur = kleine Schwester",
+    "le mercredi = mittwochs"
+   ]
+  },
+  {
+   "id": "flt-002",
+   "titel": "Ma chambre",
+   "stufen": [
+    6,
+    7
+   ],
+   "text": [
+    "Voilà ma chambre. Elle est petite, mais je l'aime beaucoup. Il y a un lit, une armoire et une table.",
+    "Sur la table, il y a mon ordinateur et mes livres. Et sous le lit, il y a mon chat ! Il dort toujours là.",
+    "Ma fenêtre donne sur le jardin. Le matin, j'écoute les oiseaux."
+   ],
+   "fragen": [
+    {
+     "frage": "Wie ist das Zimmer: groß oder klein?",
+     "antwort": "Klein (petite)."
+    },
+    {
+     "frage": "Welche drei Möbel gibt es?",
+     "antwort": "Ein Bett, einen Schrank und einen Tisch (un lit, une armoire, une table)."
+    },
+    {
+     "frage": "Was ist auf dem Tisch?",
+     "antwort": "Der Computer und die Bücher (l'ordinateur, les livres)."
+    },
+    {
+     "frage": "Wo schläft die Katze?",
+     "antwort": "Unter dem Bett (sous le lit)."
+    },
+    {
+     "frage": "Was hört man am Morgen?",
+     "antwort": "Die Vögel (les oiseaux)."
+    }
+   ],
+   "vokabeln": [
+    "sur = auf",
+    "sous = unter",
+    "il dort = er schläft",
+    "donner sur = hinausgehen auf"
+   ]
+  },
+  {
+   "id": "flt-003",
+   "titel": "Au collège",
+   "stufen": [
+    6,
+    7
+   ],
+   "text": [
+    "Je suis en sixième au collège. Le lundi, les cours commencent à huit heures.",
+    "À midi, je mange à la cantine avec mes amis. Aujourd'hui, il y a du poisson et de la salade. Comme dessert, il y a une glace !",
+    "Ma matière préférée, c'est le dessin. À seize heures, je rentre à la maison en bus."
+   ],
+   "fragen": [
+    {
+     "frage": "Wann beginnt der Unterricht am Montag?",
+     "antwort": "Um 8 Uhr (à huit heures)."
+    },
+    {
+     "frage": "Wo wird mittags gegessen?",
+     "antwort": "In der Kantine (à la cantine)."
+    },
+    {
+     "frage": "Was gibt es heute zu essen?",
+     "antwort": "Fisch und Salat, als Nachtisch Eis (du poisson, de la salade, une glace)."
+    },
+    {
+     "frage": "Was ist das Lieblingsfach?",
+     "antwort": "Zeichnen/Kunst (le dessin)."
+    },
+    {
+     "frage": "Wie geht es nach Hause?",
+     "antwort": "Mit dem Bus (en bus)."
+    }
+   ],
+   "vokabeln": [
+    "le collège = Schule für Klasse 6–9",
+    "les cours = der Unterricht",
+    "la matière préférée = das Lieblingsfach",
+    "rentrer = nach Hause gehen"
+   ]
+  },
+  {
+   "id": "flt-004",
+   "titel": "Au marché",
+   "stufen": [
+    6,
+    7
+   ],
+   "text": [
+    "Le samedi matin, {name} va au marché avec son père. Il y a beaucoup de fruits et de légumes.",
+    "« Bonjour ! Je voudrais un kilo de pommes, s'il vous plaît », dit {name}. « Voilà ! Ça fait trois euros. » « Merci, au revoir ! »",
+    "Ensuite, ils achètent du fromage et du pain. À la maison, ils préparent un gâteau aux pommes. Miam !"
+   ],
+   "fragen": [
+    {
+     "frage": "Wann geht {name} auf den Markt?",
+     "antwort": "Am Samstagmorgen (le samedi matin)."
+    },
+    {
+     "frage": "Wer geht mit?",
+     "antwort": "Der Vater (son père)."
+    },
+    {
+     "frage": "Wie viel kosten die Äpfel?",
+     "antwort": "3 Euro (trois euros)."
+    },
+    {
+     "frage": "Was kaufen sie noch?",
+     "antwort": "Käse und Brot (du fromage et du pain)."
+    },
+    {
+     "frage": "Was machen sie zu Hause?",
+     "antwort": "Einen Apfelkuchen (un gâteau aux pommes)."
+    }
+   ],
+   "vokabeln": [
+    "le marché = der Markt",
+    "les légumes = das Gemüse",
+    "je voudrais = ich hätte gern",
+    "ça fait = das macht"
+   ]
+  },
+  {
+   "id": "flt-005",
+   "titel": "La fête d'anniversaire",
+   "stufen": [
+    6,
+    7
+   ],
+   "text": [
+    "Aujourd'hui, {name} fête son anniversaire. {name} a treize ans. Dix amis arrivent à quinze heures.",
+    "Ils mangent un gâteau au chocolat, ils écoutent de la musique et ils dansent dans le jardin.",
+    "Mais où est le cadeau des parents ? Il est dans le garage : c'est un vélo rouge ! Quelle surprise !"
+   ],
+   "fragen": [
+    {
+     "frage": "Wie alt wird {name}?",
+     "antwort": "13 Jahre (treize ans)."
+    },
+    {
+     "frage": "Wie viele Gäste kommen?",
+     "antwort": "Zehn (dix amis)."
+    },
+    {
+     "frage": "Was machen alle im Garten?",
+     "antwort": "Tanzen (ils dansent)."
+    },
+    {
+     "frage": "Wo ist das Geschenk der Eltern?",
+     "antwort": "In der Garage (dans le garage)."
+    },
+    {
+     "frage": "Was ist das Geschenk?",
+     "antwort": "Ein rotes Fahrrad (un vélo rouge)."
+    }
+   ],
+   "vokabeln": [
+    "fêter = feiern",
+    "l'anniversaire = der Geburtstag",
+    "le cadeau = das Geschenk"
+   ]
+  },
+  {
+   "id": "flt-006",
+   "titel": "Mon week-end",
+   "stufen": [
+    6,
+    7
+   ],
+   "text": [
+    "Le samedi matin, je prépare le petit-déjeuner pour ma famille : des croissants et du chocolat chaud.",
+    "L'après-midi, je vais à la piscine avec {name2}. Nous restons deux heures. Après, nous mangeons une glace.",
+    "Le dimanche, je vais chez mes grands-parents. Mon grand-père raconte des histoires et ma grand-mère joue du piano."
+   ],
+   "fragen": [
+    {
+     "frage": "Was gibt es am Samstag zum Frühstück?",
+     "antwort": "Croissants und heiße Schokolade (des croissants et du chocolat chaud)."
+    },
+    {
+     "frage": "Wohin geht es am Samstagnachmittag?",
+     "antwort": "Ins Schwimmbad (à la piscine)."
+    },
+    {
+     "frage": "Wie lange bleiben die beiden dort?",
+     "antwort": "Zwei Stunden (deux heures)."
+    },
+    {
+     "frage": "Wer wird am Sonntag besucht?",
+     "antwort": "Die Großeltern (les grands-parents)."
+    },
+    {
+     "frage": "Was macht die Großmutter?",
+     "antwort": "Sie spielt Klavier (elle joue du piano)."
+    }
+   ],
+   "vokabeln": [
+    "le petit-déjeuner = das Frühstück",
+    "l'après-midi = der Nachmittag",
+    "chez = bei / zu",
+    "raconter = erzählen"
+   ]
+  },
+  {
+   "id": "flt-007",
+   "titel": "Une journée à Paris",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": [
+    "Le week-end dernier, j'ai visité Paris avec ma classe. Nous avons pris le train à sept heures du matin. Le voyage a duré trois heures.",
+    "D'abord, nous avons vu la tour Eiffel. Nous avons monté l'escalier jusqu'au deuxième étage : plus de 600 marches ! À midi, nous avons mangé des sandwichs dans un parc.",
+    "L'après-midi, il a commencé à pleuvoir. Alors, nous avons visité un musée. Le soir, dans le train, presque tout le monde a dormi."
+   ],
+   "fragen": [
+    {
+     "frage": "Comment est-ce que la classe a voyagé ?",
+     "antwort": "En train."
+    },
+    {
+     "frage": "Combien de temps a duré le voyage ?",
+     "antwort": "Trois heures."
+    },
+    {
+     "frage": "Qu'est-ce que la classe a vu d'abord ?",
+     "antwort": "La tour Eiffel."
+    },
+    {
+     "frage": "Où est-ce qu'ils ont mangé à midi ?",
+     "antwort": "Dans un parc."
+    },
+    {
+     "frage": "Pourquoi est-ce qu'ils ont visité un musée ?",
+     "antwort": "Parce qu'il a commencé à pleuvoir."
+    }
+   ],
+   "vokabeln": [
+    "durer = dauern",
+    "l'étage = das Stockwerk",
+    "la marche = die Stufe",
+    "pleuvoir = regnen"
+   ]
+  },
+  {
+   "id": "flt-008",
+   "titel": "Une semaine sans portable",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": [
+    "Notre classe a fait une expérience : une semaine sans portable. Au début, j'ai pensé : « C'est impossible ! »",
+    "Le premier jour, j'ai cherché mon portable toutes les dix minutes. Le soir a été très long.",
+    "Mais le troisième jour, j'ai joué aux cartes avec mon frère et nous avons beaucoup ri. J'ai aussi lu un livre.",
+    "Maintenant, j'utilise mon portable moins souvent. Le soir, à partir de vingt heures, il reste dans la cuisine."
+   ],
+   "fragen": [
+    {
+     "frage": "Combien de temps a duré l'expérience ?",
+     "antwort": "Une semaine."
+    },
+    {
+     "frage": "Comment a été le premier soir ?",
+     "antwort": "Très long."
+    },
+    {
+     "frage": "Qu'est-ce qui a été amusant le troisième jour ?",
+     "antwort": "Jouer aux cartes (avec son frère)."
+    },
+    {
+     "frage": "Où est le portable le soir maintenant ?",
+     "antwort": "Dans la cuisine."
+    },
+    {
+     "frage": "Et toi ? Est-ce que tu peux vivre une semaine sans portable ? Pourquoi ?",
+     "antwort": "Individuelle Antwort, z. B.: Non, parce que j'écris souvent à mes amis."
+    }
+   ],
+   "vokabeln": [
+    "l'expérience = das Experiment",
+    "toutes les dix minutes = alle zehn Minuten",
+    "rire (nous avons ri) = lachen",
+    "utiliser = benutzen"
+   ]
+  },
+  {
+   "id": "flt-009",
+   "titel": "L'échange scolaire",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": [
+    "{name2} habite à Nantes et passe une semaine dans ma famille en Allemagne. Le matin, nous prenons le bus ensemble.",
+    "Une chose est nouvelle pour {name2} : le soir, chez nous, on mange souvent du pain avec du fromage. À Nantes, la famille mange un repas chaud vers vingt heures.",
+    "{name2} adore les bretzels et voudrait rapporter dix bretzels en France !",
+    "Au printemps, je vais aller à Nantes. J'ai un peu peur de parler français, mais {name2} va m'aider."
+   ],
+   "fragen": [
+    {
+     "frage": "Où habite {name2} ?",
+     "antwort": "À Nantes."
+    },
+    {
+     "frage": "Combien de temps dure la visite en Allemagne ?",
+     "antwort": "Une semaine."
+    },
+    {
+     "frage": "Qu'est-ce qu'on mange souvent le soir dans la famille allemande ?",
+     "antwort": "Du pain avec du fromage."
+    },
+    {
+     "frage": "À quelle heure mange la famille à Nantes ?",
+     "antwort": "Vers vingt heures."
+    },
+    {
+     "frage": "Quand est le voyage à Nantes ?",
+     "antwort": "Au printemps."
+    }
+   ],
+   "vokabeln": [
+    "l'échange = der Austausch",
+    "passer = verbringen",
+    "le repas = die Mahlzeit",
+    "rapporter = mitbringen",
+    "avoir peur = Angst haben"
+   ]
+  },
+  {
+   "id": "flt-010",
+   "titel": "Le club nature",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": [
+    "Dans notre collège, nous avons créé un club nature. Nous sommes douze élèves et nous avons une réunion chaque jeudi.",
+    "Nous avons planté des fleurs pour les abeilles. Nous avons aussi installé des poubelles pour trier les déchets.",
+    "En mai, nous allons organiser un marché : les élèves peuvent vendre des livres, des jeux et des vêtements. Avec l'argent, nous voulons acheter des arbres.",
+    "Protéger l'environnement, ce n'est pas difficile : on peut aller à l'école à vélo ou éteindre la lumière."
+   ],
+   "fragen": [
+    {
+     "frage": "Combien d'élèves sont dans le club ?",
+     "antwort": "Douze."
+    },
+    {
+     "frage": "Pourquoi est-ce qu'ils ont planté des fleurs ?",
+     "antwort": "Pour les abeilles."
+    },
+    {
+     "frage": "Qu'est-ce que les élèves peuvent vendre en mai ?",
+     "antwort": "Des livres, des jeux et des vêtements."
+    },
+    {
+     "frage": "Qu'est-ce que le club veut acheter avec l'argent ?",
+     "antwort": "Des arbres."
+    },
+    {
+     "frage": "Que peut-on faire pour l'environnement ? Donne deux exemples du texte.",
+     "antwort": "Aller à l'école à vélo, éteindre la lumière (ou : trier les déchets, planter des fleurs)."
+    }
+   ],
+   "vokabeln": [
+    "créer = gründen",
+    "l'abeille (f.) = die Biene",
+    "trier = trennen, sortieren",
+    "éteindre = ausschalten"
+   ]
+  },
+  {
+   "id": "flt-011",
+   "titel": "Le français dans le monde",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": [
+    "On parle français sur plusieurs continents. En Europe, on parle français en France, mais aussi en Belgique, en Suisse et au Luxembourg.",
+    "Au Canada, beaucoup de gens parlent français, surtout au Québec. La plus grande ville du Québec s'appelle Montréal.",
+    "En Afrique, le français est important dans de nombreux pays, par exemple au Sénégal et en Côte d'Ivoire. Là-bas, beaucoup de gens parlent plusieurs langues.",
+    "Aux Jeux olympiques, le français est une langue officielle, avec l'anglais."
+   ],
+   "fragen": [
+    {
+     "frage": "Dans quels pays d'Europe est-ce qu'on parle français ?",
+     "antwort": "En France, en Belgique, en Suisse et au Luxembourg."
+    },
+    {
+     "frage": "Où est-ce qu'on parle français au Canada ?",
+     "antwort": "Surtout au Québec."
+    },
+    {
+     "frage": "Comment s'appelle la plus grande ville du Québec ?",
+     "antwort": "Montréal."
+    },
+    {
+     "frage": "Quels pays d'Afrique sont dans le texte ?",
+     "antwort": "Le Sénégal et la Côte d'Ivoire."
+    },
+    {
+     "frage": "Quelles sont les deux langues officielles des Jeux olympiques ?",
+     "antwort": "Le français et l'anglais."
+    }
+   ],
+   "vokabeln": [
+    "plusieurs = mehrere",
+    "surtout = vor allem",
+    "de nombreux pays = zahlreiche Länder",
+    "la langue = die Sprache"
+   ]
+  },
+  {
+   "id": "flt-012",
+   "titel": "Le sac noir",
+   "stufen": [
+    8,
+    10
+   ],
+   "text": [
+    "Samedi, {name} a trouvé un sac noir dans le bus. Dans le sac, il y avait un livre, des clés et de l'argent.",
+    "{name} a montré le sac au chauffeur. « Il faut aller au bureau des objets trouvés », a expliqué le chauffeur. Au bureau, {name} a laissé son numéro de téléphone.",
+    "Deux jours plus tard, une vieille dame a téléphoné : « C'est mon sac ! Merci mille fois ! »",
+    "La dame a invité {name} au café et a raconté : « Ce sont les clés de ma maison ! Sans ces clés, je ne peux pas rentrer chez moi. »"
+   ],
+   "fragen": [
+    {
+     "frage": "Où était le sac ?",
+     "antwort": "Dans le bus."
+    },
+    {
+     "frage": "Qu'est-ce qu'il y avait dans le sac ?",
+     "antwort": "Un livre, des clés et de l'argent."
+    },
+    {
+     "frage": "Qui a téléphoné ?",
+     "antwort": "Une vieille dame."
+    },
+    {
+     "frage": "Quel jour est-ce que la dame a téléphoné ?",
+     "antwort": "Lundi (deux jours après samedi)."
+    },
+    {
+     "frage": "Pourquoi est-ce que les clés étaient importantes ?",
+     "antwort": "Ce sont les clés de sa maison."
+    }
+   ],
+   "vokabeln": [
+    "la clé = der Schlüssel",
+    "il faut = man muss",
+    "les objets trouvés = die Fundsachen",
+    "laisser = hinterlassen"
+   ]
+  }
+ ]
+}
